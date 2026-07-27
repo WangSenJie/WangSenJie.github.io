@@ -1,6 +1,5 @@
 https://wangsenjie.github.io/2026/07/23/post-20260723-0a3780/
 https://wangsenjie.github.io/2026/07/23/post-20260723-bae228/
-https://wangsenjie.github.io/2024/03/17/post-20240317-a18a7c/
 https://wangsenjie.github.io/2026/07/15/human-in-the-loop/
 https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/
 https://wangsenjie.github.io/2026/07/03/langgraph-foundations/
