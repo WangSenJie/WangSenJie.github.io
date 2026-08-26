@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=d517c148">
+<link rel="stylesheet" href="/css/main.css?v=49675c66">
 
 
 <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css?v=0038dc97">
@@ -30,8 +30,8 @@
 <meta property="article:published_time" content="2026-05-10T16:00:00.000Z">
 <meta property="article:modified_time" content="2026-05-11T07:22:07.911Z">
 <meta property="article:author" content="DMH">
-<meta property="article:tag" content="Vue">
 <meta property="article:tag" content="JavaScript">
+<meta property="article:tag" content="Vue">
 <meta name="twitter:card" content="summary">
 
 <link rel="canonical" href="https://wangsenjie.github.io/2026/05/11/vue/">
@@ -358,7 +358,7 @@
 </ul>
 <p>而在 <code>Vue</code> 里, 通常你只需要修改数据, 页面会自动重新渲染.</p>
 <p>例如:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;p&gt;&#123;&#123; message &#125;&#125;&lt;/p&gt;</span><br><span class="line">  &lt;button @click=&quot;changeMessage&quot;&gt;点我&lt;/button&gt;</span><br><span class="line">&lt;/template&gt;</span><br><span class="line"></span><br><span class="line">&lt;script setup&gt;</span><br><span class="line">import &#123; ref &#125; from &#x27;vue&#x27;</span><br><span class="line"></span><br><span class="line">const message = ref(&#x27;Hello Vue&#x27;)</span><br><span class="line"></span><br><span class="line">function changeMessage() &#123;</span><br><span class="line">  message.value = &#x27;你点击了按钮&#x27;</span><br><span class="line">&#125;</span><br><span class="line">&lt;/script&gt;</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-362117cd60157bffc8d661f4" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;p&gt;&#123;&#123; message &#125;&#125;&lt;/p&gt;</span><br><span class="line">  &lt;button @click=&quot;changeMessage&quot;&gt;点我&lt;/button&gt;</span><br><span class="line">&lt;/template&gt;</span><br><span class="line"></span><br><span class="line">&lt;script setup&gt;</span><br><span class="line">import &#123; ref &#125; from &#x27;vue&#x27;</span><br><span class="line"></span><br><span class="line">const message = ref(&#x27;Hello Vue&#x27;)</span><br><span class="line"></span><br><span class="line">function changeMessage() &#123;</span><br><span class="line">  message.value = &#x27;你点击了按钮&#x27;</span><br><span class="line">&#125;</span><br><span class="line">&lt;/script&gt;</span><br></pre></td></tr></table></figure>
 <p>这里最重要的不是语法细节, 而是理解这个过程:</p>
 <ul>
 <li><code>message</code> 是数据</li>
@@ -375,15 +375,15 @@
 <p>最常见的有下面几种.</p>
 <h3 id="插值表达式">插值表达式</h3>
 <p>用 <code>&#123;&#123; &#125;&#125;</code> 把数据直接显示到页面上:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;p&gt;&#123;&#123; message &#125;&#125;&lt;/p&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-1d147bac533e64ac7011228e" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;p&gt;&#123;&#123; message &#125;&#125;&lt;/p&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
 <p>如果 <code>message = 'Hello Vue'</code>, 页面上就会显示 <code>Hello Vue</code>.</p>
 <h3 id="绑定属性">绑定属性</h3>
 <p>用 <code>v-bind</code> 或简写 <code>:</code> 给标签属性绑定数据:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;img :src=&quot;imageUrl&quot; :alt=&quot;title&quot; /&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-705e60a2a175c1121c97d2fd" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;img :src=&quot;imageUrl&quot; :alt=&quot;title&quot; /&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
 <p>表示图片地址和说明文字不是写死的, 而是来自数据.</p>
 <h3 id="绑定事件">绑定事件</h3>
 <p>用 <code>v-on</code> 或简写 <code>@</code> 监听事件:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;button @click=&quot;handleClick&quot;&gt;点我&lt;/button&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-8809fe67ab56b2bfe9ad7a62" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;button @click=&quot;handleClick&quot;&gt;点我&lt;/button&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
 <p>表示点击按钮时执行 <code>handleClick</code>.</p>
 <p>如果你只想先看懂大多数简单 <code>Vue</code> 代码, 先掌握这三个语法就够用了:</p>
 <ul>
@@ -395,15 +395,15 @@
 <p><code>Vue</code> 提供了一些很常用的指令, 用来控制页面渲染和交互.</p>
 <h3 id="v-if"><code>v-if</code></h3>
 <p>根据条件决定元素是否显示:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;p v-if=&quot;isLogin&quot;&gt;欢迎回来&lt;/p&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-35dc3e01a03fbac417124603" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;p v-if=&quot;isLogin&quot;&gt;欢迎回来&lt;/p&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
 <p>如果 <code>isLogin</code> 为真, 就显示这段内容.</p>
 <h3 id="v-for"><code>v-for</code></h3>
 <p>用来渲染列表:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;li v-for=&quot;item in list&quot; :key=&quot;item.id&quot;&gt;</span><br><span class="line">    &#123;&#123; item.name &#125;&#125;</span><br><span class="line">  &lt;/li&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-98792cdf428c13c531ea885c" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;li v-for=&quot;item in list&quot; :key=&quot;item.id&quot;&gt;</span><br><span class="line">    &#123;&#123; item.name &#125;&#125;</span><br><span class="line">  &lt;/li&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
 <p>表示把 <code>list</code> 里的每一项渲染出来.</p>
 <h3 id="v-model"><code>v-model</code></h3>
 <p>用来做表单双向绑定:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;input v-model=&quot;username&quot; /&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-daa5be4e623588a16ca50bbf" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">&lt;template&gt;</span><br><span class="line">  &lt;input v-model=&quot;username&quot; /&gt;</span><br><span class="line">&lt;/template&gt;</span><br></pre></td></tr></table></figure>
 <p>它的作用是:</p>
 <ul>
 <li>输入框内容变了, 数据会变</li>
@@ -484,8 +484,8 @@
 
       <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/Vue/" rel="tag"># Vue</a>
               <a href="/tags/JavaScript/" rel="tag"># JavaScript</a>
+              <a href="/tags/Vue/" rel="tag"># Vue</a>
           </div>
 
         
@@ -760,11 +760,13 @@ document.addEventListener('click', async event => {
 window.__BLOG_AI_CONFIG__ = window.__BLOG_AI_CONFIG__ || {
   apiBaseUrl: 'https://blog-ai-api.vercel.app',
   dataBasePath: '/ai-data',
-  apiTimeoutMs: 20000
+  apiTimeoutMs: 20000,
+  memoryV1Enabled: true,
+  memoryTimeoutMs: 5000
 };
 </script>
-<script src="/js/blog-ai-retrieval.js?v=70be4e7b"></script>
-<script src="/js/blog-ai-agent.js?v=e3b0365e"></script>
+<script src="/js/blog-ai-retrieval.js?v=d1264fc8"></script>
+<script src="/js/blog-ai-agent.js?v=89d72246"></script>
 <script src="/js/category-explorer.js?v=acb65ec2"></script>
 
 </body>

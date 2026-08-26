@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=d517c148">
+<link rel="stylesheet" href="/css/main.css?v=49675c66">
 
 
 <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css?v=0038dc97">
@@ -272,7 +272,7 @@
 <p>假设有用户的 IP 地址, 其取值为 <script type="math/tex">34</script> 个省份自治区, 如何将其数值化?</p>
 </blockquote>
 <p>容易想到, 直接将类别映射成序号, 例如:</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">北京 --&gt; 1</span><br><span class="line">上海 --&gt; 2</span><br><span class="line">浙江 --&gt; 3</span><br><span class="line">   ...</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-e4fa8e7f207bfd777e7d669f" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">北京 --&gt; 1</span><br><span class="line">上海 --&gt; 2</span><br><span class="line">浙江 --&gt; 3</span><br><span class="line">   ...</span><br></pre></td></tr></table></figure>
 <p>但这样不同地址就有数值的大小之分, 事实上这些不同的地址都是平等的, 因此要设法规避.</p>
 <h2 id="One-hot-编码">One-hot 编码</h2>
 <p>将不同类别映射成一个向量, 例如上述例子中 <script type="math/tex">34</script> 个省份自治区就映射成 <script type="math/tex">34</script> 维向量：</p>
@@ -286,13 +286,13 @@
 <p><strong>目标: 将每一类映射成一个低维向量, 例如这里我们映射成 <script type="math/tex">5</script> 维向量</strong></p>
 <p>我们需要通过机器学习得到每个类别的 <script type="math/tex">5</script> 维向量中的参数值.</p>
 <p>不同地区的用户喜欢的内容可能有差别, 例如</p>
-<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">北京 = [&#x27;豆汁&#x27;, 炸酱面&#x27;, ...]</span><br><span class="line">上海 = [&#x27;葱油拌面&#x27;, &#x27;红烧肉&#x27;, ...]</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
+<span id="blog-ai-code-cb7afb1e3fbcdeaa54cb746c" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">北京 = [&#x27;豆汁&#x27;, 炸酱面&#x27;, ...]</span><br><span class="line">上海 = [&#x27;葱油拌面&#x27;, &#x27;红烧肉&#x27;, ...]</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
 <p>于是模型学得的参数值也有所差别.</p>
 <blockquote>
 <p>如何学习 Embedding 之后向量的参数?</p>
 </blockquote>
 <ul>
-<li>随机初始化向量, 例如<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">北京 -&gt; [ 0.12, -0.07, 0.03, 0.19, 0.02]</span><br><span class="line">上海 -&gt; [-0.21,  0.18, 0.05, 0.08, 0.25]</span><br><span class="line">广东 -&gt; [ 0.09,  0.11,-0.14,-0.09, 0.11]</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
+<li>随机初始化向量, 例如<span id="blog-ai-code-e8ef5de1a7ffff0da1b03354" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">北京 -&gt; [ 0.12, -0.07, 0.03, 0.19, 0.02]</span><br><span class="line">上海 -&gt; [-0.21,  0.18, 0.05, 0.08, 0.25]</span><br><span class="line">广东 -&gt; [ 0.09,  0.11,-0.14,-0.09, 0.11]</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
 </li>
 <li>将这些向量传入后续排序模型预估用户对某物品的兴趣分数 <script type="math/tex">\hat y</script></li>
 <li>与真实值进行比较, 计算 Loss: <script type="math/tex">\mathcal L=BCE(\hat y, y)=-[y\log\hat y+(1-y)\log(1-\hat y)]</script>.</li>
@@ -645,11 +645,13 @@ document.addEventListener('click', async event => {
 window.__BLOG_AI_CONFIG__ = window.__BLOG_AI_CONFIG__ || {
   apiBaseUrl: 'https://blog-ai-api.vercel.app',
   dataBasePath: '/ai-data',
-  apiTimeoutMs: 20000
+  apiTimeoutMs: 20000,
+  memoryV1Enabled: true,
+  memoryTimeoutMs: 5000
 };
 </script>
-<script src="/js/blog-ai-retrieval.js?v=70be4e7b"></script>
-<script src="/js/blog-ai-agent.js?v=e3b0365e"></script>
+<script src="/js/blog-ai-retrieval.js?v=d1264fc8"></script>
+<script src="/js/blog-ai-agent.js?v=89d72246"></script>
 <script src="/js/category-explorer.js?v=acb65ec2"></script>
 
 </body>

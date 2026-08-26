@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=d517c148">
+<link rel="stylesheet" href="/css/main.css?v=49675c66">
 
 
 <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css?v=0038dc97">
@@ -600,11 +600,13 @@ document.addEventListener('click', async event => {
 window.__BLOG_AI_CONFIG__ = window.__BLOG_AI_CONFIG__ || {
   apiBaseUrl: 'https://blog-ai-api.vercel.app',
   dataBasePath: '/ai-data',
-  apiTimeoutMs: 20000
+  apiTimeoutMs: 20000,
+  memoryV1Enabled: true,
+  memoryTimeoutMs: 5000
 };
 </script>
-<script src="/js/blog-ai-retrieval.js?v=70be4e7b"></script>
-<script src="/js/blog-ai-agent.js?v=e3b0365e"></script>
+<script src="/js/blog-ai-retrieval.js?v=d1264fc8"></script>
+<script src="/js/blog-ai-agent.js?v=89d72246"></script>
 <script src="/js/category-explorer.js?v=acb65ec2"></script>
 
 </body>
