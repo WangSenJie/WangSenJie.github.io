@@ -1703,8 +1703,8 @@
   {
     "id": "code_3d224562ee4e5d09e4ae4ed6",
     "anchor": "blog-ai-code-3d224562ee4e5d09e4ae4ed6",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "初始化 Agent",
     "headingPath": [
@@ -1720,13 +1720,13 @@
       "chunk_60488f62c04469a6ebf690ed",
       "chunk_efcc970a5cefc2a3488b62a4"
     ],
-    "contentHash": "sha256:a19dfe4def621889b995151da2030c99d4e38f9844511b1b15257ec2ef701fff"
+    "contentHash": "sha256:b4506a3f710f0e8572d8898a7a60833ab1cb43a45123e87c45f8cd0f7b971d32"
   },
   {
     "id": "code_30e89d64df17d81e634598f2",
     "anchor": "blog-ai-code-30e89d64df17d81e634598f2",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "构造 TurnContext",
     "headingPath": [
@@ -1742,13 +1742,13 @@
       "chunk_cfb0e7fb7972febb868ac582",
       "chunk_bbcdc8e41c04402f96bd5f02"
     ],
-    "contentHash": "sha256:79a0ad5dbf5be6eb98b1ad312cacc9b95ab44bbfd0699287746af196863affde"
+    "contentHash": "sha256:58c891f2dae5c5348dd7221614ab0e52aab71f9ea90628c58245d42ee8037498"
   },
   {
     "id": "code_7270b908455971360dd51e7a",
     "anchor": "blog-ai-code-7270b908455971360dd51e7a",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1766,13 +1766,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:db1cae0845aa92b06b88d29a6cc2a3134fe1cb7cf8e87298852d3da9e8f440d7"
+    "contentHash": "sha256:3338de0e4b211817f9708ca9a420e82960ff7192c515cd0224da070b59fe52eb"
   },
   {
     "id": "code_f9a32894b1b8821009beed12",
     "anchor": "blog-ai-code-f9a32894b1b8821009beed12",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1790,13 +1790,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:c3df694cfd5a7c4cf1a14f5ddcf7ec99e446f236aa6cd8610f6f9940a6307613"
+    "contentHash": "sha256:da58ba6d5216e8fa8face3aea0daa403eb75fc203860cff153b008a9c9cdad6f"
   },
   {
     "id": "code_d68ca489f3465cc10c4ca1dc",
     "anchor": "blog-ai-code-d68ca489f3465cc10c4ca1dc",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1814,13 +1814,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:576042af6e1a8aa128ee86e35d02c95dc9e6b8f78cf2d4f5bc4a4247106d940f"
+    "contentHash": "sha256:f9ae6d02a42e52d8a922ab8329be3d49b1f4659fa5316c216701a5419301e092"
   },
   {
     "id": "code_fc5ea433716d95ecda3a0526",
     "anchor": "blog-ai-code-fc5ea433716d95ecda3a0526",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1838,13 +1838,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:25e757c921b3e3b166cc059a9f2554a7882c17f509ff635220f41dbe35c12ece"
+    "contentHash": "sha256:2433261b2c42aebae9c9f33858f43fa67ca987927dfd72cba860f79a4fb80824"
   },
   {
     "id": "code_3ae9c285a1039680965d214b",
     "anchor": "blog-ai-code-3ae9c285a1039680965d214b",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1862,13 +1862,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:302821715fba2208dcc07b9132f4357aff5cebf8b43e53db755016f7ca4aef16"
+    "contentHash": "sha256:d2c17cbd41c0f580618e18b7a369eff515478addb55d7345a5a60e292f1cc933"
   },
   {
     "id": "code_42ec5222cefeee1445bfa2cd",
     "anchor": "blog-ai-code-42ec5222cefeee1445bfa2cd",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1886,13 +1886,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:5ae0f38cd195725d53fd131f786a3934b995340f8ac3570d440c09d6a61f484f"
+    "contentHash": "sha256:1bb2eacbfe4d52ecfdd394d3481e1e5ddcb783b5e68a0a661255610825296f95"
   },
   {
     "id": "code_f97c3e626f12055a2756160f",
     "anchor": "blog-ai-code-f97c3e626f12055a2756160f",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1910,13 +1910,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:c599707876eccf1a42acef633fc6f970e407739b4fda418f3f7c9ac576d1484b"
+    "contentHash": "sha256:0c636ceb62b185c9f6472c03fbdeed0ad7da7b5816c5f6fb4cd7c46eb524c612"
   },
   {
     "id": "code_78113b355cfd2374cc4aa79d",
     "anchor": "blog-ai-code-78113b355cfd2374cc4aa79d",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "组装 system prompt",
     "headingPath": [
@@ -1934,13 +1934,13 @@
       "chunk_3d63a83e2c3a637d3d6615e3",
       "chunk_fdb7b45f95b31af67e82d2b6"
     ],
-    "contentHash": "sha256:0cea9815fb47b4c9fc83a57bca23ba7bff3318f514c817e0ae58728140940f87"
+    "contentHash": "sha256:95578d0546d03976c310d348608987773e52465e006e713a4fc73ac0bbfa7613"
   },
   {
     "id": "code_429424619464bdeca9f81d52",
     "anchor": "blog-ai-code-429424619464bdeca9f81d52",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "一次完整的 Provider 请求",
     "headingPath": [
@@ -1956,13 +1956,13 @@
       "chunk_c5ce355c440e2644c39dfaa1",
       "chunk_1fd6a634416ade159482c42d"
     ],
-    "contentHash": "sha256:e47171876b953cbc3be5dde25e33af73b1d1f2bdfd5465f4b83b4734db8e360a"
+    "contentHash": "sha256:584b7c14ea201d1dbbba4ffff64ecd1ec4f207f0dc814fd51283f298ac3126c1"
   },
   {
     "id": "code_ced960fd3fb5c02a8708f1d2",
     "anchor": "blog-ai-code-ced960fd3fb5c02a8708f1d2",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "一次完整的 Provider 请求",
     "headingPath": [
@@ -1978,13 +1978,13 @@
       "chunk_c5ce355c440e2644c39dfaa1",
       "chunk_1fd6a634416ade159482c42d"
     ],
-    "contentHash": "sha256:c7c0dfc55e7e156100c4cb13904169d0ac0f78d6bac2b7649128500c55f8737d"
+    "contentHash": "sha256:ae2106eb4eb723e6fd3635972e32d5d9813439ac5553f6f862adf65d1fa27075"
   },
   {
     "id": "code_e8bea85708901a45a976b9cf",
     "anchor": "blog-ai-code-e8bea85708901a45a976b9cf",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "一次完整的 Provider 请求",
     "headingPath": [
@@ -2000,13 +2000,13 @@
       "chunk_c5ce355c440e2644c39dfaa1",
       "chunk_1fd6a634416ade159482c42d"
     ],
-    "contentHash": "sha256:c2acac59273a3b6ac27c413afb3908183bf35a2e039fa381089113488c864030"
+    "contentHash": "sha256:a925964c3704d6da28979f6df2376ae05f32bc2b5d8c1a30a88f77cd55634b18"
   },
   {
     "id": "code_5003f32d68900f3d67062a53",
     "anchor": "blog-ai-code-5003f32d68900f3d67062a53",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "API Content",
     "headingPath": [
@@ -2025,13 +2025,13 @@
       "chunk_7c8accfa235f09c0d2e709b5",
       "chunk_60aff5cf90a11355bc57daa0"
     ],
-    "contentHash": "sha256:78309b85ced217c2526a98ed9eb2dcf2ef7c7ff6297c6cd5d91c6e994d1dd018"
+    "contentHash": "sha256:ebb1847897960a3c07cd3fb107f4c92bbcc3a5490167a5347790686aad7209ae"
   },
   {
     "id": "code_0be8b7800bf1437cd5602edb",
     "anchor": "blog-ai-code-0be8b7800bf1437cd5602edb",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "API Content",
     "headingPath": [
@@ -2050,13 +2050,13 @@
       "chunk_7c8accfa235f09c0d2e709b5",
       "chunk_60aff5cf90a11355bc57daa0"
     ],
-    "contentHash": "sha256:5cab74c2e9afdc30d1d04278d0d5af9547e0bea94dcc8bf61344ef2a6d9cddb2"
+    "contentHash": "sha256:602a4534d2b05df37e4f18a2529dfdf1704c59ab4f575dc7b71f96644d459414"
   },
   {
     "id": "code_cfa40e4f9afc413f21dce64a",
     "anchor": "blog-ai-code-cfa40e4f9afc413f21dce64a",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "API Content",
     "headingPath": [
@@ -2075,13 +2075,13 @@
       "chunk_7c8accfa235f09c0d2e709b5",
       "chunk_60aff5cf90a11355bc57daa0"
     ],
-    "contentHash": "sha256:e6b1825fbd480be3d02b7c4be0440873058008a1580b8ed5eb8edbe2e93eb54f"
+    "contentHash": "sha256:9c30504b7090f3a5ad14d759e5e058893322a7e02f1462556c1b0422b00ad07b"
   },
   {
     "id": "code_6b7926eda576d4117c43a1cd",
     "anchor": "blog-ai-code-6b7926eda576d4117c43a1cd",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "API Content",
     "headingPath": [
@@ -2100,13 +2100,13 @@
       "chunk_7c8accfa235f09c0d2e709b5",
       "chunk_60aff5cf90a11355bc57daa0"
     ],
-    "contentHash": "sha256:9708a2c9f68856069ea69434c1b25cc91ded97cf2e420116d415096a771fba39"
+    "contentHash": "sha256:c5d739e7bec8b18047fd987b16ed109584d029f0836e359de35f64c20077ffbd"
   },
   {
     "id": "code_e1a2602f16cc503396d93f21",
     "anchor": "blog-ai-code-e1a2602f16cc503396d93f21",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "content 和 api_content",
     "headingPath": [
@@ -2125,13 +2125,13 @@
       "chunk_74706fb98cfbd198447f4c5f",
       "chunk_c3211036e0630d05ab6ce393"
     ],
-    "contentHash": "sha256:2440806055360cfd703e3bb6f3737b9da8ad051b7d52b7a2c630aa8842d41579"
+    "contentHash": "sha256:1bfc728b21472de4a893c703790c1a8852edfff3b80053294830ff2148564bc1"
   },
   {
     "id": "code_2cb33bc5947b0820a4c482a6",
     "anchor": "blog-ai-code-2cb33bc5947b0820a4c482a6",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
     "sectionTitle": "api_content 的内容来源",
     "headingPath": [
@@ -2145,7 +2145,7 @@
     "sourceLineStart": 350,
     "sourceLineEnd": 356,
     "contextChunkIds": [],
-    "contentHash": "sha256:6ea2e4b49f1392dba4bbf02b4fbc11bf6629fd8500fca6b6f87537afde0ff07a"
+    "contentHash": "sha256:e2d0f748a79f4544d75f640c2de3293e03326f322cf24ea8724f7f428089a8c0"
   },
   {
     "id": "code_964f8f68a3ad7b8a1dda42fb",

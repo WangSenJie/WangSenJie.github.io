@@ -15182,12 +15182,12 @@
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15206,7 +15206,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "Turn: 从一次用户输入到一次最终回答\nIteration: Agent loop 的逻辑循环\nCLI: 普通命令行界面，Python直接调用 Agent\nTUI: 终端的图形化应用，通过 JSON-RPC 调用 Python\nDesktop: 桌面图形应用",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop\nlist\nlist\nTurn: 从一次用户输入到一次最终回答\nIteration: Agent loop 的逻辑循环\nCLI: 普通命令行界面，Python直接调用 Agent\nTUI: 终端的图形化应用，通过 JSON-RPC 调用 Python\nDesktop: 桌面图形应用",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop\nlist\nlist\nTurn: 从一次用户输入到一次最终回答\nIteration: Agent loop 的逻辑循环\nCLI: 普通命令行界面，Python直接调用 Agent\nTUI: 终端的图形化应用，通过 JSON-RPC 调用 Python\nDesktop: 桌面图形应用",
     "blockTypes": [
       "list"
     ],
@@ -15217,16 +15217,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_877090f6df38c89d08f80460",
-    "contentHash": "sha256:fc476679d5f5374e7f90c027666aff501da8a410850c18fbd3588f570532aa40"
+    "contentHash": "sha256:51c615ada19dd217a6db57920b1ca6912b240530b03d8ec9a84f437e3b4c1e00"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15246,7 +15246,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "Agent 由哪些组建组装而成？",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 初始化 Agent\nquote\nquote\nAgent 由哪些组建组装而成？",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 初始化 Agent\nquote\nquote\nAgent 由哪些组建组装而成？",
     "blockTypes": [
       "quote"
     ],
@@ -15257,16 +15257,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_60488f62c04469a6ebf690ed",
-    "contentHash": "sha256:221a6c4da8f6d6d799a12055ff0afe129856fcc5c6731a342f524de4f10d9d9f"
+    "contentHash": "sha256:c50cbadadbf68a37948431077ab0f6fdb55266918a0728edbcdb9817693679b3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15286,7 +15286,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "Provider + Model\nTransport\nTools / Toolsets\nContextEngine\nMemoryManager\nSessionDB（可选注入）\nCallbacks\nIterationBudget",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 初始化 Agent\ncode\ncode\nProvider + Model\nTransport\nTools / Toolsets\nContextEngine\nMemoryManager\nSessionDB（可选注入）\nCallbacks\nIterationBudget",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 初始化 Agent\ncode\ncode\nProvider + Model\nTransport\nTools / Toolsets\nContextEngine\nMemoryManager\nSessionDB（可选注入）\nCallbacks\nIterationBudget",
     "blockTypes": [
       "code"
     ],
@@ -15297,16 +15297,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_477ec68fe9e12ea246f2cadb",
-    "contentHash": "sha256:c7faab92283e0addb2d61a7757a1fb671fe803ce6774f5e2828d2f628e6b04cb"
+    "contentHash": "sha256:c6d153069e30de3d6812e08690d858b00f0cc1d933f13792d2fa811c135c49c1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15326,7 +15326,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "Transport：模型 API 协议适配层，负责把 Hermes 内部统一格式的数据，转换成不同模型服务商能够理解的请求；再把服务商返回的数据转换回 Hermes 的统一格式。\nContextEngine：负责决定哪些历史消息、工具结果和记忆，要在下一次请求时发送给大模型。\nMemoryManager：记忆系统的总调度器\nSessionDB：完整会话的持久化数据库访问层\nCallbacks：传给 AIAgent 的回调函数集合。Agent 执行到某个事件时，会调用对应函数，把状态通知给 CLI、TUI、Gateway、ACP 或其他上层程序。\nIterationBudge：Agent 的迭代次数计数器和上限控制器。",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 初始化 Agent\nlist\nlist\nTransport：模型 API 协议适配层，负责把 Hermes 内部统一格式的数据，转换成不同模型服务商能够理解的请求；再把服务商返回的数据转换回 Hermes 的统一格式。\nContextEngine：负责决定哪些历史消息、工具结果和记忆，要在下一次请求时发送给大模型。\nMemoryManager：记忆系统的总调度器\nSessionDB：完整会话的持久化数据库访问层\nCallbacks：传给 AIAgent 的回调函数集合。Agent 执行到某个事件时，会调用对应函数，把状态通知给 CLI、TUI、Gateway、ACP 或其他上层程序。\nIterationBudge：Agent 的迭代次数计数器和上限控制器。",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 初始化 Agent\nlist\nlist\nTransport：模型 API 协议适配层，负责把 Hermes 内部统一格式的数据，转换成不同模型服务商能够理解的请求；再把服务商返回的数据转换回 Hermes 的统一格式。\nContextEngine：负责决定哪些历史消息、工具结果和记忆，要在下一次请求时发送给大模型。\nMemoryManager：记忆系统的总调度器\nSessionDB：完整会话的持久化数据库访问层\nCallbacks：传给 AIAgent 的回调函数集合。Agent 执行到某个事件时，会调用对应函数，把状态通知给 CLI、TUI、Gateway、ACP 或其他上层程序。\nIterationBudge：Agent 的迭代次数计数器和上限控制器。",
     "blockTypes": [
       "list"
     ],
@@ -15337,16 +15337,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_efcc970a5cefc2a3488b62a4",
-    "contentHash": "sha256:db3835c0484baed8c658c113e1b92fe171189b184f0dae3ee3738abad8b99266"
+    "contentHash": "sha256:0a9766764063410251b2763b1f06a898c23b185e6beb6fece801760b492db448"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15366,7 +15366,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "收到一条用户消息后，要先准备什么？",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 构造 TurnContext\nquote\nquote\n收到一条用户消息后，要先准备什么？",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 构造 TurnContext\nquote\nquote\n收到一条用户消息后，要先准备什么？",
     "blockTypes": [
       "quote"
     ],
@@ -15377,16 +15377,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_cfb0e7fb7972febb868ac582",
-    "contentHash": "sha256:92e14077b053e33b6dec31c8916eb529c2195b849608071150403c2bdc6cbe0e"
+    "contentHash": "sha256:c9b1a55125583fd0633530b961d2e43f8e3eefd42449c223b61312c2ac5f7d76"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15406,7 +15406,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "恢复会话\n → 清理用户输入\n → 恢复或构造 system prompt\n → 检查是否需要提前压缩\n → 执行 pre_llm_call 插件\n → 预取长期记忆\n → 有 SessionDB 时保存用户消息",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 构造 TurnContext\ncode\ncode\n恢复会话\n → 清理用户输入\n → 恢复或构造 system prompt\n → 检查是否需要提前压缩\n → 执行 pre_llm_call 插件\n → 预取长期记忆\n → 有 SessionDB 时保存用户消息",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 构造 TurnContext\ncode\ncode\n恢复会话\n → 清理用户输入\n → 恢复或构造 system prompt\n → 检查是否需要提前压缩\n → 执行 pre_llm_call 插件\n → 预取长期记忆\n → 有 SessionDB 时保存用户消息",
     "blockTypes": [
       "code"
     ],
@@ -15417,16 +15417,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_01d684f8e585e9dde598c478",
-    "contentHash": "sha256:c9932cbdab6e2b017dd39a0326ffabfa72cb0274f1152990ca2e135f83a32044"
+    "contentHash": "sha256:274d464dc472173b194610c11a39b230a0efff925ebdaf631aa8f6c226253d5a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15446,7 +15446,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "build_turn_context：每个用户 Turn 执行一次\nconversation_loop：同一个 Turn 内可以循环很多次",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 构造 TurnContext\nlist\nlist\nbuild_turn_context：每个用户 Turn 执行一次\nconversation_loop：同一个 Turn 内可以循环很多次",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 构造 TurnContext\nlist\nlist\nbuild_turn_context：每个用户 Turn 执行一次\nconversation_loop：同一个 Turn 内可以循环很多次",
     "blockTypes": [
       "list"
     ],
@@ -15457,16 +15457,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_bbcdc8e41c04402f96bd5f02",
-    "contentHash": "sha256:6ea4a0ace3ae22fe3a691bfba2cef01d7cae0982bbb25fa50d825b0b21b2bf66"
+    "contentHash": "sha256:5d898b94a98046fae4ad68cc7c908773fb830c2546dacab84ad57a01f3a54149"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15486,7 +15486,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "用户发送消息\n ↓\nbuild_turn_context()\n ↓\n_cached_system_prompt 是否存在？\n ├─ 存在：直接复用\n └─ 不存在：\n ↓\n SessionDB 中是否保存过？\n ├─ 有：原样恢复\n └─ 无：build_system_prompt()\n ↓\n build_system_prompt_parts()\n ↓\n stable + context + volatile\n ↓\n 缓存并写入 SessionDB\n ↓\n每次调用模型时：\nsystem prompt + 对话历史 + 当前用户消息",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n用户发送消息\n ↓\nbuild_turn_context()\n ↓\n_cached_system_prompt 是否存在？\n ├─ 存在：直接复用\n └─ 不存在：\n ↓\n SessionDB 中是否保存过？\n ├─ 有：原样恢复\n └─ 无：build_system_prompt()\n ↓\n build_system_prompt_parts()\n ↓\n stable + context + volatile\n ↓\n 缓存并写入 SessionDB\n ↓\n每次调用模型时：\nsystem prompt + 对话历史 + 当前用户消息",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n用户发送消息\n ↓\nbuild_turn_context()\n ↓\n_cached_system_prompt 是否存在？\n ├─ 存在：直接复用\n └─ 不存在：\n ↓\n SessionDB 中是否保存过？\n ├─ 有：原样恢复\n └─ 无：build_system_prompt()\n ↓\n build_system_prompt_parts()\n ↓\n stable + context + volatile\n ↓\n 缓存并写入 SessionDB\n ↓\n每次调用模型时：\nsystem prompt + 对话历史 + 当前用户消息",
     "blockTypes": [
       "code"
     ],
@@ -15497,16 +15497,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_5920261b5edc50b283f0f907",
-    "contentHash": "sha256:2a06a675102936ff9919c5c0174c1640556dba18075974e93247962930f35940"
+    "contentHash": "sha256:f053581518dd2197a314bbec5822fd3aa1d5a233a7135b1cccec4aafc0809d57"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15526,7 +15526,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "Hermes 在第一次 Turn 开始前，根据 Agent 的身份、工具、工作区、记忆和运行环境，生成一份“本会话的操作说明书”，缓存下来；后面的每次模型调用都复用它。\n\nHermes 将 system prompt 分成三层",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ntext\nquote paragraph\nHermes 在第一次 Turn 开始前，根据 Agent 的身份、工具、工作区、记忆和运行环境，生成一份“本会话的操作说明书”，缓存下来；后面的每次模型调用都复用它。\n\nHermes 将 system prompt 分成三层",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ntext\nquote paragraph\nHermes 在第一次 Turn 开始前，根据 Agent 的身份、工具、工作区、记忆和运行环境，生成一份“本会话的操作说明书”，缓存下来；后面的每次模型调用都复用它。\n\nHermes 将 system prompt 分成三层",
     "blockTypes": [
       "quote",
       "paragraph"
@@ -15538,16 +15538,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_1f0245bcd113e6b9318794cb",
-    "contentHash": "sha256:d2e29ec004f85561018f3e321c8fa1d4a29483ef4c46f1eeb2e13dce2347539c"
+    "contentHash": "sha256:b27c18e706ed794de061faac9ca79f8e8a1943807d1bede41b3b11fd5accfe40"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15567,7 +15567,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "stable\n身份/SOUL、行为规范、工具指导、Skills 索引、平台通用提示\n身份\nHermes 优先加载 SOUL.md\n如果 SOUL.md 存在，则使用 SOUL.md 的自定义身份\n如果 SOUL.md 不存在，则使用 DEFAULT_AGENT_IDENTITY\n工具指导\nHermes会查看 agent.valid_tool_names，然后决定添加什么提示\nSkills 索引\nHermes 会先检查 [\"skills_list\", \"skill_view\", \"skill_manage\"] 是否可用，其中\nskills_lists 负责查看 skill 名称和简介\nskills_view 负责加载 SKILL.md 以及引用文件\nskill_manage 负责创建、修改和删除 skill\nHermes 采用渐进式加载 skill\nSystem prompt 先告诉模型有哪些 Skill\n模型决定需要某个 skill\nskill_view 再读取完整 SKILL.md\n否则几十个 Skill 的完整内容会迅速占满上下文\ncontext\n工作区说明、调用方 system message、AGENTS.md 等项目上下文\n工作区快照\n[可选] 调用方传入的 system_message\n在普通 CLI/TUI 中通常是 system_message = None\n在开发者直接使用 AIAgent 接口并主动传入才有，即开发者使用 Hermes 框架开发智能体的时候，可以实现写好这个 system_message 规则。例如开发者想基于 Hermes 框架做一个代码审查 Agent，就可以实现定义规则\n然后把用户运行时的输入和预设规则一起给 Hermes：\n项目上下文\nHermes 根据当前项目寻找项目规则：",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\nlist\nlist\nstable\n身份/SOUL、行为规范、工具指导、Skills 索引、平台通用提示\n身份\nHermes 优先加载 SOUL.md\n如果 SOUL.md 存在，则使用 SOUL.md 的自定义身份\n如果 SOUL.md 不存在，则使用 DEFAULT_AGENT_IDENTITY\n工具指导\nHermes会查看 agent.valid_tool_names，然后决定添加什么提示\nSkills 索引\nHermes 会先检查 [\"skills_list\", \"skill_view\", \"skill_manage\"] 是否可用，其中\nskills_lists 负责查看 skill 名称和简介\nskills_view 负责加载 SKILL.md 以及引用文件\nskill_manage 负责创建、修改和删除 skill\nHermes 采用渐进式加载 skill\nSystem prompt 先告诉模型有哪些 Skill\n模型决定需要某个 skill\nskill_view 再读取完整 SKILL.md\n否则几十个 Skill 的完整内容会迅速占满上下文\ncontext\n工作区说明、调用方 system message、AGENTS.md 等项目上下文\n工作区快照\n[可选] 调用方传入的 system_message\n在普通 CLI/TUI 中通常是 system_message = None\n在开发者直接使用 AIAgent 接口并主动传入才有，即开发者使用 Hermes 框架开发智能体的时候，可以实现写好这个 system_message 规则。例如开发者想基于 Hermes 框架做一个代码审查 Agent，就可以实现定义规则\n然后把用户运行时的输入和预设规则一起给 Hermes：\n项目上下文\nHermes 根据当前项目寻找项目规则：",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\nlist\nlist\nstable\n身份/SOUL、行为规范、工具指导、Skills 索引、平台通用提示\n身份\nHermes 优先加载 SOUL.md\n如果 SOUL.md 存在，则使用 SOUL.md 的自定义身份\n如果 SOUL.md 不存在，则使用 DEFAULT_AGENT_IDENTITY\n工具指导\nHermes会查看 agent.valid_tool_names，然后决定添加什么提示\nSkills 索引\nHermes 会先检查 [\"skills_list\", \"skill_view\", \"skill_manage\"] 是否可用，其中\nskills_lists 负责查看 skill 名称和简介\nskills_view 负责加载 SKILL.md 以及引用文件\nskill_manage 负责创建、修改和删除 skill\nHermes 采用渐进式加载 skill\nSystem prompt 先告诉模型有哪些 Skill\n模型决定需要某个 skill\nskill_view 再读取完整 SKILL.md\n否则几十个 Skill 的完整内容会迅速占满上下文\ncontext\n工作区说明、调用方 system message、AGENTS.md 等项目上下文\n工作区快照\n[可选] 调用方传入的 system_message\n在普通 CLI/TUI 中通常是 system_message = None\n在开发者直接使用 AIAgent 接口并主动传入才有，即开发者使用 Hermes 框架开发智能体的时候，可以实现写好这个 system_message 规则。例如开发者想基于 Hermes 框架做一个代码审查 Agent，就可以实现定义规则\n然后把用户运行时的输入和预设规则一起给 Hermes：\n项目上下文\nHermes 根据当前项目寻找项目规则：",
     "blockTypes": [
       "list"
     ],
@@ -15578,16 +15578,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_7163a71f72a5dc147ecd9cd7",
-    "contentHash": "sha256:5796d1c872a1dc50d337aefa15632032ab21deb5709d2136d56300ccac4bd159"
+    "contentHash": "sha256:10a2be0c1534596577466fc1b113e0f6fd640013ad0a924c46ed1b697181c45f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15607,7 +15607,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "这里是“第一个匹配类型优先”，不是把所有文件无条件叠加。\nvolatile\nMEMORY、USER、外部记忆块、日期、session/model/provider/platform 信息\nvolatile 是 System Prompt 中最可能在不同会话之间变化的尾部快照，并不是每个 Turn 都变化，一个会话 (Session) 里面会有多个 Turn",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\nlist\nlist\n这里是“第一个匹配类型优先”，不是把所有文件无条件叠加。\nvolatile\nMEMORY、USER、外部记忆块、日期、session/model/provider/platform 信息\nvolatile 是 System Prompt 中最可能在不同会话之间变化的尾部快照，并不是每个 Turn 都变化，一个会话 (Session) 里面会有多个 Turn",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\nlist\nlist\n这里是“第一个匹配类型优先”，不是把所有文件无条件叠加。\nvolatile\nMEMORY、USER、外部记忆块、日期、session/model/provider/platform 信息\nvolatile 是 System Prompt 中最可能在不同会话之间变化的尾部快照，并不是每个 Turn 都变化，一个会话 (Session) 里面会有多个 Turn",
     "blockTypes": [
       "list"
     ],
@@ -15618,16 +15618,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_3d63a83e2c3a637d3d6615e3",
-    "contentHash": "sha256:b1b02a8a157063f2f7412da38636ee1f050ffbbff12892582cc907e42cfa4712"
+    "contentHash": "sha256:79de755af99e6b08084b080555a9985a3a4aef2d7c5724a1f1f1a7954af104d3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15647,7 +15647,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "加载了 memory\n → 加入 Memory 使用说明\n\n加载了 session_search\n → 加入历史会话搜索说明\n\n加载了 skill_manage\n → 加入 Skill 管理说明",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n加载了 memory\n → 加入 Memory 使用说明\n\n加载了 session_search\n → 加入历史会话搜索说明\n\n加载了 skill_manage\n → 加入 Skill 管理说明",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n加载了 memory\n → 加入 Memory 使用说明\n\n加载了 session_search\n → 加入历史会话搜索说明\n\n加载了 skill_manage\n → 加入 Skill 管理说明",
     "blockTypes": [
       "code"
     ],
@@ -15658,16 +15658,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_cb58fb2818d0460f7b4f8637",
-    "contentHash": "sha256:686d3fe88e6aed22ca6202d4baef6a26bbe7b2d07cc606dd13472af85feb01d2"
+    "contentHash": "sha256:eeb80033ba6db715b664553eae872bf9f91588c2ac16609863957cf966338070"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15687,7 +15687,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "valid_tool_names\n │\n ├─ 有没有 skill_view 等工具？\n │ └─ 决定是否显示整个 Skill 索引\n │\n └─ 当前有哪些执行能力？\n └─ 决定具体显示哪些 Skill",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nvalid_tool_names\n │\n ├─ 有没有 skill_view 等工具？\n │ └─ 决定是否显示整个 Skill 索引\n │\n └─ 当前有哪些执行能力？\n └─ 决定具体显示哪些 Skill",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nvalid_tool_names\n │\n ├─ 有没有 skill_view 等工具？\n │ └─ 决定是否显示整个 Skill 索引\n │\n └─ 当前有哪些执行能力？\n └─ 决定具体显示哪些 Skill",
     "blockTypes": [
       "code"
     ],
@@ -15698,16 +15698,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_bba5505fb573f4faf3692429",
-    "contentHash": "sha256:77d8c344d8d864b480c3f5326c1f6ec3707992cdf0cbc9743a5056080de6d1a4"
+    "contentHash": "sha256:b094dbea9853975bde5b63124df28251faeeb69125253c41f27cdf14574e6700"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15727,7 +15727,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "build_system_prompt_parts()\n │\n ├─ 创建 context_parts\n │\n ├─ 加入工作区快照\n │\n ├─ 加入可选 caller system_message\n │\n └─ build_context_files_prompt()\n │\n ├─ 确定 cwd\n ├─ 按优先级查找文件\n ├─ 读取文件\n ├─ 安全扫描\n ├─ 长度截断\n └─ 包装成 \"# Project Context\"\n │\n ↓\n context_parts.append(...)",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nbuild_system_prompt_parts()\n │\n ├─ 创建 context_parts\n │\n ├─ 加入工作区快照\n │\n ├─ 加入可选 caller system_message\n │\n └─ build_context_files_prompt()\n │\n ├─ 确定 cwd\n ├─ 按优先级查找文件\n ├─ 读取文件\n ├─ 安全扫描\n ├─ 长度截断\n └─ 包装成 \"# Project Context\"\n │\n ↓\n context_parts.append(...)",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nbuild_system_prompt_parts()\n │\n ├─ 创建 context_parts\n │\n ├─ 加入工作区快照\n │\n ├─ 加入可选 caller system_message\n │\n └─ build_context_files_prompt()\n │\n ├─ 确定 cwd\n ├─ 按优先级查找文件\n ├─ 读取文件\n ├─ 安全扫描\n ├─ 长度截断\n └─ 包装成 \"# Project Context\"\n │\n ↓\n context_parts.append(...)",
     "blockTypes": [
       "code"
     ],
@@ -15738,16 +15738,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_581c872de0043fdcea6552a8",
-    "contentHash": "sha256:aa87b2bd54379ef1e5dbc9adb80a7fce8ff10e139f1ebfc9d3e93fe597ed734b"
+    "contentHash": "sha256:be0b45fa86ee0cc4204508cf86e534025959649a067f8602fbe9a8ab8386564f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15767,7 +15767,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "当前工作目录\n是否是 Git 仓库\n仓库状态\n项目类型\n工作区相关 Coding 指导",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n当前工作目录\n是否是 Git 仓库\n仓库状态\n项目类型\n工作区相关 Coding 指导",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n当前工作目录\n是否是 Git 仓库\n仓库状态\n项目类型\n工作区相关 Coding 指导",
     "blockTypes": [
       "code"
     ],
@@ -15778,16 +15778,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_6a2fa65dc822dd9320160fb2",
-    "contentHash": "sha256:86c33f704ae128643e3a9145c88670f372cee410a3090bb9a4464ae517ec3315"
+    "contentHash": "sha256:3d6ebc544db245f86b0000f7ac4aaef7617597c8ca4fdd7eb26fab66b083b061"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15807,7 +15807,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "CODE_REVIEW_RULES = \"\"\"\n你是一名代码审查 Agent。\n只分析代码，不修改文件。\n重点检查安全性、正确性和性能。\n按严重程度输出问题。\n\"\"\"",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nCODE_REVIEW_RULES = \"\"\"\n你是一名代码审查 Agent。\n只分析代码，不修改文件。\n重点检查安全性、正确性和性能。\n按严重程度输出问题。\n\"\"\"",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nCODE_REVIEW_RULES = \"\"\"\n你是一名代码审查 Agent。\n只分析代码，不修改文件。\n重点检查安全性、正确性和性能。\n按严重程度输出问题。\n\"\"\"",
     "blockTypes": [
       "code"
     ],
@@ -15818,16 +15818,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_19a49d4f6078081193579092",
-    "contentHash": "sha256:5f63d6cd827674fb76e2c6f7a1165c1e64aa8cff9bcab8cfd7f7de123adb1b2c"
+    "contentHash": "sha256:7ba65fb1e9cf799bcc40219dd9ad12afb332e3e8cf1940043727084b6749692f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15847,7 +15847,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "result = agent.run_conversation(\n user_message=user_input,\n system_message=CODE_REVIEW_RULES,\n)",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nresult = agent.run_conversation(\n user_message=user_input,\n system_message=CODE_REVIEW_RULES,\n)",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\nresult = agent.run_conversation(\n user_message=user_input,\n system_message=CODE_REVIEW_RULES,\n)",
     "blockTypes": [
       "code"
     ],
@@ -15858,16 +15858,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_32ff9288345769d98a921583",
-    "contentHash": "sha256:b9c563110ded630f51252b5ce7ba1964116d35037c3e00a754ab24b81111907d"
+    "contentHash": "sha256:2998076e64d347c5df55ea25442e7620be7d476a6023bcef1f15a6968815cac6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15887,7 +15887,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": ".hermes.md / HERMES.md\nAGENTS.md\nCLAUDE.md\n.cursorrules / .cursor/rules",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n.hermes.md / HERMES.md\nAGENTS.md\nCLAUDE.md\n.cursorrules / .cursor/rules",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\ncode\ncode\n.hermes.md / HERMES.md\nAGENTS.md\nCLAUDE.md\n.cursorrules / .cursor/rules",
     "blockTypes": [
       "code"
     ],
@@ -15898,16 +15898,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_c345aeeea0da173034a1ebbb",
-    "contentHash": "sha256:acfb15ed4badc09f40007e370504b44da4ea564c92593b61e40d204d20b12750"
+    "contentHash": "sha256:94f193681dfdf94df3208fae676796bf0ba9cc9ac5d90240c22146444d5cb0ca"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15927,7 +15927,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "Prompt Cache 会从 system prompt 的第一个 Token 开始比较，尽可能找到与之前请求相同的连续内容。前面一旦发生变化，后面的内容即使相同，也可能无法继续复用。因此越稳定的内容应该放在前面。",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 组装 system prompt\nquote\nquote\nPrompt Cache 会从 system prompt 的第一个 Token 开始比较，尽可能找到与之前请求相同的连续内容。前面一旦发生变化，后面的内容即使相同，也可能无法继续复用。因此越稳定的内容应该放在前面。",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 组装 system prompt\nquote\nquote\nPrompt Cache 会从 system prompt 的第一个 Token 开始比较，尽可能找到与之前请求相同的连续内容。前面一旦发生变化，后面的内容即使相同，也可能无法继续复用。因此越稳定的内容应该放在前面。",
     "blockTypes": [
       "quote"
     ],
@@ -15938,16 +15938,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_fdb7b45f95b31af67e82d2b6",
-    "contentHash": "sha256:978a1df1f1f4425da34ee18391d89c2c8882d0c7085733a7f29577edd4785b05"
+    "contentHash": "sha256:0a3d8f2c007636d95954b91715a6c423b3a4aaa9c01adead54643810c988ee23"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -15967,7 +15967,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "一次完整的 Provider 请求可以看成",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ntext\nparagraph\n一次完整的 Provider 请求可以看成",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ntext\nparagraph\n一次完整的 Provider 请求可以看成",
     "blockTypes": [
       "paragraph"
     ],
@@ -15978,16 +15978,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_c5ce355c440e2644c39dfaa1",
-    "contentHash": "sha256:c3946e28c934753948fcd2536d6b82e0b59c7ff8088cd67a551d9ad9e72a29e2"
+    "contentHash": "sha256:efb4b10ec6fc48dca0027fca125a5609c3f8da0717d92eb08d3639627c528425"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16007,7 +16007,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "request = {\n \"model\": \"...\",\n \"messages\": [...],\n \"tools\": [...],\n \"max_tokens\": 16000,\n \"stream\": True,\n # reasoning、temperature 等其他参数\n}",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ncode\ncode\nrequest = {\n \"model\": \"...\",\n \"messages\": [...],\n \"tools\": [...],\n \"max_tokens\": 16000,\n \"stream\": True,\n # reasoning、temperature 等其他参数\n}",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ncode\ncode\nrequest = {\n \"model\": \"...\",\n \"messages\": [...],\n \"tools\": [...],\n \"max_tokens\": 16000,\n \"stream\": True,\n # reasoning、temperature 等其他参数\n}",
     "blockTypes": [
       "code"
     ],
@@ -16018,16 +16018,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_c23dcf6dc8a1454c5731c41e",
-    "contentHash": "sha256:77023506b29b56734c63f5489e762d3299d954c3d9941d4468feeb2ce3898e04"
+    "contentHash": "sha256:bb85c9527d844856450cf75cda985f4818f7e4c9f50b6ffb0b3c3509e5f3e6ac"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16047,7 +16047,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "Provider 返回响应\n ↓\n统一转换成 assistant_message\n ↓\n响应是否 incomplete / length / content_filter？\n ├─ 是 → 继续、重试、恢复或失败\n └─ 否\n ↓\n是否有 tool_calls？\n ├─ 有\n │ ├─ 校验工具名和参数\n │ ├─ 执行工具\n │ ├─ 追加 tool result\n │ └─ continue 下一 Iteration\n │\n └─ 没有\n ↓\n content 是否有可见文本？\n ├─ 没有 → 空响应恢复、重试或 fallback\n └─ 有\n ↓\n 是否触发继续执行规则？\n ├─ 是 → 添加内部提示，continue\n └─ 否 → 接受为最终答案，break",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ncode\ncode\nProvider 返回响应\n ↓\n统一转换成 assistant_message\n ↓\n响应是否 incomplete / length / content_filter？\n ├─ 是 → 继续、重试、恢复或失败\n └─ 否\n ↓\n是否有 tool_calls？\n ├─ 有\n │ ├─ 校验工具名和参数\n │ ├─ 执行工具\n │ ├─ 追加 tool result\n │ └─ continue 下一 Iteration\n │\n └─ 没有\n ↓\n content 是否有可见文本？\n ├─ 没有 → 空响应恢复、重试或 fallback\n └─ 有\n ↓\n 是否触发继续执行规则？\n ├─ 是 → 添加内部提示，continue\n └─ 否 → 接受为最终答案，break",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ncode\ncode\nProvider 返回响应\n ↓\n统一转换成 assistant_message\n ↓\n响应是否 incomplete / length / content_filter？\n ├─ 是 → 继续、重试、恢复或失败\n └─ 否\n ↓\n是否有 tool_calls？\n ├─ 有\n │ ├─ 校验工具名和参数\n │ ├─ 执行工具\n │ ├─ 追加 tool result\n │ └─ continue 下一 Iteration\n │\n └─ 没有\n ↓\n content 是否有可见文本？\n ├─ 没有 → 空响应恢复、重试或 fallback\n └─ 有\n ↓\n 是否触发继续执行规则？\n ├─ 是 → 添加内部提示，continue\n └─ 否 → 接受为最终答案，break",
     "blockTypes": [
       "code"
     ],
@@ -16058,16 +16058,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_9230cd19984a0f1322f3834d",
-    "contentHash": "sha256:774506e98d070ca903fcc37a84f7c0dc219cdf52104ca8862f507feda8503a10"
+    "contentHash": "sha256:f7257e5c6cd3d08d4cbe9096388d292e2f5ca320e56886d13887a9e3b7fc5cb0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16087,7 +16087,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "其中，",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ntext\nparagraph\n其中，",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ntext\nparagraph\n其中，",
     "blockTypes": [
       "paragraph"
     ],
@@ -16098,16 +16098,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_1fd6a634416ade159482c42d",
-    "contentHash": "sha256:c27dec2498575f4418cd831b93469eb617f3121e56c7c717399aa641a127ad20"
+    "contentHash": "sha256:3c3f30a749f21a66fc7a308a15da1c0ac480a8c956bd67d49a9cc2114fa7f869"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16127,7 +16127,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "length\n 模型写到一半，输出额度用完\n → 尝试续写\n\nincomplete\n Provider 声明整个响应尚未完成\n → 保留中间状态并继续请求\n\ncontent_filter\n 安全系统不允许继续生成\n → 尝试 fallback，否则明确终止",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ncode\ncode\nlength\n 模型写到一半，输出额度用完\n → 尝试续写\n\nincomplete\n Provider 声明整个响应尚未完成\n → 保留中间状态并继续请求\n\ncontent_filter\n 安全系统不允许继续生成\n → 尝试 fallback，否则明确终止",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > 一次完整的 Provider 请求\ncode\ncode\nlength\n 模型写到一半，输出额度用完\n → 尝试续写\n\nincomplete\n Provider 声明整个响应尚未完成\n → 保留中间状态并继续请求\n\ncontent_filter\n 安全系统不允许继续生成\n → 尝试 fallback，否则明确终止",
     "blockTypes": [
       "code"
     ],
@@ -16138,16 +16138,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_69153ba78d07ffd9b4ea852f",
-    "contentHash": "sha256:37b55d6101c56aca8cfc9ec77f48b720c45792291c515c86ef57f8fa6a594adb"
+    "contentHash": "sha256:62d4ea3e6369839016a2fc705a8ec5f76d807d59ed590018f7043e3be6e112aa"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16167,7 +16167,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "content 是干净的用户原文，而 api_content 是这一轮真正发送给模型的增强版文本\n\nsidecar：附在主数据 contne 旁边的辅助数据 api_content\n\n假设用户输入：帮我安排一个学习计划\n\nHermes 的外部 MemoryProvider 检索到",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ntext\nquote paragraph\ncontent 是干净的用户原文，而 api_content 是这一轮真正发送给模型的增强版文本\n\nsidecar：附在主数据 contne 旁边的辅助数据 api_content\n\n假设用户输入：帮我安排一个学习计划\n\nHermes 的外部 MemoryProvider 检索到",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ntext\nquote paragraph\ncontent 是干净的用户原文，而 api_content 是这一轮真正发送给模型的增强版文本\n\nsidecar：附在主数据 contne 旁边的辅助数据 api_content\n\n假设用户输入：帮我安排一个学习计划\n\nHermes 的外部 MemoryProvider 检索到",
     "blockTypes": [
       "quote",
       "paragraph"
@@ -16179,16 +16179,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_53a7d75419a43d1c2f2a1e82",
-    "contentHash": "sha256:ccb88d02e4ae012993eafc0c6f5bc61b412b6f53da1989535c913db29316cac1"
+    "contentHash": "sha256:30af41201f35a8c3dd9130379093b038685cf49c14d28f97bb89b9213e50e39a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16208,7 +16208,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "用户是 Agent 开发新手\n用户每天可以学习两小时",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n用户是 Agent 开发新手\n用户每天可以学习两小时",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n用户是 Agent 开发新手\n用户每天可以学习两小时",
     "blockTypes": [
       "code"
     ],
@@ -16219,16 +16219,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_25433345e7faf51430351291",
-    "contentHash": "sha256:8031a62d4b55b07e0a8dcc6e1fd2e438d124e125697a9a3aa5276339818125d9"
+    "contentHash": "sha256:31ee830282c730a7618ed6c8eefd94f0d53aa49c3ecdeb649c2dd9f4748942b2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16248,7 +16248,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "某个插件又提供：",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n某个插件又提供：",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n某个插件又提供：",
     "blockTypes": [
       "paragraph"
     ],
@@ -16259,16 +16259,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_52edf8f0b0ef7e43bf0814bf",
-    "contentHash": "sha256:0d46d0beed3e13263a96d8a9595d0737755900d01e863838cac5a9ffa1b1bf87"
+    "contentHash": "sha256:a3ea158f5519df5bc5be6bab61fae355b6d70930b74ab88f81a3cf18fef08b57"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16288,7 +16288,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "当前课程目标是掌握 Hermes Agent。",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n当前课程目标是掌握 Hermes Agent。",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n当前课程目标是掌握 Hermes Agent。",
     "blockTypes": [
       "code"
     ],
@@ -16299,16 +16299,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_79806f69b53e16eed62de45a",
-    "contentHash": "sha256:ac2fba640a943ec2211ceb275ae50030e93bc904809b256d7d0c91efe4ad904c"
+    "contentHash": "sha256:656d3a92d991f593f783bd097885743fe190c65d742bc791cb247057dfc09e1c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16328,7 +16328,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "模型真正需要看到的是：",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n模型真正需要看到的是：",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n模型真正需要看到的是：",
     "blockTypes": [
       "paragraph"
     ],
@@ -16339,16 +16339,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_6489f43635168c965dce47c8",
-    "contentHash": "sha256:3da7928d750291db0bd7ccfb07b444557d468ba6bf93d497b9f2b9f62c557f0b"
+    "contentHash": "sha256:06b7fd023b4623e676cc3801c0d7c1f606f054085fe04159a682dcf49e5baff9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16368,7 +16368,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。",
     "blockTypes": [
       "code"
     ],
@@ -16379,16 +16379,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_762d89128da01d8b873fc568",
-    "contentHash": "sha256:12c8514dc7cd99754075f6273bf8975fa2099dd0c418e22bdffcf31da4984fe8"
+    "contentHash": "sha256:3a29799a286c096f45786d9e1920466b0cc33e8ea02381ab48217a16c2dbeeb6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16408,7 +16408,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "但 UI 应该只显示用户真正输入的：",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n但 UI 应该只显示用户真正输入的：",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n但 UI 应该只显示用户真正输入的：",
     "blockTypes": [
       "paragraph"
     ],
@@ -16419,16 +16419,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_7c8accfa235f09c0d2e709b5",
-    "contentHash": "sha256:c0e51f535b73728e798dc967571434f825a44a2cfa43a3ae9e90ad43a7963615"
+    "contentHash": "sha256:75ce9e24b16046fff569a0bfab436e2e0a8d324953730eb4ad68f06a0750e1a2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16448,7 +16448,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "帮我安排一个学习计划",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n帮我安排一个学习计划",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ncode\ncode\n帮我安排一个学习计划",
     "blockTypes": [
       "code"
     ],
@@ -16459,16 +16459,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_4814362936de3d69abaa7ee1",
-    "contentHash": "sha256:6d1005eae6836a9437793a3921070170db7ef55e6dcddffea70af5bcf8800a32"
+    "contentHash": "sha256:87d7e3a276ba9b0ed6f8807aae825bff320d16d6b56327b108772cf8f7224771"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16488,7 +16488,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "于是 Hermes需要同时保存两个版本。",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n于是 Hermes需要同时保存两个版本。",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content\ntext\nparagraph\n于是 Hermes需要同时保存两个版本。",
     "blockTypes": [
       "paragraph"
     ],
@@ -16499,16 +16499,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_60aff5cf90a11355bc57daa0",
-    "contentHash": "sha256:385d45a6863cbe0f9134be24dcc86a4971f0e18360c97c0cb6d77d5510da3e97"
+    "contentHash": "sha256:f445b59b2970e22a752f5d595da14fdcd6d6c031729e7da6d9502f7ba0e6fa80"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16529,7 +16529,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "内部消息大致变成：",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntext\nparagraph\n内部消息大致变成：",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntext\nparagraph\n内部消息大致变成：",
     "blockTypes": [
       "paragraph"
     ],
@@ -16540,16 +16540,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_2f1a7b93646843be279fe750",
-    "contentHash": "sha256:cf8b171defa8b55c279413df48aff359f3982220e098ff2e91ac80760bbbcb8d"
+    "contentHash": "sha256:13e05cd3eb9aaad185c3834975b2658088cb78f5805687607c2cdf1852f0fc61"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16570,7 +16570,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "{\n \"role\": \"user\",\n\n # 用户真正输入的内容\n \"content\": \"帮我安排一个学习计划\",\n\n # 真正发送给模型的增强内容\n \"api_content\": \"\"\"\n帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。\n\"\"\"\n}",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ncode\ncode\n{\n \"role\": \"user\",\n\n # 用户真正输入的内容\n \"content\": \"帮我安排一个学习计划\",\n\n # 真正发送给模型的增强内容\n \"api_content\": \"\"\"\n帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。\n\"\"\"\n}",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ncode\ncode\n{\n \"role\": \"user\",\n\n # 用户真正输入的内容\n \"content\": \"帮我安排一个学习计划\",\n\n # 真正发送给模型的增强内容\n \"api_content\": \"\"\"\n帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。\n\"\"\"\n}",
     "blockTypes": [
       "code"
     ],
@@ -16581,16 +16581,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_e642b462d216dca18950701b",
-    "contentHash": "sha256:63bea09591c73fee7635edd7df4f15ce01f4e53cb9548ff89b6a22e1f9cbf863"
+    "contentHash": "sha256:4a1b3344cdacd951933ab556a701045721f48ea73711cf4be741c0251703c6fa"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16611,7 +16611,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "对应关系：",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntext\nparagraph\n对应关系：",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntext\nparagraph\n对应关系：",
     "blockTypes": [
       "paragraph"
     ],
@@ -16622,16 +16622,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_79276454927b3d153b868049",
-    "contentHash": "sha256:59a4392e0b15985fd13f2461d0613513185447f36260e10a102176ef909da09c"
+    "contentHash": "sha256:5edf50cef83ae1a34437ed409946f3cf40a36317df27b421587528d0e239d34c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16652,7 +16652,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "字段 | 用途\ncontent | UI 展示、聊天记录、会话搜索\napi_content | 重放当时真正发送给模型的文本",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntable\ntable\n字段 | 用途\ncontent | UI 展示、聊天记录、会话搜索\napi_content | 重放当时真正发送给模型的文本",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntable\ntable\n字段 | 用途\ncontent | UI 展示、聊天记录、会话搜索\napi_content | 重放当时真正发送给模型的文本",
     "blockTypes": [
       "table"
     ],
@@ -16663,16 +16663,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_74706fb98cfbd198447f4c5f",
-    "contentHash": "sha256:a41d82a0407d55acfe08ac3946fc38b3cd444936458c8edd82b1b9a285d4bf59"
+    "contentHash": "sha256:932ac41e6eef8ff2dcd124d62e0cf35c753747d7101d01914cef42f00990b592"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16693,7 +16693,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "api_content 是 Hermes内部字段，不是 OpenAI、Anthropic 等 Provider 的标准字段。",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntext\nparagraph\napi_content 是 Hermes内部字段，不是 OpenAI、Anthropic 等 Provider 的标准字段。",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content > content 和 api_content\ntext\nparagraph\napi_content 是 Hermes内部字段，不是 OpenAI、Anthropic 等 Provider 的标准字段。",
     "blockTypes": [
       "paragraph"
     ],
@@ -16704,16 +16704,16 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_c3211036e0630d05ab6ce393",
-    "contentHash": "sha256:9035196ceb406ef946e9b17812fe9fbf9569c5edd9ac7f3626e974c8895856e5"
+    "contentHash": "sha256:5ff9e6dc54ed9fb26c125a0a946b1910ea140980bd32dd488ff0922cb410c033"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
-    "postId": "Harmes-Agent",
-    "postTitle": "Harmes-Agent",
+    "postId": "Hermes-Agent",
+    "postTitle": "Hermes-Agent",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
-      "Harmes"
+      "Hermes"
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
     "profile": "generic-article",
@@ -16734,7 +16734,7 @@
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
     "content": "api_content\n=\n用户原始 content\n+ 外部 MemoryProvider 本轮检索结果\n+ pre_llm_call 插件上下文",
-    "retrievalText": "Harmes-Agent\n从零开始——AI应用开发 Harmes\ngeneric-article\nAgent Loop > API Content > api_content 的内容来源\ncode\ncode\napi_content\n=\n用户原始 content\n+ 外部 MemoryProvider 本轮检索结果\n+ pre_llm_call 插件上下文",
+    "retrievalText": "Hermes-Agent\n从零开始——AI应用开发 Hermes\ngeneric-article\nAgent Loop > API Content > api_content 的内容来源\ncode\ncode\napi_content\n=\n用户原始 content\n+ 外部 MemoryProvider 本轮检索结果\n+ pre_llm_call 插件上下文",
     "blockTypes": [
       "code"
     ],
@@ -16745,7 +16745,7 @@
     "resourceLinks": [],
     "metadataOnly": false,
     "id": "chunk_aebb5cc1fd84c86ef4627fc4",
-    "contentHash": "sha256:f86d3ae8c018e3e4c082335ee19798d1e9fb3a402378b97fcc213bb12d3f4cc0"
+    "contentHash": "sha256:fc46f1fa027966bbcb9379d63de447cf82ab81240eee5a9d848efd6053bf5e72"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/15/human-in-the-loop/",
