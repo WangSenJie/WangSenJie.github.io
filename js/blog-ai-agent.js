@@ -350,15 +350,20 @@
     }
 
     const continuation = /继续|接着|展开|详细(?:说|讲|解释)|再(?:说|讲|解释)|然后呢/.test(question);
-    const pronoun = /它|这个|那个|上述|前面(?:的)?/.test(question);
-    if (!continuation && !pronoun) {
+    const conceptPronoun = /(?:它|他|她|其)(?=的|有|是|能|会|可|应|如何|怎么|怎样|为什么|为何|哪些|什么|呢|和|与|跟|相比|[，。！？?]|$)|(?:这个|那个|上述|前面(?:提到|说到)?的?)(?:模型|方法|算法|框架|概念|技术|主题|问题|机制|系统|过程|(?=有|是|能|会|可|应|如何|怎么|怎样|为什么|为何|哪些|什么|呢|[，。！？?]|$))/.test(question);
+    if (!continuation && !conceptPronoun) {
       return { question, mode, context };
     }
 
     const anchor = references[0] || null;
+    const topic = references.length
+      ? inferConversationTopic(state.lastStandaloneQuery) ||
+        anchor && anchor.title ||
+        ''
+      : '';
     if (
-      (pronoun && !anchor) ||
-      (!anchor && !state.lastStandaloneQuery)
+      (conceptPronoun && !topic) ||
+      (!topic && !state.lastStandaloneQuery)
     ) {
       return {
         clarification: '我还不确定你指的是哪个概念或哪篇文章。可以补充一下名称吗？',
@@ -368,22 +373,45 @@
       };
     }
 
-    const anchorTitle = anchor ? `《${anchor.title}》` : state.lastStandaloneQuery;
-    const rewritten = pronoun
-      ? question.replace(/它|这个|那个|上述|前面(?:的)?/g, anchorTitle)
-      : `${state.lastStandaloneQuery || anchorTitle}：${question}`;
+    const replaceTopic = () => topic;
+    const rewritten = conceptPronoun
+      ? question
+        .replace(
+          /(?:这个|那个|上述|前面(?:提到|说到)?的?)(?:模型|方法|算法|框架|概念|技术|主题|问题|机制|系统|过程)/g,
+          replaceTopic
+        )
+        .replace(
+          /(?:它|他|她|其)(?=的|有|是|能|会|可|应|如何|怎么|怎样|为什么|为何|哪些|什么|呢|和|与|跟|相比|[，。！？?]|$)|(?:这个|那个|上述|前面(?:提到|说到)?的?)(?=有|是|能|会|可|应|如何|怎么|怎样|为什么|为何|哪些|什么|呢|[，。！？?]|$)/g,
+          replaceTopic
+        )
+      : `${topic || state.lastStandaloneQuery}：${question}`;
 
     return {
       question: rewritten,
-      mode: anchor ? 'page' : mode,
-      context: anchor
-        ? {
-            title: anchor.title,
-            url: anchor.url,
-            description: ''
-          }
-        : context
+      mode,
+      context
     };
+  }
+
+  function inferConversationTopic(value) {
+    let text = String(value || '')
+      .replace(/[《》]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .replace(/[，。；：！？?、,.!]+$/g, '')
+      .trim();
+    if (!text) return '';
+    text = text.replace(
+      /^(?:请|麻烦|帮我|给我)?\s*(?:介绍|解释|说明|讲讲|说说)(?:一下)?\s*/,
+      ''
+    ).trim();
+    const definition = text.match(/^(?:什么是|何为)\s*(.{2,160})$/);
+    if (definition) return definition[1].replace(/的$/g, '').trim();
+    const subject = text.match(
+      /^(.{2,160}?)(?:的)?(?:是什么|有哪些|有什么|有何|如何|怎么|怎样|为什么|为何|是否|能否|包含什么|包括什么)/
+    );
+    if (subject) return subject[1].replace(/的$/g, '').trim();
+    return text.length <= 160 ? text : '';
   }
 
   function storage() {
@@ -1205,6 +1233,9 @@
         answer: result.answer,
         citations: Array.isArray(result.citations) ? result.citations : [],
         claims: Array.isArray(result.claims) ? result.claims : [],
+        unansweredSubquestions: Array.isArray(result.unansweredSubquestions)
+          ? result.unansweredSubquestions
+          : [],
         related: Array.isArray(result.related) ? result.related : [],
         comparison: result.comparison && typeof result.comparison === 'object'
           ? result.comparison
@@ -1288,28 +1319,21 @@
 
   function renderAnswerBody(result) {
     const citations = Array.isArray(result.citations) ? result.citations : [];
-    const citationsById = new Map(citations.map((citation, index) => [
-      String(citation && citation.chunkId || ''),
-      { citation, index: index + 1 }
-    ]));
-    const claims = (Array.isArray(result.claims) ? result.claims : [])
-      .map(claim => {
-        const text = compactText(claim && claim.text, 600);
-        const citationId = Array.isArray(claim && claim.citationIds)
-          ? String(claim.citationIds[0] || '')
-          : '';
-        const linked = citationsById.get(citationId);
-        if (!text || !linked) return '';
-        const url = safePostUrl(linked.citation && linked.citation.url);
-        const citationLink = url
-          ? `<a class="blog-ai-agent__claim-citation" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="查看结论引用 ${linked.index}">[${linked.index}]</a>`
-          : `<span class="blog-ai-agent__claim-citation">[${linked.index}]</span>`;
-        return `<p class="blog-ai-agent__claim">${escapeHtml(text)} ${citationLink}</p>`;
-      })
-      .filter(Boolean);
-
-    if (claims.length) return claims.join('');
-    return escapeHtml(result.answer || '');
+    const answer = String(result.answer || '').trim();
+    if (!answer) return '';
+    const linked = escapeHtml(answer).replace(/\[(\d+)\]/g, (marker, value) => {
+      const index = Number(value);
+      const citation = citations[index - 1];
+      if (!citation) return marker;
+      const url = safePostUrl(citation.url);
+      return url
+        ? `<a class="blog-ai-agent__claim-citation" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" aria-label="查看回答引用 ${index}">[${index}]</a>`
+        : `<span class="blog-ai-agent__claim-citation">[${index}]</span>`;
+    });
+    return linked
+      .split(/\n+/)
+      .map(line => `<p class="blog-ai-agent__claim">${line.replace(/^-\s*/, '')}</p>`)
+      .join('');
   }
 
   function safeCodeAnchor(value) {

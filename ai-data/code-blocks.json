@@ -1081,10 +1081,7 @@
     "contextChunkIds": [
       "chunk_876ef1338acd6a35295b559d",
       "chunk_db3f665c8616795d854881f2",
-      "chunk_b1a8f9c3114700a7fe07de03",
-      "chunk_d2b7f13ce46ad88a6e396737",
-      "chunk_1103edb2d6e511ecf7823256",
-      "chunk_31e15ff4145fea0f34dc2152"
+      "chunk_b1a8f9c3114700a7fe07de03"
     ],
     "contentHash": "sha256:c846afebb94f12b9b6d375c4b5c9d1e6493998ae21646ddb3b2542cabe08afe0"
   },
@@ -1334,8 +1331,7 @@
     "sourceLineStart": 270,
     "sourceLineEnd": 278,
     "contextChunkIds": [
-      "chunk_a1dededa2e7117c820cf1133",
-      "chunk_02111af5ead4d6253237076a"
+      "chunk_a1dededa2e7117c820cf1133"
     ],
     "contentHash": "sha256:d65ca8f286199e94e55419b87101ae78ea68d326fa8ff4fee3f11e46b9555e1a"
   },
@@ -1447,8 +1443,7 @@
     "sourceLineStart": 328,
     "sourceLineEnd": 330,
     "contextChunkIds": [
-      "chunk_637a9ecf30364e42e105222a",
-      "chunk_045f24a4aca924bf1d3fa0be"
+      "chunk_637a9ecf30364e42e105222a"
     ],
     "contentHash": "sha256:2ce247748e65c58882bcf298e54eec8124ad351c79c8ef90ea06861345b70b38"
   },
@@ -1470,8 +1465,7 @@
     "sourceLineStart": 332,
     "sourceLineEnd": 336,
     "contextChunkIds": [
-      "chunk_637a9ecf30364e42e105222a",
-      "chunk_045f24a4aca924bf1d3fa0be"
+      "chunk_637a9ecf30364e42e105222a"
     ],
     "contentHash": "sha256:617758bfd6999585db10aa5815586292312aaba11e0943799117ca75e0aaf6f1"
   },
@@ -1516,12 +1510,11 @@
     "sourceLineStart": 382,
     "sourceLineEnd": 388,
     "contextChunkIds": [
-      "chunk_de3e6f75bbf3d86d21a9fee5",
+      "chunk_697d50ed874ed2d6ccf16a38",
       "chunk_5552708fe476b3d86d581a50",
       "chunk_e42c93b13ea46ff569c2063f",
       "chunk_85e58a5dd8bca0d55052cbc6",
-      "chunk_27e657a743879665957ac51e",
-      "chunk_e2c238c66388c2519bc6d159"
+      "chunk_27e657a743879665957ac51e"
     ],
     "contentHash": "sha256:24de77657102f5cae292a02f1c304cc6226d8c60d0e4147350374c27180a34ce"
   },
@@ -1703,12 +1696,456 @@
     "contextChunkIds": [
       "chunk_05bb6299e3c3e70d4d6533c1",
       "chunk_397663719eedc7b20d3d3951",
-      "chunk_001570bf0a07254b19919956",
-      "chunk_719f455a1b1417913f6176cf",
-      "chunk_ae757e623f05e7839ca542bc",
-      "chunk_75ebb0775a6d12d15e298bf3"
+      "chunk_001570bf0a07254b19919956"
     ],
     "contentHash": "sha256:ebc25fda732cdf40de96d8e934e56c0edf21bf8ce9795401becf3972fb32f151"
+  },
+  {
+    "id": "code_3d224562ee4e5d09e4ae4ed6",
+    "anchor": "blog-ai-code-3d224562ee4e5d09e4ae4ed6",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "初始化 Agent",
+    "headingPath": [
+      "Agent Loop",
+      "初始化 Agent"
+    ],
+    "ordinal": 1,
+    "language": "text",
+    "code": "Provider + Model\nTransport\nTools / Toolsets\nContextEngine\nMemoryManager\nSessionDB（可选注入）\nCallbacks\nIterationBudget\n",
+    "sourceLineStart": 25,
+    "sourceLineEnd": 34,
+    "contextChunkIds": [
+      "chunk_60488f62c04469a6ebf690ed",
+      "chunk_efcc970a5cefc2a3488b62a4"
+    ],
+    "contentHash": "sha256:a19dfe4def621889b995151da2030c99d4e38f9844511b1b15257ec2ef701fff"
+  },
+  {
+    "id": "code_30e89d64df17d81e634598f2",
+    "anchor": "blog-ai-code-30e89d64df17d81e634598f2",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "构造 TurnContext",
+    "headingPath": [
+      "Agent Loop",
+      "构造 TurnContext"
+    ],
+    "ordinal": 1,
+    "language": "text",
+    "code": "恢复会话\n  → 清理用户输入\n  → 恢复或构造 system prompt\n  → 检查是否需要提前压缩\n  → 执行 pre_llm_call 插件\n  → 预取长期记忆\n  → 有 SessionDB 时保存用户消息\n",
+    "sourceLineStart": 47,
+    "sourceLineEnd": 55,
+    "contextChunkIds": [
+      "chunk_cfb0e7fb7972febb868ac582",
+      "chunk_bbcdc8e41c04402f96bd5f02"
+    ],
+    "contentHash": "sha256:79a0ad5dbf5be6eb98b1ad312cacc9b95ab44bbfd0699287746af196863affde"
+  },
+  {
+    "id": "code_7270b908455971360dd51e7a",
+    "anchor": "blog-ai-code-7270b908455971360dd51e7a",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 1,
+    "language": "text",
+    "code": "用户发送消息\n    ↓\nbuild_turn_context()\n    ↓\n_cached_system_prompt 是否存在？\n    ├─ 存在：直接复用\n    └─ 不存在：\n         ↓\n       SessionDB 中是否保存过？\n         ├─ 有：原样恢复\n         └─ 无：build_system_prompt()\n                  ↓\n             build_system_prompt_parts()\n                  ↓\n       stable + context + volatile\n                  ↓\n             缓存并写入 SessionDB\n    ↓\n每次调用模型时：\nsystem prompt + 对话历史 + 当前用户消息\n",
+    "sourceLineStart": 62,
+    "sourceLineEnd": 83,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:db1cae0845aa92b06b88d29a6cc2a3134fe1cb7cf8e87298852d3da9e8f440d7"
+  },
+  {
+    "id": "code_f9a32894b1b8821009beed12",
+    "anchor": "blog-ai-code-f9a32894b1b8821009beed12",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 2,
+    "language": "text",
+    "code": "加载了 memory\n    → 加入 Memory 使用说明\n\n加载了 session_search\n    → 加入历史会话搜索说明\n\n加载了 skill_manage\n    → 加入 Skill 管理说明\n",
+    "sourceLineStart": 102,
+    "sourceLineEnd": 111,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:c3df694cfd5a7c4cf1a14f5ddcf7ec99e446f236aa6cd8610f6f9940a6307613"
+  },
+  {
+    "id": "code_d68ca489f3465cc10c4ca1dc",
+    "anchor": "blog-ai-code-d68ca489f3465cc10c4ca1dc",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 3,
+    "language": "text",
+    "code": "valid_tool_names\n      │\n      ├─ 有没有 skill_view 等工具？\n      │      └─ 决定是否显示整个 Skill 索引\n      │\n      └─ 当前有哪些执行能力？\n             └─ 决定具体显示哪些 Skill\n",
+    "sourceLineStart": 121,
+    "sourceLineEnd": 129,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:576042af6e1a8aa128ee86e35d02c95dc9e6b8f78cf2d4f5bc4a4247106d940f"
+  },
+  {
+    "id": "code_fc5ea433716d95ecda3a0526",
+    "anchor": "blog-ai-code-fc5ea433716d95ecda3a0526",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 4,
+    "language": "text",
+    "code": "build_system_prompt_parts()\n    │\n    ├─ 创建 context_parts\n    │\n    ├─ 加入工作区快照\n    │\n    ├─ 加入可选 caller system_message\n    │\n    └─ build_context_files_prompt()\n           │\n           ├─ 确定 cwd\n           ├─ 按优先级查找文件\n           ├─ 读取文件\n           ├─ 安全扫描\n           ├─ 长度截断\n           └─ 包装成 \"# Project Context\"\n                    │\n                    ↓\n          context_parts.append(...)\n",
+    "sourceLineStart": 141,
+    "sourceLineEnd": 161,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:25e757c921b3e3b166cc059a9f2554a7882c17f509ff635220f41dbe35c12ece"
+  },
+  {
+    "id": "code_3ae9c285a1039680965d214b",
+    "anchor": "blog-ai-code-3ae9c285a1039680965d214b",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 5,
+    "language": "text",
+    "code": "当前工作目录\n是否是 Git 仓库\n仓库状态\n项目类型\n工作区相关 Coding 指导\n",
+    "sourceLineStart": 166,
+    "sourceLineEnd": 172,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:302821715fba2208dcc07b9132f4357aff5cebf8b43e53db755016f7ca4aef16"
+  },
+  {
+    "id": "code_42ec5222cefeee1445bfa2cd",
+    "anchor": "blog-ai-code-42ec5222cefeee1445bfa2cd",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 6,
+    "language": "python",
+    "code": "CODE_REVIEW_RULES = \"\"\"\n你是一名代码审查 Agent。\n只分析代码，不修改文件。\n重点检查安全性、正确性和性能。\n按严重程度输出问题。\n\"\"\"\n",
+    "sourceLineStart": 179,
+    "sourceLineEnd": 186,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:5ae0f38cd195725d53fd131f786a3934b995340f8ac3570d440c09d6a61f484f"
+  },
+  {
+    "id": "code_f97c3e626f12055a2756160f",
+    "anchor": "blog-ai-code-f97c3e626f12055a2756160f",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 7,
+    "language": "python",
+    "code": "result = agent.run_conversation(\n    user_message=user_input,\n    system_message=CODE_REVIEW_RULES,\n)\n",
+    "sourceLineStart": 189,
+    "sourceLineEnd": 194,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:c599707876eccf1a42acef633fc6f970e407739b4fda418f3f7c9ac576d1484b"
+  },
+  {
+    "id": "code_78113b355cfd2374cc4aa79d",
+    "anchor": "blog-ai-code-78113b355cfd2374cc4aa79d",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "组装 system prompt",
+    "headingPath": [
+      "Agent Loop",
+      "组装 system prompt"
+    ],
+    "ordinal": 8,
+    "language": "text",
+    "code": ".hermes.md / HERMES.md\nAGENTS.md\nCLAUDE.md\n.cursorrules / .cursor/rules\n",
+    "sourceLineStart": 199,
+    "sourceLineEnd": 204,
+    "contextChunkIds": [
+      "chunk_1f0245bcd113e6b9318794cb",
+      "chunk_7163a71f72a5dc147ecd9cd7",
+      "chunk_3d63a83e2c3a637d3d6615e3",
+      "chunk_fdb7b45f95b31af67e82d2b6"
+    ],
+    "contentHash": "sha256:0cea9815fb47b4c9fc83a57bca23ba7bff3318f514c817e0ae58728140940f87"
+  },
+  {
+    "id": "code_429424619464bdeca9f81d52",
+    "anchor": "blog-ai-code-429424619464bdeca9f81d52",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "一次完整的 Provider 请求",
+    "headingPath": [
+      "Agent Loop",
+      "一次完整的 Provider 请求"
+    ],
+    "ordinal": 1,
+    "language": "python",
+    "code": "request = {\n    \"model\": \"...\",\n    \"messages\": [...],\n    \"tools\": [...],\n    \"max_tokens\": 16000,\n    \"stream\": True,\n    # reasoning、temperature 等其他参数\n}\n",
+    "sourceLineStart": 218,
+    "sourceLineEnd": 227,
+    "contextChunkIds": [
+      "chunk_c5ce355c440e2644c39dfaa1",
+      "chunk_1fd6a634416ade159482c42d"
+    ],
+    "contentHash": "sha256:e47171876b953cbc3be5dde25e33af73b1d1f2bdfd5465f4b83b4734db8e360a"
+  },
+  {
+    "id": "code_ced960fd3fb5c02a8708f1d2",
+    "anchor": "blog-ai-code-ced960fd3fb5c02a8708f1d2",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "一次完整的 Provider 请求",
+    "headingPath": [
+      "Agent Loop",
+      "一次完整的 Provider 请求"
+    ],
+    "ordinal": 2,
+    "language": "text",
+    "code": "Provider 返回响应\n        ↓\n统一转换成 assistant_message\n        ↓\n响应是否 incomplete / length / content_filter？\n   ├─ 是 → 继续、重试、恢复或失败\n   └─ 否\n        ↓\n是否有 tool_calls？\n   ├─ 有\n   │   ├─ 校验工具名和参数\n   │   ├─ 执行工具\n   │   ├─ 追加 tool result\n   │   └─ continue 下一 Iteration\n   │\n   └─ 没有\n       ↓\n     content 是否有可见文本？\n       ├─ 没有 → 空响应恢复、重试或 fallback\n       └─ 有\n           ↓\n         是否触发继续执行规则？\n           ├─ 是 → 添加内部提示，continue\n           └─ 否 → 接受为最终答案，break\n",
+    "sourceLineStart": 229,
+    "sourceLineEnd": 254,
+    "contextChunkIds": [
+      "chunk_c5ce355c440e2644c39dfaa1",
+      "chunk_1fd6a634416ade159482c42d"
+    ],
+    "contentHash": "sha256:c7c0dfc55e7e156100c4cb13904169d0ac0f78d6bac2b7649128500c55f8737d"
+  },
+  {
+    "id": "code_e8bea85708901a45a976b9cf",
+    "anchor": "blog-ai-code-e8bea85708901a45a976b9cf",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "一次完整的 Provider 请求",
+    "headingPath": [
+      "Agent Loop",
+      "一次完整的 Provider 请求"
+    ],
+    "ordinal": 3,
+    "language": "text",
+    "code": "length\n    模型写到一半，输出额度用完\n    → 尝试续写\n\nincomplete\n    Provider 声明整个响应尚未完成\n    → 保留中间状态并继续请求\n\ncontent_filter\n    安全系统不允许继续生成\n    → 尝试 fallback，否则明确终止\n",
+    "sourceLineStart": 258,
+    "sourceLineEnd": 270,
+    "contextChunkIds": [
+      "chunk_c5ce355c440e2644c39dfaa1",
+      "chunk_1fd6a634416ade159482c42d"
+    ],
+    "contentHash": "sha256:c2acac59273a3b6ac27c413afb3908183bf35a2e039fa381089113488c864030"
+  },
+  {
+    "id": "code_5003f32d68900f3d67062a53",
+    "anchor": "blog-ai-code-5003f32d68900f3d67062a53",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "API Content",
+    "headingPath": [
+      "Agent Loop",
+      "API Content"
+    ],
+    "ordinal": 1,
+    "language": "text",
+    "code": "用户是 Agent 开发新手\n用户每天可以学习两小时\n",
+    "sourceLineStart": 282,
+    "sourceLineEnd": 285,
+    "contextChunkIds": [
+      "chunk_53a7d75419a43d1c2f2a1e82",
+      "chunk_52edf8f0b0ef7e43bf0814bf",
+      "chunk_6489f43635168c965dce47c8",
+      "chunk_7c8accfa235f09c0d2e709b5",
+      "chunk_60aff5cf90a11355bc57daa0"
+    ],
+    "contentHash": "sha256:78309b85ced217c2526a98ed9eb2dcf2ef7c7ff6297c6cd5d91c6e994d1dd018"
+  },
+  {
+    "id": "code_0be8b7800bf1437cd5602edb",
+    "anchor": "blog-ai-code-0be8b7800bf1437cd5602edb",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "API Content",
+    "headingPath": [
+      "Agent Loop",
+      "API Content"
+    ],
+    "ordinal": 2,
+    "language": "text",
+    "code": "当前课程目标是掌握 Hermes Agent。\n",
+    "sourceLineStart": 289,
+    "sourceLineEnd": 291,
+    "contextChunkIds": [
+      "chunk_53a7d75419a43d1c2f2a1e82",
+      "chunk_52edf8f0b0ef7e43bf0814bf",
+      "chunk_6489f43635168c965dce47c8",
+      "chunk_7c8accfa235f09c0d2e709b5",
+      "chunk_60aff5cf90a11355bc57daa0"
+    ],
+    "contentHash": "sha256:5cab74c2e9afdc30d1d04278d0d5af9547e0bea94dcc8bf61344ef2a6d9cddb2"
+  },
+  {
+    "id": "code_cfa40e4f9afc413f21dce64a",
+    "anchor": "blog-ai-code-cfa40e4f9afc413f21dce64a",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "API Content",
+    "headingPath": [
+      "Agent Loop",
+      "API Content"
+    ],
+    "ordinal": 3,
+    "language": "text",
+    "code": "帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。\n",
+    "sourceLineStart": 295,
+    "sourceLineEnd": 304,
+    "contextChunkIds": [
+      "chunk_53a7d75419a43d1c2f2a1e82",
+      "chunk_52edf8f0b0ef7e43bf0814bf",
+      "chunk_6489f43635168c965dce47c8",
+      "chunk_7c8accfa235f09c0d2e709b5",
+      "chunk_60aff5cf90a11355bc57daa0"
+    ],
+    "contentHash": "sha256:e6b1825fbd480be3d02b7c4be0440873058008a1580b8ed5eb8edbe2e93eb54f"
+  },
+  {
+    "id": "code_6b7926eda576d4117c43a1cd",
+    "anchor": "blog-ai-code-6b7926eda576d4117c43a1cd",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "API Content",
+    "headingPath": [
+      "Agent Loop",
+      "API Content"
+    ],
+    "ordinal": 4,
+    "language": "text",
+    "code": "帮我安排一个学习计划\n",
+    "sourceLineStart": 308,
+    "sourceLineEnd": 310,
+    "contextChunkIds": [
+      "chunk_53a7d75419a43d1c2f2a1e82",
+      "chunk_52edf8f0b0ef7e43bf0814bf",
+      "chunk_6489f43635168c965dce47c8",
+      "chunk_7c8accfa235f09c0d2e709b5",
+      "chunk_60aff5cf90a11355bc57daa0"
+    ],
+    "contentHash": "sha256:9708a2c9f68856069ea69434c1b25cc91ded97cf2e420116d415096a771fba39"
+  },
+  {
+    "id": "code_e1a2602f16cc503396d93f21",
+    "anchor": "blog-ai-code-e1a2602f16cc503396d93f21",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "content 和 api_content",
+    "headingPath": [
+      "Agent Loop",
+      "API Content",
+      "content 和 api_content"
+    ],
+    "ordinal": 1,
+    "language": "text",
+    "code": "{\n    \"role\": \"user\",\n\n    # 用户真正输入的内容\n    \"content\": \"帮我安排一个学习计划\",\n\n    # 真正发送给模型的增强内容\n    \"api_content\": \"\"\"\n帮我安排一个学习计划\n\n[相关记忆]\n用户是 Agent 开发新手。\n用户每天可以学习两小时。\n\n[插件上下文]\n当前课程目标是掌握 Hermes Agent。\n\"\"\"\n}\n",
+    "sourceLineStart": 318,
+    "sourceLineEnd": 337,
+    "contextChunkIds": [
+      "chunk_2f1a7b93646843be279fe750",
+      "chunk_79276454927b3d153b868049",
+      "chunk_74706fb98cfbd198447f4c5f",
+      "chunk_c3211036e0630d05ab6ce393"
+    ],
+    "contentHash": "sha256:2440806055360cfd703e3bb6f3737b9da8ad051b7d52b7a2c630aa8842d41579"
+  },
+  {
+    "id": "code_2cb33bc5947b0820a4c482a6",
+    "anchor": "blog-ai-code-2cb33bc5947b0820a4c482a6",
+    "postId": "Harmes-Agent",
+    "postTitle": "Harmes-Agent",
+    "postUrl": "https://wangsenjie.github.io/2026/07/30/hermes-agent/",
+    "sectionTitle": "api_content 的内容来源",
+    "headingPath": [
+      "Agent Loop",
+      "API Content",
+      "api_content 的内容来源"
+    ],
+    "ordinal": 1,
+    "language": "text",
+    "code": "api_content\n=\n用户原始 content\n+ 外部 MemoryProvider 本轮检索结果\n+ pre_llm_call 插件上下文\n",
+    "sourceLineStart": 350,
+    "sourceLineEnd": 356,
+    "contextChunkIds": [],
+    "contentHash": "sha256:6ea2e4b49f1392dba4bbf02b4fbc11bf6629fd8500fca6b6f87537afde0ff07a"
   },
   {
     "id": "code_964f8f68a3ad7b8a1dda42fb",

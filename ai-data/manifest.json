@@ -1,28 +1,27 @@
 {
   "schemaVersion": 1,
-  "corpusVersion": "b7e5ef28def6c563467a804f486ef0bf8279e6517599693699b5a45c9da20cf6",
+  "corpusVersion": "f15358bd0f33af1f3d9a532ca0a68a8499d06116b00b82a663b884718036cfcc",
   "files": {
     "posts": {
-      "sha256": "3951188bd19146671fcf1b080e3b90d3f62c813e7978af083d77107d2c3d9485",
-      "count": 71
+      "sha256": "5531b5f781a36c05340e085e84e562bd2cddc57d409cbb4f3a176a2a30e0838c",
+      "count": 72
     },
     "chunks": {
-      "sha256": "497531e17f3994eadf3935631363076e556b378bd32675a9908e4a8c81003ef2",
-      "count": 1904
+      "sha256": "fd4bede7b56f542bdea4d5ef9813e27b6f29d22cc96033ce211cf0a2732be0f8",
+      "count": 1871
     }
   },
   "stats": {
     "sourcePosts": 108,
-    "publishedPosts": 71,
-    "indexedPosts": 71,
-    "indexedChunks": 1904,
+    "publishedPosts": 72,
+    "indexedPosts": 72,
+    "indexedChunks": 1871,
     "skippedUnpublishedPosts": 32,
-    "skippedPostsWithoutUrl": 5,
+    "skippedPostsWithoutUrl": 4,
     "skippedPostsWithoutIndexableContent": 0
   },
   "warnings": {
     "postsWithoutUrl": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
       "/Users/wangsenjie/Sites/blog/source/_posts/概率论/第一章 事件与概率.md",
       "/Users/wangsenjie/Sites/blog/source/_posts/概率论/第三章 随机变量与分布函数.md",
       "/Users/wangsenjie/Sites/blog/source/_posts/概率论/第二章 条件概率与统计独立性.md",
@@ -100,62 +99,61 @@
       ]
     },
     "stats": {
-      "structuredPosts": 71,
-      "structuredBlocks": 2781,
+      "structuredPosts": 72,
+      "structuredBlocks": 2729,
       "blockTypeCounts": {
-        "code": 395,
-        "formula": 459,
+        "code": 414,
+        "formula": 456,
         "image": 46,
-        "list": 348,
-        "paragraph": 1378,
-        "quote": 154,
-        "table": 1
+        "list": 322,
+        "paragraph": 1332,
+        "quote": 157,
+        "table": 2
       },
       "profileCounts": {
-        "generic-article": 56,
+        "generic-article": 57,
         "math-note": 15
       },
       "profileSourceCounts": {
-        "migration-fallback": 56,
+        "migration-fallback": 57,
         "path-rule": 15
       },
       "internalLinkEdges": 20,
       "resolvedInternalLinkEdges": 20,
-      "chunksWithRetrievalText": 1904,
-      "sourceLocatedChunks": 1900,
+      "chunksWithRetrievalText": 1871,
+      "sourceLocatedChunks": 1867,
       "metadataOnlyChunks": 4,
-      "duplicateChunkContents": 55,
-      "parentSections": 451,
+      "duplicateChunkContents": 51,
+      "parentSections": 456,
       "overflowChunks": 3,
       "chunkTypeCounts": {
-        "code": 397,
-        "formula": 92,
-        "formula-context": 356,
+        "code": 416,
+        "formula": 90,
+        "formula-context": 355,
         "image": 10,
-        "list": 404,
+        "list": 379,
         "metadata": 4,
         "proof": 15,
-        "quote": 99,
-        "table": 1,
-        "text": 521,
+        "quote": 102,
+        "table": 2,
+        "text": 493,
         "theorem": 5
       },
       "tokenCount": {
         "min": 1,
-        "p50": 67,
-        "p95": 433,
+        "p50": 69,
+        "p95": 434,
         "max": 1211
       },
       "contentLength": {
         "min": 1,
-        "p50": 101,
+        "p50": 104,
         "p95": 651,
         "max": 2043
       }
     },
     "warnings": {
       "postsWithoutFrontMatter": [
-        "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
         "source/_posts/概率论/第一章 事件与概率.md",
         "source/_posts/概率论/第三章 随机变量与分布函数.md",
         "source/_posts/概率论/第二章 条件概率与统计独立性.md",
@@ -167,6 +165,7 @@
         "source/_posts/Python 数据分析/Pandas数据分析题解汇总.md",
         "source/_posts/frontend/Vue.md",
         "source/_posts/frontend/frontend-basic.md",
+        "source/_posts/从零开始——AI应用开发/Hermes-Agent.md",
         "source/_posts/从零开始——AI应用开发/LangChain/human-in-the-loop.md",
         "source/_posts/从零开始——AI应用开发/LangChain/langchain-basic.md",
         "source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations.md",
