@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#222">
 <meta name="generator" content="Hexo 7.3.0">
   <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
@@ -10,14 +10,14 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=dd19f977">
+<link rel="stylesheet" href="/css/main.css?v=868ad8e5">
 
 
 <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css?v=0038dc97">
 
 <script id="hexo-configurations">
     var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"wangsenjie.github.io","root":"/","scheme":"Muse","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":true,"show_result":true,"style":"flat"},"back2top":{"enable":true,"sidebar":false,"scrollpercent":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":true,"trigger":"auto","top_n_per_article":2,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},"path":"search.xml"};
+    var CONFIG = {"hostname":"wangsenjie.github.io","root":"/","scheme":"Muse","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false,"width":270},"copycode":{"enable":true,"show_result":true,"style":"flat"},"back2top":{"enable":true,"sidebar":false,"scrollpercent":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":true,"trigger":"auto","top_n_per_article":2,"unescape":false,"preload":false},"motion":{"enable":false,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},"path":"search.xml"};
   </script>
 
   <meta name="description" content="LangGraph 入门 —— 状态、路由、Agent 与记忆">
@@ -27,13 +27,13 @@
 <meta property="og:site_name" content="DMH&#39;s Blog">
 <meta property="og:description" content="LangGraph 入门 —— 状态、路由、Agent 与记忆">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://wangsenjie.github.io/2026/07/03/langgraph-foundations/wangsenjie/Sites/blog/source/_posts/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E2%80%94%E2%80%94AI%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/LangChain/langgraph-foundations/Agent.png">
+<meta property="og:image" content="https://wangsenjie.github.io/2026/07/03/langgraph-foundations/Agent.png">
 <meta property="article:published_time" content="2026-07-02T16:00:00.000Z">
-<meta property="article:modified_time" content="2026-07-14T02:53:16.477Z">
+<meta property="article:modified_time" content="2026-12-25T16:23:00.614Z">
 <meta property="article:author" content="DMH">
 <meta property="article:tag" content="数学, 机器学习, 深度学习, 算法, Python, 数据分析, Hexo, NexT">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://wangsenjie.github.io/2026/07/03/langgraph-foundations/wangsenjie/Sites/blog/source/_posts/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E2%80%94%E2%80%94AI%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/LangChain/langgraph-foundations/Agent.png">
+<meta name="twitter:image" content="https://wangsenjie.github.io/2026/07/03/langgraph-foundations/Agent.png">
 
 <link rel="canonical" href="https://wangsenjie.github.io/2026/07/03/langgraph-foundations/">
 
@@ -100,36 +100,19 @@
 </head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
+  <div class="container">
     <div class="headband"></div>
 
     <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="切换导航栏">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
-    </div>
-  </div>
-
-  <div class="site-meta">
-
-    <a href="/" class="brand" rel="start">
-      <span class="logo-line-before"><i></i></span>
-      <h1 class="site-title">DMH's Blog</h1>
-      <span class="logo-line-after"><i></i></span>
-    </a>
-      <p class="site-subtitle" itemprop="description">数学、机器学习与编程笔记</p>
-  </div>
-
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-        <i class="fa fa-search fa-fw fa-lg"></i>
-    </div>
-  </div>
-</div>
-
+      <div class="header-inner"><a href="/" class="brand" rel="start" aria-label="DMH's Blog 首页">
+  <svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true">
+    <path fill="#1c4562" d="M23 3 6 30l16-4z"/>
+    <path fill="#14838e" d="m26 9 1 17 14 4z"/>
+    <path fill="#1c4562" d="M4 32h40l-6 6H11z"/>
+    <path fill="none" stroke="#14838e" stroke-linecap="round" stroke-width="2.4" d="M6 43Q11 40 16 42T26 42T36 42L41 43"/>
+  </svg>
+  <span class="site-title">DMH's Blog</span>
+</a>
 
 
 
@@ -137,42 +120,57 @@
   <ul id="menu" class="main-menu menu">
         <li class="menu-item menu-item-home">
 
-    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a>
+    <a href="/" rel="section">首页</a>
 
   </li>
-        <li class="menu-item menu-item-about">
+        <li class="menu-item menu-item-随记">
 
-    <a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a>
-
-  </li>
-        <li class="menu-item menu-item-tags">
-
-    <a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a>
+    <a href="/journal/" rel="section">随记</a>
 
   </li>
         <li class="menu-item menu-item-categories">
 
-    <a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a>
+    <a href="/categories/" rel="section">分类</a>
 
   </li>
         <li class="menu-item menu-item-archives">
 
-    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a>
+    <a href="/archives/" rel="section">归档</a>
+
+  </li>
+        <li class="menu-item menu-item-tags">
+
+    <a href="/tags/" rel="section">标签</a>
+
+  </li>
+        <li class="menu-item menu-item-about">
+
+    <a href="/about/" rel="section">关于</a>
 
   </li>
         <li class="menu-item menu-item-rss">
 
-    <a href="/subscribe/" rel="section"><i class="fa fa-rss fa-fw"></i>RSS</a>
+    <a href="/subscribe/" rel="section">RSS</a>
 
   </li>
-      <li class="menu-item menu-item-search">
-        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
-        </a>
-      </li>
+
   </ul>
 </nav>
 
-
+<div class="site-tools">
+  <button type="button" class="popup-trigger" aria-label="搜索笔记">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+    <span>搜索笔记</span>
+  </button>
+  <div id="blog-ai-agent-root"></div>
+  <div class="site-nav-toggle">
+    <button type="button" class="toggle" aria-label="切换导航栏" aria-controls="menu" aria-expanded="false">
+      <span class="toggle-line toggle-line-first"></span>
+      <span class="toggle-line toggle-line-middle"></span>
+      <span class="toggle-line toggle-line-last"></span>
+    </button>
+  </div>
+</div>
 
   <div class="search-pop-overlay">
     <div class="popup search-popup">
@@ -202,13 +200,14 @@
     </header>
 
     
-  <div class="back-to-top">
+  <button class="back-to-top" type="button" aria-label="返回顶部">
     <i class="fa fa-arrow-up"></i>
     <span>0%</span>
-  </div>
+  </button>
   <div class="reading-progress-bar"></div>
 
 
+    
     <main class="main">
       <div class="main-inner">
         <div class="content-wrap">
@@ -251,7 +250,7 @@
                   <i class="far fa-calendar-check"></i>
                 </span>
                 <span class="post-meta-item-text">更新于</span>
-                <time title="修改时间：2026-07-14 10:53:16" itemprop="dateModified" datetime="2026-07-14T10:53:16+08:00">2026-07-14</time>
+                <time title="修改时间：2026-12-26 00:23:00" itemprop="dateModified" datetime="2026-12-26T00:23:00+08:00">2026-12-26</time>
               </span>
             <span class="post-meta-item">
               <span class="post-meta-item-icon">
@@ -443,7 +442,7 @@
 <span id="blog-ai-code-24ecd5749d8a71a684d67b44" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line">&#123;</span><br><span class="line">    <span class="string">&quot;messages&quot;</span>: [</span><br><span class="line">        HumanMessage(...),</span><br><span class="line">        AIMessage(tool_calls=[...]),</span><br><span class="line">        ToolMessage(...),</span><br><span class="line">        AIMessage(tool_calls=[...]),</span><br><span class="line">        ToolMessage(...),</span><br><span class="line">        AIMessage(content=<span class="string">&quot;最终答案&quot;</span>)</span><br><span class="line">    ]</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
 <h3 id="4-5-构建图">4.5 构建图</h3>
 <span id="blog-ai-code-374f7268b1b5a534ca4dd0d3" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> langgraph.graph <span class="keyword">import</span> START, StateGraph</span><br><span class="line"><span class="keyword">from</span> langgraph.prebuilt <span class="keyword">import</span> tools_condition</span><br><span class="line"><span class="keyword">from</span> langgraph.prebuilt <span class="keyword">import</span> ToolNode</span><br><span class="line"><span class="keyword">from</span> IPython.display <span class="keyword">import</span> Image, display</span><br><span class="line"></span><br><span class="line"><span class="comment"># Graph</span></span><br><span class="line">builder = StateGraph(MessagesState)</span><br><span class="line"></span><br><span class="line"><span class="comment"># Define nodes: these do the work</span></span><br><span class="line">builder.add_node(<span class="string">&quot;assistant&quot;</span>, assistant)</span><br><span class="line">builder.add_node(<span class="string">&quot;tools&quot;</span>, ToolNode(tools))</span><br><span class="line"></span><br><span class="line"><span class="comment"># Define edges: these determine how the control flow moves</span></span><br><span class="line">builder.add_edge(START, <span class="string">&quot;assistant&quot;</span>)</span><br><span class="line">builder.add_conditional_edges(</span><br><span class="line">    <span class="string">&quot;assistant&quot;</span>,</span><br><span class="line">    <span class="comment"># If the latest message (result) from assistant is a tool call -&gt; tools_condition routes to tools</span></span><br><span class="line">    <span class="comment"># If the latest message (result) from assistant is a not a tool call -&gt; tools_condition routes to END</span></span><br><span class="line">    tools_condition,</span><br><span class="line">)</span><br><span class="line">builder.add_edge(<span class="string">&quot;tools&quot;</span>, <span class="string">&quot;assistant&quot;</span>)</span><br><span class="line">react_graph = builder.<span class="built_in">compile</span>()</span><br><span class="line"></span><br><span class="line"><span class="comment"># Show</span></span><br><span class="line">display(Image(react_graph.get_graph(xray=<span class="literal">True</span>).draw_mermaid_png()))</span><br></pre></td></tr></table></figure>
-<p><img src="/2026/07/03/langgraph-foundations/wangsenjie/Sites/blog/source/_posts/%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E2%80%94%E2%80%94AI%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91/LangChain/langgraph-foundations/Agent.png" alt="agent"></p>
+<p><img src="/2026/07/03/langgraph-foundations/Agent.png" alt="agent"></p>
 <h3 id="4-6-执行">4.6 执行</h3>
 <span id="blog-ai-code-5d568f1745e60589e133551e" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">messages = [</span><br><span class="line">  HumanMessage(</span><br><span class="line">    content=<span class="string">&quot;Add 3 and 4. Multiply the output by 2. Divide the output by 5&quot;</span></span><br><span class="line">  )</span><br><span class="line">]</span><br><span class="line">messages = react_graph.invoke(&#123;<span class="string">&quot;messages&quot;</span>: messages&#125;)</span><br></pre></td></tr></table></figure>
 <span id="blog-ai-code-7918b534c087493364412259" class="blog-ai-code-anchor" aria-hidden="true"></span><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">for</span> m <span class="keyword">in</span> messages[<span class="string">&#x27;messages&#x27;</span>]:</span><br><span class="line">    m.pretty_print()</span><br></pre></td></tr></table></figure>
@@ -685,18 +684,14 @@
 
   
   <script src="/lib/anime.min.js?v=47cb482a"></script>
-  <script src="/lib/velocity/velocity.min.js?v=2f1afadc"></script>
-  <script src="/lib/velocity/velocity.ui.min.js?v=ed5e534c"></script>
 
-<script src="/js/utils.js?v=730cca7f"></script>
-
-<script src="/js/motion.js?v=72df86f6"></script>
+<script src="/js/utils.js?v=5b4d1de7"></script>
 
 
 <script src="/js/schemes/muse.js?v=1eb9b881"></script>
 
 
-<script src="/js/next-boot.js?v=a1b06364"></script>
+<script src="/js/next-boot.js?v=c0719b2b"></script>
 
 
 
@@ -796,7 +791,7 @@ document.addEventListener('click', async event => {
   }
 });
 </script>
-<div id="blog-ai-agent-root"></div>
+
 <script>
 window.__BLOG_AI_CONFIG__ = window.__BLOG_AI_CONFIG__ || {
   apiBaseUrl: 'https://blog-ai-api.vercel.app',
@@ -807,8 +802,8 @@ window.__BLOG_AI_CONFIG__ = window.__BLOG_AI_CONFIG__ || {
 };
 </script>
 <script src="/js/blog-ai-retrieval.js?v=d1264fc8"></script>
-<script src="/js/blog-ai-agent.js?v=3e5a095d"></script>
-<script src="/js/category-explorer.js?v=acb65ec2"></script>
+<script src="/js/blog-ai-agent.js?v=7d82b12a"></script>
+<script src="/js/category-explorer.js?v=b638929c"></script>
 
 </body>
 </html>

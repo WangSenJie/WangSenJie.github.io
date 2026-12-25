@@ -68,7 +68,7 @@
     "id": "变量替换法",
     "title": "变量替换法",
     "date": "2025-09-03",
-    "description": "变量替换法法题解",
+    "description": "从一阶非齐次线性方程出发，练习如何通过变量替换化简微分方程。",
     "tags": [
       "常微分方程"
     ],
@@ -379,7 +379,7 @@
     "id": "Hermes-Agent",
     "title": "Hermes-Agent",
     "date": "2026-07-30",
-    "description": "Hermes Agent 工作流",
+    "description": "从初始化 Agent、构造 TurnContext 到组装系统提示词，跟踪一次完整的模型请求。",
     "tags": [],
     "categories": [
       "从零开始——AI应用开发",
@@ -441,7 +441,7 @@
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations.md",
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "internalLinks": [],
     "chunkProfile": "generic-article",
@@ -461,7 +461,7 @@
     ],
     "sourcePath": "source/_posts/从零开始——AI应用开发/LangChain/state-and-short-term-memory.md",
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "internalLinks": [
       {
@@ -831,7 +831,7 @@
     "sourcePath": "source/_posts/数学分析/习题集/5.一元积分学.md",
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "internalLinks": [],
     "chunkProfile": "generic-article",
@@ -1134,7 +1134,7 @@
     "id": "概率论——大纲",
     "title": "概率论——大纲",
     "date": "2026-07-23",
-    "description": "概率论知识点大纲",
+    "description": "按基本概念、计算题和证明题梳理概率论，从条件概率到常见分布和随机变量。",
     "tags": [
       "概率论"
     ],
@@ -1154,7 +1154,7 @@
     "id": "概率论——习题集",
     "title": "概率论——习题集",
     "date": "2026-07-23",
-    "description": "概率论（李贤平）习题集",
+    "description": "汇集李贤平《概率论》前四章习题，涵盖事件、条件概率、随机变量与特征函数。",
     "tags": [
       "概率论"
     ],

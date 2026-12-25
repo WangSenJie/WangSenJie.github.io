@@ -19433,11 +19433,11 @@
       "end": 17
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_f56d52175b2e928239b7b49e",
-    "contentHash": "sha256:621273c609f01754ee194a82561610e46e03b99d2796ac6792bcefff5178d006"
+    "contentHash": "sha256:bde3763bf9cb0b5f4035dc369450ed402f937abcdcbc30ec23c2ee366828c1e6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19475,11 +19475,11 @@
       "end": 26
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_cb3f8d1f6007a895e9c5bc46",
-    "contentHash": "sha256:c598f2a7829e1d9b8ccb1701f5cd649d579e9fda7fe59186218b35fce06444dd"
+    "contentHash": "sha256:31459fa47b0264fcaead40f433ab1f69530f0d527b62b679a50770cf733b4244"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19517,11 +19517,11 @@
       "end": 27
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_c2b8a6d6b6a4ec13fd9ba0ac",
-    "contentHash": "sha256:933e3949da638261fd43e0e2fcd7d17b7596aec76dd9af64224f87e3c1ddff3f"
+    "contentHash": "sha256:f65067d4db852e6a83ca806e55eefe68af2d02e33ad00286d6e9151e798d6fb6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19559,11 +19559,11 @@
       "end": 39
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_c6381faea669d3eeb29a230f",
-    "contentHash": "sha256:4e40c6ba2793f171e26d14b48ba506ba006ae1d4d9fc6164be50f1f80cf871cc"
+    "contentHash": "sha256:a716441b2153fc141b2c19d6f812c9b2065debc79260d6b14e531426329b5278"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19601,11 +19601,11 @@
       "end": 41
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_93783dfe42f80d919f867c2e",
-    "contentHash": "sha256:eb5600a982d0471f2ea3932cdda44965fcf7b198cc5299a930da7e2acebb6030"
+    "contentHash": "sha256:f0dfa8d52c0ad677ec05ac9e7e2d8fa6dfb8db427ca176a8b8868cf7bcca7cf4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19644,11 +19644,11 @@
       "end": 50
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_cd0781eff6abb40983a9beac",
-    "contentHash": "sha256:54d9bb28888901c20c30e7b8f79b4c47356755bef558f835ca2222ef22643aef"
+    "contentHash": "sha256:11221c710e377a6c5a8cea7bb1f22319dd4f857e96b0fabb10a0b72cc2b88207"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19687,11 +19687,11 @@
       "end": 66
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_624797a8ff70ec1a7817d548",
-    "contentHash": "sha256:574a851276b5c3ff1b7838041360e10ad4433f13afce19a00b661fb384bca2b6"
+    "contentHash": "sha256:54f9dc45c3b0a9d1f85ed1c572911a5641e661afed078e94ad8cffaafb49d753"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19730,11 +19730,11 @@
       "end": 70
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_ad4cb72a0b1157eb49959d09",
-    "contentHash": "sha256:39c309b3d5251d093a4143ec6a6afdf116937b1171b02c200da9892ae5cfd0c7"
+    "contentHash": "sha256:13d204d4bf41268352edb736a6c60440a2960305e62e20f58b5cb653a1206e3d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19773,11 +19773,11 @@
       "end": 75
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_890d51be72b3fd5d460463ca",
-    "contentHash": "sha256:1ef91ed6bc94c402bcb17377463f1b2f8acb0840328432b33197d36ac82ddf33"
+    "contentHash": "sha256:f41b0ae77e63c13f9a006360658ae5ef4ba122cc0b99e28de3197c91bc4328bc"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19816,11 +19816,11 @@
       "end": 77
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_9f07bd9111791336372664cd",
-    "contentHash": "sha256:55104cbba9aacd74d25375293d4fa9591e212e4c300357c806d46b2878148c6f"
+    "contentHash": "sha256:48fae0fe0004866806ab4d72f786963891e7b41ec561858c3c535e5703e47c25"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19859,11 +19859,11 @@
       "end": 108
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_2191b01bfac46fb39ea90d8b",
-    "contentHash": "sha256:91bbf5ee768a32ec348af6b37a4ba424280472c9de31e4606bbba95fc8cdaafd"
+    "contentHash": "sha256:30a125d36f18e77aecb32ab1973e7da7486a71a3791deb2d11cb42d090a522f5"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19902,11 +19902,11 @@
       "end": 97
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3aa49c6a03eceb6e1832b39a",
-    "contentHash": "sha256:d5552037b6151733dd54db8c01c3b905b288247ca76774a9eafc12e959873f26"
+    "contentHash": "sha256:a2ec9e169b0254ee2fe0ad28d161d2c21649ef3d4f5a07dc79dfa3b5fe8216a4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19945,11 +19945,11 @@
       "end": 107
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3cacbddd8b8b78cf9bba417d",
-    "contentHash": "sha256:c415a7e613d301bf0137bc4bea30619ed8b38e202374e69d808ddd4a5b1edb8d"
+    "contentHash": "sha256:55986836240496a6e3a8bc4ba3ae2232b443d0120b6bbb4e82744063231ea5e6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -19988,11 +19988,11 @@
       "end": 132
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3c32316e4547eff9995a258e",
-    "contentHash": "sha256:9773d19f23ff7f75229ab5e5a14feeeeb5f9ab4530e7049928aa091ff5fdc5ad"
+    "contentHash": "sha256:b4f12136209905d8cedae2419fa1725eba8c9b29ae9147eacaa9374594d47b8b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20031,11 +20031,11 @@
       "end": 140
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3e7d6fc9692cbb7428f1ec0b",
-    "contentHash": "sha256:1867920230b113e4dfef92aa45d12d53aca0b9ca82d567931534c979d7ebb785"
+    "contentHash": "sha256:e5627091007fbae4d78f2bd71b329c17a61ccb79e30900fb144975661d8d0980"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20074,11 +20074,11 @@
       "end": 142
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_90f93dbd383cfc76c79dd94b",
-    "contentHash": "sha256:62117cdb0909a6dba53181e92b6c11a95af1d957b6baf635d697764b3e9c015e"
+    "contentHash": "sha256:386f79b8b1918997b31d0630a1f1a3ef81371f912263a30306d2b76560a780a9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20117,11 +20117,11 @@
       "end": 154
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_8702bde28aafe4f6745abd46",
-    "contentHash": "sha256:5cdb21db3e689d0f4f88035976782633f65d8f9074bb602171ed738bd27c58ed"
+    "contentHash": "sha256:4b7e0f5da376e9dae539c8b8db17199414fb9e6f5bb929fcc08a0f2e2132ed90"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20159,11 +20159,11 @@
       "end": 158
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_e4ac01a73701ccfbecacbfc5",
-    "contentHash": "sha256:9431611f60fbcb7dc15fbc533ea7eed4bfc5d385bf90197b21d08caa05133685"
+    "contentHash": "sha256:9d7d2878d8547a5c6195d0f976a7aa82c0b0153e103e648bcb7f745c4e9a8615"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20201,11 +20201,11 @@
       "end": 166
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_69961a66eb65ca8fe246eb31",
-    "contentHash": "sha256:a78be5a84d48f47b12e8618dc09dcf93edffad29ecaaf5c219aa8e2e9e0ba2ce"
+    "contentHash": "sha256:3c45aa8d717d659c88229b1728a1b517b355555be49fad4dd0a5d8fcd2c991ea"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20243,11 +20243,11 @@
       "end": 167
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_02720083f68a04948520055a",
-    "contentHash": "sha256:adfbf16b0ddb51fcdf02971eaa94bac342f8e81e6d13b2257488053a67cf4b7a"
+    "contentHash": "sha256:1c355da2e68cf2800ba3c23f25ec505617d2ceda346e747121ee6ce104de4ad8"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20285,11 +20285,11 @@
       "end": 171
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3b361e548c28d937305e0a64",
-    "contentHash": "sha256:19f20058543a949c26b8bb416e3ec63fc6a3b2291e87ba57b047c8290da81b4d"
+    "contentHash": "sha256:4a170545f39bf7146bbe7d73db6461b8207929755770c13cbbd7f4159fb38fa1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20328,11 +20328,11 @@
       "end": 186
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_54ddab41d5c01c199419b745",
-    "contentHash": "sha256:899b145521ef7c7a60bd540b0cfdcf058ee06a268b4da84080471d07f53e0181"
+    "contentHash": "sha256:c9a5790d8a833e067881b7eb365186f8acda98853eb2f0be1c84bec3fc96baf0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20371,11 +20371,11 @@
       "end": 205
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a4edb3f2c4436053cb84aa8a",
-    "contentHash": "sha256:b772d8253c4aa967b9933bf43d6b1e3bfcefcd666fdd57b9518ad9810b994174"
+    "contentHash": "sha256:f6ba93e50eeae3af52620d8556346d149216164fc70f774aff78603b30bddf5b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20414,11 +20414,11 @@
       "end": 217
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_e2e32623b7a288304af2f68d",
-    "contentHash": "sha256:9dd706912be422bf217ac114038919ef84edf321cfe8c36bc5f01e42c3148097"
+    "contentHash": "sha256:77290156f0de95898329b8b7eaf766ee7975024452864c4b58b996e0f286020d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20457,11 +20457,11 @@
       "end": 229
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_eaac3e9b1855ede217eb34b6",
-    "contentHash": "sha256:936450e5fe8bf8e488604d5191698a1937e95381f44fdd88b6c505c6bf72cbb1"
+    "contentHash": "sha256:85b114936ebe8d693bd25ba4bb21190d57538fb0c2a8b65eca0f3b64affaaf9f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20500,11 +20500,11 @@
       "end": 231
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_4e868b73ae49d0c8cd7e04a7",
-    "contentHash": "sha256:90a4e5350cc70411689833087fbc44e2aae61fc1e146f55b6598afada47210f2"
+    "contentHash": "sha256:72d94532a824aa6e359b7cdc22d245e3f5d1f26b174720f986273f4cd10b0db0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20543,11 +20543,11 @@
       "end": 235
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6613420c20309d1ecb2aa0d7",
-    "contentHash": "sha256:6b5ba1b87c6770ba8a89fb86b5a5abbef809ad592d68e68d8e315b38bb50e262"
+    "contentHash": "sha256:9910b9a85187478ec89cd63faa514b0101481d6a7b9ffd9b315661d53a6830ce"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20586,11 +20586,11 @@
       "end": 238
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_b320e0bd56ce6f4a409ca64f",
-    "contentHash": "sha256:80cbdef272c4f9ed6b42da8ea79bc1a0c6fa52ecf86d29cb1ef6f1abfc1d2b4d"
+    "contentHash": "sha256:d16ea266ba6ac6860586da057737a4e80611db358419316ee045cbdf34a5676a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20629,11 +20629,11 @@
       "end": 251
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_bc8b8e6c826e2c9649fa7fb4",
-    "contentHash": "sha256:2d47bc1851d3ca7d1a4d59e6dba1c9ed09daad3b1cabb6cfcf873726629f7f04"
+    "contentHash": "sha256:235d834cec09dd184a989963d5b8229d6622c37068d95f40d91bcc4a6bbd818e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20672,11 +20672,11 @@
       "end": 253
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_241ff43bca0498a59c662535",
-    "contentHash": "sha256:6e628adde7c0c7b4428f7bd0171fda56f6dcd35cabfc8c1bde8facf0fc65b2fe"
+    "contentHash": "sha256:3184a386a5831c2c2e0681e71a99e5d1012a40bd95a51834316d30c189ba9f06"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20715,11 +20715,11 @@
       "end": 261
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_4b7c2b6ca64105d25e5f9915",
-    "contentHash": "sha256:ebbb66d71cf68f323f98016a9adc660032bcd944fb4b7e6221086890b5e87761"
+    "contentHash": "sha256:b4b34cc33798558203375c7c51f9f8265946abaa185c3cec7bb781c7cf43d352"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20758,11 +20758,11 @@
       "end": 263
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_95795e571c8ba96d0320e0a7",
-    "contentHash": "sha256:eabe264d97f07a9e0d30ff1c54eb3f60bf728ad16a9d791b1395a46eae79a324"
+    "contentHash": "sha256:25ca90cd2c81204975fcb88ba0664bc49cac1b28c5a3e9ede7677d82c7eefec5"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20801,11 +20801,11 @@
       "end": 277
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_d429ad1efd58455432f0f9b6",
-    "contentHash": "sha256:6f76207cdd97c7d90b8579208878a427cbe53b67794fd5dbfc8b5c62d98d2bf8"
+    "contentHash": "sha256:e6af37df67b37d584d934b05b18355ff8d30b24e0fa14906f2bbe8598b6172ed"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20844,11 +20844,11 @@
       "end": 281
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6536ca917a8460f3bf807387",
-    "contentHash": "sha256:a3d2d2a87ecce50f1ecb18d5156af246498b569ad2a0e15cd919f59cd0164dc2"
+    "contentHash": "sha256:47181117cacaed56e02bf0c8f4fefabb45dec89980342dc67b38ae381e35a903"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20887,11 +20887,11 @@
       "end": 289
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_28ae3633aba3bd4df39e2272",
-    "contentHash": "sha256:a6da44ce334e67072cb3f6fe78fd6acc91f5ffb7913fd8518a49e36dedc5d1c6"
+    "contentHash": "sha256:e0160959d4c190a7ddd216c9218c97a705479f4e21990ac2c414d653d172d248"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20930,11 +20930,11 @@
       "end": 330
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_8cd3fbff505262caee4f6511",
-    "contentHash": "sha256:c0bd40672de3fbcdeac32525fe393b5290f1457fda944590716e357c52194306"
+    "contentHash": "sha256:8ecc7b2903da1f2a56ec3cfaaea4ef758e1ff6cfb6b5b135bd3254f0fb681dcc"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -20973,11 +20973,11 @@
       "end": 302
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_17547011570f8e84f248fe36",
-    "contentHash": "sha256:64c08c89e28abb007832815c3bf1bc3f1c122be4cdb8756c2c0389b4b0c4763a"
+    "contentHash": "sha256:1b1c660dd2fe899958df0266dfac57c3f0028d1c75cd5909eca905d923494647"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21016,11 +21016,11 @@
       "end": 311
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_ec14cb13bb16a0f820f47858",
-    "contentHash": "sha256:692dd4e6923ccfaa246f8d8a71ff128324776068742cc20f2ed10c043964e3ec"
+    "contentHash": "sha256:16742c7086389fa193feb12c1e4d002b89a56dc6ac1d47b954db17e42d00dc6b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21059,11 +21059,11 @@
       "end": 320
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_8c25c4e37e219aae9c0c4cd5",
-    "contentHash": "sha256:8ff3e1fb7f0ee0f3790de334a3028ec34547fe8d6b984eb569fbe4764b80fee0"
+    "contentHash": "sha256:9938dd4051a777c149b93eaf7412fc2ca9929bc81f3fbf73693f19163faedd83"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21102,11 +21102,11 @@
       "end": 328
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_d4e537862068539b55585410",
-    "contentHash": "sha256:ff309d0a18d32a6c8ab1385da17e43d9dbdc90fd3e2592857395c5c75ed7b1f5"
+    "contentHash": "sha256:f8c5834ad4236106baba8c77d82a4644a1123de37fb029c0276ec4d18c96f4d7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21145,11 +21145,11 @@
       "end": 332
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_b22c3f266d8ae26ff6c848f0",
-    "contentHash": "sha256:72ff4887906544aea072406ed21dfdbf398eb05a67446752493e49a34a8ae7f6"
+    "contentHash": "sha256:214ffd7da063e3ea744da17058283d8f67e9deddc06056c2ef5043aadad06ca3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21188,11 +21188,11 @@
       "end": 343
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_626e49dd50a03f6978b24aeb",
-    "contentHash": "sha256:c3afaf3295ac162d4003e6d40c2d5de69eac6790311abda597f892eec77169f1"
+    "contentHash": "sha256:d56b49b7eb11675c02a5c54a1b85a214e924864957badae7374fc55a5df99c32"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21231,11 +21231,11 @@
       "end": 347
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_36cbcbaac05b6551ff01d48c",
-    "contentHash": "sha256:cc5685d1d6ada18c030e58bf67ad5ffb6508973e109ab2693914d0451670f618"
+    "contentHash": "sha256:dcc0ba6c78c0913acfcf744378b7d8c750da195950fb12c38ffa360415852841"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21274,11 +21274,11 @@
       "end": 351
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_17b42119044ca8d90c1e1cc1",
-    "contentHash": "sha256:d6ccb5c683a2cfd04bddaebe3ad57726c29304413ee94c5680b0f68af8ccf35c"
+    "contentHash": "sha256:9a92db15b6601b7b707f6ce33d63734d74859c063c92e6289cfaf86ddef77128"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21317,11 +21317,11 @@
       "end": 353
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_eb1e35ec362bf1f972b6d443",
-    "contentHash": "sha256:6a48a79ef7c0b50b3bc9fd38321d36b6989ed6655fd04dbfa9e2db50b2af13c6"
+    "contentHash": "sha256:208241f5786407d0de409d43b9ca6b4d5af157c3adfb93098ab6264fcf43e352"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21360,11 +21360,11 @@
       "end": 361
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_aaef8448e8d429735166b7c4",
-    "contentHash": "sha256:674007c2471b105bbcf52a9f2d50a08268831d41b99b75f924cb540f11686edd"
+    "contentHash": "sha256:52607e67e1b7ebb73e2c3113e103ab76cb5cdf51ed32fa1ff9f088ef922060eb"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21403,11 +21403,11 @@
       "end": 363
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_ed08c6c7782db6cebee0fd43",
-    "contentHash": "sha256:a2b99d72f2fee3aa29cfc7bf318521c25da2bf7d715e8f89a422db1d0b896219"
+    "contentHash": "sha256:390071e3437cbc77b0fae0f60967c1acd91d8983e3e053fb3c9597bc41788e59"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21446,11 +21446,11 @@
       "end": 368
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_20bc189a195664013f12061a",
-    "contentHash": "sha256:8da14e7b6cc14368160000443048a44d41207d1b41ac19c93f3be69ad0bbf347"
+    "contentHash": "sha256:248ef85635041936adc9db48d8cfb6535b4bfd5df2dee022848a71aea9c1ff00"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21489,11 +21489,11 @@
       "end": 389
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_63345d438c85179440fb94bd",
-    "contentHash": "sha256:26b200e0e6e86ae6966145515d92d7b5ec308d037e5f2638f7aa4f7670bf63d3"
+    "contentHash": "sha256:98320caa0592af9787b80929d0e7888a807ed9141729dff82bfa4418ff7ba752"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21532,11 +21532,11 @@
       "end": 391
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a964cad73be1cf5cc21c2600",
-    "contentHash": "sha256:9efc03fe68d3bc16e3ff81ab6da5dc3caa27b3faf35e9d96aeede20b7cb9d0b7"
+    "contentHash": "sha256:997857d071a63de9ced333cbaf035144c1732be1ddc43a87c8234086c1919b8f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21575,11 +21575,11 @@
       "end": 397
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_ceb58eacc72743208aa32f06",
-    "contentHash": "sha256:3455a2994ad1e7f6f9cda408c97e1d95e6a41eb065a670e02ab3669e8ba03321"
+    "contentHash": "sha256:eadd72f4ebe765af20d157ca08cdc8ee3d5d9ca2d1c8e5fea0dfdb16ae252303"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21618,11 +21618,11 @@
       "end": 406
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_cec537de0610e6fbde6dd0c6",
-    "contentHash": "sha256:70e1fc36d5f46c289428b10579240c59188c0f40a47afd4efe40509576c9662f"
+    "contentHash": "sha256:1d7c9ea5f781482e46144f9018c30351ed6be60ea6f70778ed63471fd444643c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21661,11 +21661,11 @@
       "end": 408
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_82357783536e39d773b08ee5",
-    "contentHash": "sha256:a0163092f5d3f1793c12e82d7fbebf3662eba870ecef29c4abf84d68373e61ba"
+    "contentHash": "sha256:aeb383d4bb818ef73aa6e11ba0cd204e58dd4c314075fedc370fbe9ef5546ac9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21704,11 +21704,11 @@
       "end": 414
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_8b6510525f962c6ac9a03994",
-    "contentHash": "sha256:a971189e6006eef8673815001fa0cdc35f8205bb77c8e44204c23041be5f913c"
+    "contentHash": "sha256:79f18d4656dafd1d67b92093b80dd1fd572935a78a7e096b630a269a99abef8b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21747,11 +21747,11 @@
       "end": 427
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_d9b5353de54ba9654bfa86f8",
-    "contentHash": "sha256:20a9723235319b5cc15680db56661cc9dce14c902503795cdfb8dd99163c65f8"
+    "contentHash": "sha256:6c47a17f85d0372af3e7b2128e337eae1060fcdfe2e52bf84184349664c24bd7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21789,11 +21789,11 @@
       "end": 433
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_cdaac6215771c8f9dc8ce641",
-    "contentHash": "sha256:fc6b36174897ed141f0d7ab23ff42b92021980e4dc4be2a5d851b2a658e32821"
+    "contentHash": "sha256:22ddc272a79e0906609d66bcd459fe95adc9965caca8189edbada1a7e17c687e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21831,11 +21831,11 @@
       "end": 439
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_84495fac8ef24783fded6171",
-    "contentHash": "sha256:7f3958df4669478b4127c8552478af5d3dbca461c172ee2f3fa22a96b0231cf6"
+    "contentHash": "sha256:1b62ede14dbdbc51458451601de2835caeb3612d07621ca1761b505bbf1d6e3d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21873,11 +21873,11 @@
       "end": 441
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_2fb7f77aedb2abc571db681e",
-    "contentHash": "sha256:51f69187b79a5491359ab853395d556cceb1d00e8a2835a8d3959f5228895213"
+    "contentHash": "sha256:0d16f202a1053bb63ead74133929c4f47aa9d0ceeece56eb9d8e62096f73cd76"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21915,11 +21915,11 @@
       "end": 445
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_4aed3d7ed4e6543c52e073b4",
-    "contentHash": "sha256:161c1ef4aa79e22d10728acd18664ca661a6a48295febde1e67ac645c85a02b8"
+    "contentHash": "sha256:5c16f0f6b8ac156d496ee40a41c47e46caafc7b42eb2625ec1b068b57d25b88a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -21958,11 +21958,11 @@
       "end": 448
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_059e2b00d8794f0a351cb538",
-    "contentHash": "sha256:777afc4bddd99747b1bda7ce7135de59c79f4065143f0b66aee1052453a2a690"
+    "contentHash": "sha256:d94569f6fa2d269741832f4026be0e6d2131b365f308180f60300267505e3640"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22001,11 +22001,11 @@
       "end": 470
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_8507e1c62e0f5736be1d40a6",
-    "contentHash": "sha256:5777e444d65d4c2448728803ce3f59db84bda52f5acbec0cc0a9b30d0ce3a9e5"
+    "contentHash": "sha256:49c21c6f14b22f0cbc6c137ccebd0aaef33db0ee4e86014f924accb9a905d303"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22044,11 +22044,11 @@
       "end": 472
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_b726df15b4348ac2f4373283",
-    "contentHash": "sha256:73fd61826e9a09cfc3c2715065ac8d5b9f1d20f6f00c846cc7166222c7b22c04"
+    "contentHash": "sha256:aa38017411fb8cc378bfbe2057f8f2464c364512bbd44640a208cc43f9694680"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22087,11 +22087,11 @@
       "end": 485
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_95922cf785019f0ba9a1803c",
-    "contentHash": "sha256:8c38b7af476a0467734da03fa4c8649f815481861708b5a08d8a862e8f7ca01d"
+    "contentHash": "sha256:5ce2ee085514589bbe3895a874a8d9f8911e77af7449fd202974146218efa5ed"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22130,11 +22130,11 @@
       "end": 516
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6e98320cb830e3b455fd6111",
-    "contentHash": "sha256:fbb2813205145690a01161772855cca2d33e766299294bf24637e2b54027c300"
+    "contentHash": "sha256:253627aa41781ad9e3b7cdec239d6dd833acf9567d8641f4d9b06f6b21031dbc"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22173,11 +22173,11 @@
       "end": 518
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_280cc6f1ba8951595d55050b",
-    "contentHash": "sha256:8e234331fb85044e52a54f8439fe9214f4881c0c88bd7fb1c1b73e4c705f9c7f"
+    "contentHash": "sha256:8b3192d4193d907addb677f9e9a49f1e8dec23ad0c4c8ae1e8fffb98b38e700a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22216,11 +22216,11 @@
       "end": 526
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_52207c87d31557221dbc69ff",
-    "contentHash": "sha256:54340c61c10764375a63b00763036896da4d36feaeb07b26ffe22642586a507a"
+    "contentHash": "sha256:4e23facbb64450dee9d5a71aed2e42a58a6696b477a137ad68d8a7405bd86651"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22259,11 +22259,11 @@
       "end": 543
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_1107e0a51d267ef17a3c5735",
-    "contentHash": "sha256:9dfa5f38980095ec23abf2638aa0fea27314d63ec61b9f6326c08ca961a20c72"
+    "contentHash": "sha256:31de43a7b36453e40d63840791bf22d3f43d07511895a5b12235f3e80b3ff9d5"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22301,11 +22301,11 @@
       "end": 547
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_1f332c7f47da070d822a28f4",
-    "contentHash": "sha256:a6cdd718a32b4228c9cdbdeff5dae70dbeed8b0efa7f898f317ebe17cbf92b7f"
+    "contentHash": "sha256:7601d050e06f17bdfa1a91af187fa115e6e98af3b52ad09e0e5381bf91350e7f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22343,11 +22343,11 @@
       "end": 551
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_98c84662a1e1ab9f600c5b2a",
-    "contentHash": "sha256:a517957b387ddd98a3784afcda6f586c5c585b932449259e38927648cacf9c8f"
+    "contentHash": "sha256:a5c32ce2e2bbaa095a0a16e34f01de5c1f48b93f65541b88df3c667fed606ac4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22385,11 +22385,11 @@
       "end": 553
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_06d4f08c428d059fb2ccbb3f",
-    "contentHash": "sha256:40a4efb946d72b8e35611d6a16ec3ff35c232faddba42c593118cb06be8f2496"
+    "contentHash": "sha256:f8055cb1209a5e1962e49ac715ffcf8f74dbb2d9dc0bea0e726d0846e99ffced"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22427,11 +22427,11 @@
       "end": 566
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_66a6ded802eec6f7178f350c",
-    "contentHash": "sha256:ea27189bcc78b5e201cea2a5498177f430ffdd74085946fad8337fd56f77e01b"
+    "contentHash": "sha256:6dd2f60a663a63d0dc7ae26f3c486d73b41bfbef3b557482609c47c4905aea3d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22470,11 +22470,11 @@
       "end": 570
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_32f1a3ae93faa4694ec34092",
-    "contentHash": "sha256:1cb616874f9e5297cda720f5204069a08b21bae7889b08191aa26094a723b098"
+    "contentHash": "sha256:294c77bb80b1334eaaae44fac21747a4fc9bfee1ff06b28c5c5af167cb6dce0c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22513,11 +22513,11 @@
       "end": 576
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_be5c76a722fdc1e47a0f4082",
-    "contentHash": "sha256:1f0b38a5e4ccda4e5d137ee875bd593bdda016cd3ec59420d7a195a0afa0c7cc"
+    "contentHash": "sha256:79a6b8a11b507ba64b936b6fe85f455f0328274af453cf58b1a716c751b2983c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22556,11 +22556,11 @@
       "end": 591
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_9ec1e920979a0f0d5e4b1920",
-    "contentHash": "sha256:0a0f56e856de1cddd611112315a03027a707b5ad6c5df8a3b05633ff96b969d5"
+    "contentHash": "sha256:de38cc3ff1c604312aa91e3deb9f196608405bb12ef0ccdfcb1a4b16db7a97d6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22599,11 +22599,11 @@
       "end": 595
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_abea2d20ae20683218076d4a",
-    "contentHash": "sha256:dfb1dfb69ed948d3c123b2489d4c87ff9394e1cba64d363a0781618e4d16b76e"
+    "contentHash": "sha256:59d32930a36e7bb619aab3646cf03178671a6767ec0810d10558902219400e17"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22642,11 +22642,11 @@
       "end": 608
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a0ceb43b6cf2e0b4390ce381",
-    "contentHash": "sha256:077f459643bd7ca65369ab51ea560464303df2d6da8107da947631e9aecb882b"
+    "contentHash": "sha256:b71c6cd0fd174be4be5a4973a513adc565b6d96f74b423f9fc175c569e051551"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22685,11 +22685,11 @@
       "end": 610
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3ca5b057ea6b14b76dfa7f8d",
-    "contentHash": "sha256:0df33a323286dfe1da94150bee3e0cc650fd2dd3890c04d74be1e2bf0181fafa"
+    "contentHash": "sha256:0a4e65adc8f06901f99502b3f4b2c4cf2bbc0a77d342b658bf9623fef46ad2a1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22728,11 +22728,11 @@
       "end": 617
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_c2a4d4e373e1c87ef197aea3",
-    "contentHash": "sha256:2a9113413eb2d5d0843ed67782349e5cca387c5f06dea11c77486d9f8accb922"
+    "contentHash": "sha256:68fbfd3955e8134d4e127fb17253cd4d3f0b839504e4b4b1c76b81e251264f48"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22771,11 +22771,11 @@
       "end": 619
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_efbe0ad0e971986add83c3ff",
-    "contentHash": "sha256:4bd7322ac5784b8a2dbbe5d83cd6f2bfd752071c12d8600bc3ae0113fd04f82c"
+    "contentHash": "sha256:4c763bc50da9454866f13ef7bd673059984e2344ebc9ff9d7e5fb4b8901b7272"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22814,11 +22814,11 @@
       "end": 630
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_0353b2e3610f2479a213c4d6",
-    "contentHash": "sha256:b5596b6fd99baf1718254d2fd196365b43b705082b89600e0c578db3fa29334d"
+    "contentHash": "sha256:f61a7b4ca4ed542c3e04fb1d6421967cf953dacc568a348c42c23f91019c71b7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22857,11 +22857,11 @@
       "end": 634
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_81e7336e1317f2a80d0c8b2c",
-    "contentHash": "sha256:fccdc45d2e812caaf3c51c2cdde4e68275f762308bd2c5c6e63fddea7421f548"
+    "contentHash": "sha256:d9d3478f25c4f1254583610d3a0f2b8856cbbbcedf0d271f74005acacfa6a66c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22900,11 +22900,11 @@
       "end": 645
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_43c5082d14a304d1dd40a01b",
-    "contentHash": "sha256:76dc8db588691a8de6b9940ab601023173eb6a022ad28456bfcc0fd95a793020"
+    "contentHash": "sha256:bdf7450c4ba8089d49601f61fe07f6804b151e99cbecb41e03f53dbc3681c55c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22943,11 +22943,11 @@
       "end": 647
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a089c4bf524dd385ee5a9f1c",
-    "contentHash": "sha256:7347eac376f83d16113185e43737b78d05bd5e7c69b7fb1ab977bbb183cdf9e3"
+    "contentHash": "sha256:8f88c5ef673296270ce67ebab7274967a9860ea9a045115f808485ed05fba302"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -22986,11 +22986,11 @@
       "end": 662
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_883aee197209fd24248ef189",
-    "contentHash": "sha256:950ba9cd9dc8768bfce56f7453d1cfe92167c8d7034c85413c16efa75e978792"
+    "contentHash": "sha256:0e1c7e70d303e7581029cf885ca6b78d20aec4fbee3e2b8a05d7d6fae7fe0517"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23029,11 +23029,11 @@
       "end": 692
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_392793a6395ef20337acc3f8",
-    "contentHash": "sha256:0eb8c0dba00e9f23484020f671606022f328e6ca46772393854ce58cf18d8ad9"
+    "contentHash": "sha256:fd2e81ba8b8e6c5fb0f6717525dba2757949e674262c20066674685a528dc171"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23072,11 +23072,11 @@
       "end": 694
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a2101043d05b25c7f0299954",
-    "contentHash": "sha256:958a780efbfe1dcd416b66b31af8841aedc323e839994cecdd91df8ee297cc7a"
+    "contentHash": "sha256:b0d308ee93e0d86aa178d272c3b85770389f64b9cea3533a1bb18160e79c8b40"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23115,11 +23115,11 @@
       "end": 705
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a5fcca14fb9d52f377342afc",
-    "contentHash": "sha256:311b865407235b43d26ad2dd9dd0bb12e3de56f3ac2b83def1dc16bbf9aafa71"
+    "contentHash": "sha256:cc040daef968b06da6edee5f0ac369bf73a5f6527ce789576b0853fc28ca11b0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23158,11 +23158,11 @@
       "end": 710
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_fd681c2541426d19752e24b1",
-    "contentHash": "sha256:50eb64139af507719188669026b44f66062552eb0f3be3e53700eb0de884a320"
+    "contentHash": "sha256:6ee3547322fb9d36e3dc191a56dadd69eff7964ec97885ff5c1a454b66e8d04a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23201,11 +23201,11 @@
       "end": 736
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_269c4532dd817517382f8b5c",
-    "contentHash": "sha256:73fd747eae59c991b1fe42e7e6d45889e8e5c41f435dcc74d046e84911449674"
+    "contentHash": "sha256:c04984216423aa737c7173199db0c895fb9aade318406169ee803e0280bcfc4b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23244,11 +23244,11 @@
       "end": 756
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_82296ace6afd617d1415362b",
-    "contentHash": "sha256:1f6bd6669f76ace0d3256d70c984c8ca276cce41a9d71e073bdb14416ccb9c8a"
+    "contentHash": "sha256:108df4755c9d8ed639c741b6d13d0214cd88ea2644e1c6e7f7e0caafbdc9dfdb"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23286,11 +23286,11 @@
       "end": 795
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6b7365139ef9affacee15992",
-    "contentHash": "sha256:0d45f22c3f9ad1a6bfda2e608b5a50fe062c324c2046a62feb026bb3e0ab3149"
+    "contentHash": "sha256:7d704bf576769f32b8c4e1eade0a0f852e73c350f638242ea08d977c05960607"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23328,11 +23328,11 @@
       "end": 777
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_f91656eb99b7c663d4386428",
-    "contentHash": "sha256:8ee84e43ea60c9f4cec0f7772efb92434f2006874a3e48a7aaeaaebc2c984d50"
+    "contentHash": "sha256:15c95a70597c1b94f9d69eadf8f414d6c75c18fc9070b636fc0ef4cd497ec867"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23370,11 +23370,11 @@
       "end": 789
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a01932d8ff3200ff45a5493f",
-    "contentHash": "sha256:0914f1f686fb769c566e2d342564477a01905c576fe384258465e1a94a38542f"
+    "contentHash": "sha256:113ba8d67e68ab07fb8f217597861dca580e2b625f05869338db5098f5ac0470"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23413,11 +23413,11 @@
       "end": 807
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6948cfdd64dc278e1b5f3ecb",
-    "contentHash": "sha256:fdd17d4912271f192b01d4d069e35cd00f16990251c499ed7f494baa2f1bf91f"
+    "contentHash": "sha256:a5af12d8b21c1be7687bf799e053dc16c0b90bad9eb7a4607be54aa3a48e137c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23456,11 +23456,11 @@
       "end": 816
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_d81568449c01864fba143b5b",
-    "contentHash": "sha256:69c2a13b762ea1888ecc989fd2e20244370876d7239d7ddf34c20d08e282f486"
+    "contentHash": "sha256:efe9e8fe6bf7183ae108cf6b76df5e3fa78ac22eaacad7184340c96b5152a43a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23499,11 +23499,11 @@
       "end": 823
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_5583829a8963691f7566efab",
-    "contentHash": "sha256:e93ae0b12da9b8534c2c43c1356afba2248fd7cc9e4072f2c745e869bc2b779a"
+    "contentHash": "sha256:10e41d283246ce2b714d1d8a0b09307a2f9e4eda09dc1d996f5c245efba34c5b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23542,11 +23542,11 @@
       "end": 825
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_af382c79209701397c233ccf",
-    "contentHash": "sha256:231424cb9e85ee24a0e62521be74f5111fa352a4da5aba4f2062763c0e371e4a"
+    "contentHash": "sha256:4b55da3215a55dd44df6a31ea8c96be225d216e7bdeda1b87a8f8c7d8ff4a859"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23585,11 +23585,11 @@
       "end": 833
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_fbc85c9d553d7a90251357e6",
-    "contentHash": "sha256:3971d4a46a1f21bfd20a9244ea1d15c9a2c6740009fa3982a8736188fb9d3613"
+    "contentHash": "sha256:d40efc6e45b106fce1add7db4c17601b2f9de6b7eb551ebe2d491e8d8e72ade6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23628,11 +23628,11 @@
       "end": 835
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_92ac47faf06f837265316bf7",
-    "contentHash": "sha256:ffdb7b7b5fd78de6fc45d7d52d3e55ec244ea8debbf480432cb780d8cd75baaa"
+    "contentHash": "sha256:f58752cde41b94c4a044bbfe0424f582c369dc6198f8db67ad80bb66c57524f6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23671,11 +23671,11 @@
       "end": 839
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_e2d22678e2f55d34ab4f702d",
-    "contentHash": "sha256:697d8fdf8d4d3d7c220b212edbb8b0b20ca72c6ff3cec228401d4f9810883627"
+    "contentHash": "sha256:80a46065a20ba23a7fbad6f531a5d6de5efcde1fa4178ce7b0942a45fe2e3c6f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23714,11 +23714,11 @@
       "end": 841
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_8a790ab17d82f57a688c97d7",
-    "contentHash": "sha256:af5805bffdd6486cfa6dd52c71affb2bfe3d84f9245619d710eb72a0081b00cf"
+    "contentHash": "sha256:f899e1c816d4248e2f7d26246b0119a64c2874f10f37c39c516cf23b2bd67784"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23758,11 +23758,11 @@
       "end": 856
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_86262eb077c0d58d49136acf",
-    "contentHash": "sha256:ae2687278a69e27a138ad5de3687238d8ddb4c4d1ee7bebe1967f85c5b133ce3"
+    "contentHash": "sha256:2128cf5f7a2de01398ffbefe37e8a2fee6771382b8febf8e10762135a4cd30ba"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23802,11 +23802,11 @@
       "end": 860
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_2f49ff98ff4e8b2c8af1eae7",
-    "contentHash": "sha256:2509aea9a6ed533881582d7ee5ae5aa2668dd1121a4600713341e71c0c3b0fef"
+    "contentHash": "sha256:904104aaf473b2989ed9c3df471ee0a57c79f6e9b8acd7c350ecd82d7465f24f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23846,11 +23846,11 @@
       "end": 871
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_5949404484a356f74daebfad",
-    "contentHash": "sha256:e02f704ea994c56302c53e75cd1b3d3d4410215eefffdcd64c7f2a77b7cf7f64"
+    "contentHash": "sha256:183250ba60205c8fbb754feadf2c391b7c2293aef41a7c94d7828312dc49fc4c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23890,11 +23890,11 @@
       "end": 873
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_af0c578715135a1a7c4f1483",
-    "contentHash": "sha256:2a828ea83b6e26b315d9c36257089fd1af2a7da9c6c3cf7c12ee4ae200d4e882"
+    "contentHash": "sha256:b9729bfbe90fbebde542c8b61745aa0be4980d87f723140cafac8c0be538c8e2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23934,11 +23934,11 @@
       "end": 884
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_bafd14e2caaa51d851586ef9",
-    "contentHash": "sha256:e50043533b72a492534608e4bc34874b69ee3546cefa347e632fd9dba61a870c"
+    "contentHash": "sha256:2b71a175705b28c1564fc6a26084cf0b66a10aa95f1f541430b3fe5bc83183e7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -23978,11 +23978,11 @@
       "end": 899
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_471934278abee28983f0c4b1",
-    "contentHash": "sha256:333f1bad5e2c866504e25e2014ef66d7c0cc3d5745ef987f78ff0c01c261ec0b"
+    "contentHash": "sha256:dfe193c74fa3cce895c8790a7fcb5096a5e809a1b8178ab64b959fb03c0238e0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/03/langgraph-foundations/",
@@ -24022,11 +24022,11 @@
       "end": 903
     },
     "resourceLinks": [
-      "/Users/wangsenjie/Sites/blog/source/_posts/从零开始——AI应用开发/LangChain/langgraph-foundations/Agent.png"
+      "Agent.png"
     ],
     "metadataOnly": false,
     "id": "chunk_51727be8bd0003d92b2a4fe8",
-    "contentHash": "sha256:385a01ec71f9761a5f20449a7efa2ae9ca0db7204272c06b75698b5f91b61cd7"
+    "contentHash": "sha256:2e1d44b6cdac49d7f43d903eb1a10745907c267422f83ea3828850aca828ab2e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24064,11 +24064,11 @@
       "end": 19
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_0899261abdef17aea87e5871",
-    "contentHash": "sha256:03a04cdad0630fbbeb97b5ab7ab8f04acd9ca325c079160f2be38c6078d72909"
+    "contentHash": "sha256:aa18dab20266874507c2e22e70d5b11b630937bac2d849f710b4a8770195a576"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24107,11 +24107,11 @@
       "end": 30
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_5f9b19ec79186f1903299f4b",
-    "contentHash": "sha256:3c5638b6a501d285a31111700c7d223f912cdb30c36598b547f87d5a6a948b94"
+    "contentHash": "sha256:fc5d01d295b4c33e09eeb9ed52a4b8f2aa0db04c94a4c66314441e2ba603ac57"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24149,11 +24149,11 @@
       "end": 35
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_13994a578b2cb1b43fe60db0",
-    "contentHash": "sha256:28f38c53b3618c483d980ad470c102c3e758a9e9aff5f317f6d25fa8217d0b20"
+    "contentHash": "sha256:ab6bd9b2c37903929b73720a15c95662dec3fe1a7b1e8db3d1adfc795a4549b2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24192,11 +24192,11 @@
       "end": 38
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_413da7ffa84f4726bd401e57",
-    "contentHash": "sha256:e722dd3a3f3a38b239f06bb498a9688843ef15489faf41f467b902a95662cf39"
+    "contentHash": "sha256:c4d7debd236b47ed7e83ed6870b56d13a13c91d8a44906e544ed3dc19ea282c1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24235,11 +24235,11 @@
       "end": 46
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_976191829131b56a989ba740",
-    "contentHash": "sha256:783f8f386035804900209836ee738f98b6707c99581e5e323afa7a6f76d56f25"
+    "contentHash": "sha256:990b38b1d91f07f860cf43bdc2f69007d7032228428e28078a0bb24b6b55c41a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24278,11 +24278,11 @@
       "end": 48
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_6735157a02f6e2857b4b4695",
-    "contentHash": "sha256:06f5311bf846de1067b2c03f4b1042b5233a96a4bac265c7b114ea31232d7090"
+    "contentHash": "sha256:f9db3a46e30941daeb0e9040ed53118c490c2f26c28872c1cc6b9113d587c341"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24321,11 +24321,11 @@
       "end": 56
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_64f290a1acd76548b6af0d83",
-    "contentHash": "sha256:89f12513744c913ead528fa311dd07ec4ff2cca4cebf0c393cff35ea57910029"
+    "contentHash": "sha256:a839e2cf6c17d089259a0d2bd708f4eed0bf51efdb9a6f704642a4c5adb463e3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24364,11 +24364,11 @@
       "end": 61
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_ba573487d76c9963ccea075a",
-    "contentHash": "sha256:4c1e1625dab8d8da3542dd9e98b1197282e2ca0a554ed56025998953ad5dcc59"
+    "contentHash": "sha256:6def4ca86da166c2d62cdc8ca22adc951255c73e10b7f6baddb9d20554122aae"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24407,11 +24407,11 @@
       "end": 61
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_37a8cb9ff83dc8ed874f7812",
-    "contentHash": "sha256:e97ca8e75acec8b618fc3dadba3aeaf45a9e73b42a632fb3adcd04167ba44dc3"
+    "contentHash": "sha256:9069f7f463eea008cf5f17139f0fb7edef9a188e732b184a9c6d3a6cb1104015"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24451,11 +24451,11 @@
       "end": 110
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_d2310dda4ed27b8fdd8ae85d",
-    "contentHash": "sha256:5eec5597f850314c019fccea062da9c10e91aaa4e92b43d5d527b73b515af254"
+    "contentHash": "sha256:8197c70e29d442d22faa04b9ae195c9c25f823803d2d30a628f9efe63f401b99"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24495,11 +24495,11 @@
       "end": 122
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_34e26f2e6e9f0149466c8a73",
-    "contentHash": "sha256:7bf4bbaefa314b676b3faac96cc923dc1c85b371e705477f6cf591fdb75ee896"
+    "contentHash": "sha256:dd648b5bf9aa8d6aadfa67a4fea6303b7dbcfeec20f7d3b90e88d3e4545ecd98"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24539,11 +24539,11 @@
       "end": 124
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_a832e9a96bcdd04663c5c84a",
-    "contentHash": "sha256:eedd5ffed546e54450432644043446f65e30c92a7f97bc0e5b25538d2b6da2b7"
+    "contentHash": "sha256:93a0f44f2288940d081133157934ff94360e05a0d50a129fb3d388ca38ab69ad"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24583,11 +24583,11 @@
       "end": 127
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_86804e0f22870ad119f955af",
-    "contentHash": "sha256:b2974bbee34fa14c73a3938a1b18697bc690fcf3d7ee458742d5f8ad84eebfb4"
+    "contentHash": "sha256:dbf34a4aa362b98bd8f5a4b0bcc74fab8cc5849cd18bd7e62c8dc8fb62f19833"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24627,11 +24627,11 @@
       "end": 133
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_4bf62dc492492b6f615dabaa",
-    "contentHash": "sha256:851e8b78f795fe228e287a35bf93c4a45c5018e66772037d1ac82c7bc39673f9"
+    "contentHash": "sha256:69f8eb33c8ccca43f4c8454bb4668870735696037bde1bf25a822e4ac0698b58"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24671,11 +24671,11 @@
       "end": 135
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c51eef298458b993b57d8540",
-    "contentHash": "sha256:4c8fccf3c8a54075dbd0e40fcec4b01b425c86ba29d83e3bd4a97adf5eb8ced3"
+    "contentHash": "sha256:5b24329fa7ff6b1ca4d20da58d84f529230dc992250992a73402514fc47cee8e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24714,11 +24714,11 @@
       "end": 146
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_63f7828a644eb739bf406da1",
-    "contentHash": "sha256:087dee43a2fd33c8e09828d7a3ed9d79fd1f41c4229b39621bdceba3df3184d8"
+    "contentHash": "sha256:c756d7f162eea3c01e9815e3bf8b7cca65ed5d447f5841904d2302de9eb79b6e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24757,11 +24757,11 @@
       "end": 158
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_a27e6b16a1c912f9d58d8d1f",
-    "contentHash": "sha256:6ae88a0b1f1aec3cce3995a612ebfb03b358a43b267f5afa360860976f9b82f6"
+    "contentHash": "sha256:df47997e5da2449f6c39d08c9f8bfb5e02e6613c24f97edb870f13baf791fbc4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24800,11 +24800,11 @@
       "end": 157
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c715218681fb6fbb84884f6e",
-    "contentHash": "sha256:641a92963935b4a377125dffc1361ea85a274de12300dc65a3a0a3f04e355408"
+    "contentHash": "sha256:08eb7995c186945da55d8b7b8baed74b8056bb6b48b66410166b4ba72c3c2df4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24843,11 +24843,11 @@
       "end": 159
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_2dbb71aa8aba6448c9c30e8a",
-    "contentHash": "sha256:e528781065f5305f4794311c5aee1f19ddab3eff102bb7d33bcf3556f81db755"
+    "contentHash": "sha256:d2e72a1c8d596eb7c5bb14dad1b55d6d1f32050231bfb8606a57c8b892979077"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24886,11 +24886,11 @@
       "end": 163
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_1e6c03204a1a1686410b2ca0",
-    "contentHash": "sha256:478e9eb339f071b9281252c32a58a4914b09032ffaeb2363c209d95811d1e028"
+    "contentHash": "sha256:20c22df6e549ab56f3e12d6efcf6e892f28e74d8a34f75c8238105169c3dd9e3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24929,11 +24929,11 @@
       "end": 169
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e6124008e76021e09ef606ad",
-    "contentHash": "sha256:f0d149927d04b8bf62d366e2614a6b29e77dd6eb589f8df91258f1393c96d6dd"
+    "contentHash": "sha256:d5ae43a60e11f5f3e2a11afd5e558344982f02911a73a655dd497cfba94cb44d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -24972,11 +24972,11 @@
       "end": 176
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_1595a0a2dad7f33921fded32",
-    "contentHash": "sha256:c25566d026d3fecb167fd0f50077cd5b91bf7ac61cd27ef0bb9177a47559ad42"
+    "contentHash": "sha256:497edbb540bd5103598bcfc254e6c42d2ff6dabcbb12c6fb1fe03afde4dcf561"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25015,11 +25015,11 @@
       "end": 191
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_8e520bffb990d1506d69a3c5",
-    "contentHash": "sha256:eb05b501c73dc4cfc1b4ec634e96088693fb67ab6a0a613d839c82da0197a6f8"
+    "contentHash": "sha256:5e817cedc669d251deab9601050a21c59589062497c37516bbb1d7c56dffd060"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25058,11 +25058,11 @@
       "end": 204
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_55a892252c3e7824c4e6fd54",
-    "contentHash": "sha256:5c0fc34e0f2c28a750334c795f96a29ebb17455f235efd4e2edfb1aad308ac67"
+    "contentHash": "sha256:be90c730b71c5fed6a64dc37bd4a1004ed7109f6b791b0febcddeb80321d3ad8"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25101,11 +25101,11 @@
       "end": 200
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_ca1e27e171c2e90f2ae0e9e7",
-    "contentHash": "sha256:1fa597f719d4e104c87d736ebf513b7a75384d99c5f885193ff54ce6772f9913"
+    "contentHash": "sha256:f3328631e122f8a1961730222827a8f8c4fece779871353ce14b47f457e79535"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25144,11 +25144,11 @@
       "end": 205
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_3338b6277c552b429fce3e68",
-    "contentHash": "sha256:458731bdab80afa22a46c517895f0ba11d45d6decfe1a257997b73e37808dfa1"
+    "contentHash": "sha256:8daa7126db3433ee2389106a54fccb97ad7e9b7ebc94af0536fb918c1b55ac27"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25187,11 +25187,11 @@
       "end": 211
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_dca23561433bc9de5bb90ea3",
-    "contentHash": "sha256:bcbf6bde25632eda17b3f0ce4480ba5e06d13577eb516f1b187f872bff55e673"
+    "contentHash": "sha256:8a59e1b7f98793019ee04269894f10b2bb85c86ee83faf422025512710fc2ee9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25230,11 +25230,11 @@
       "end": 213
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_8de361673590161a4ff645b3",
-    "contentHash": "sha256:a8a595c3a29ef7f0ba067ceef00f7afb2704e8bcd5077ae74dfd26c740429d5e"
+    "contentHash": "sha256:a41940ac3f356d97e8b5bc51280507044cdf81d73f99b6b4a23bad0a8ecab32a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25259,11 +25259,11 @@
     "childOrdinal": 0,
     "sectionOccurrence": 0,
     "chunkType": "text",
-    "tokenCount": 74,
+    "tokenCount": 68,
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
-    "content": "在 LangGraph Foundations 中我们以及知道: 对于一个没有 Reducer 的 LanGraph, 默认新的 State 会覆盖旧的 State.\n\n事实上还有另一个问题: 多分支同时更新同一字段. 先构建一个分支图:",
-    "retrievalText": "状态与短期记忆\n从零开始——AI应用开发 LangChain\ngeneric-article\nState与短期记忆 > 2. State Reducers\ntext\nparagraph\n在 LangGraph Foundations 中我们以及知道: 对于一个没有 Reducer 的 LanGraph, 默认新的 State 会覆盖旧的 State.\n\n事实上还有另一个问题: 多分支同时更新同一字段. 先构建一个分支图:",
+    "content": "在 LangGraph Foundations 中我们已经看到，如果字段没有配置 Reducer，新值默认会覆盖旧值。\n\n事实上还有另一个问题: 多分支同时更新同一字段. 先构建一个分支图:",
+    "retrievalText": "状态与短期记忆\n从零开始——AI应用开发 LangChain\ngeneric-article\nState与短期记忆 > 2. State Reducers\ntext\nparagraph\n在 LangGraph Foundations 中我们已经看到，如果字段没有配置 Reducer，新值默认会覆盖旧值。\n\n事实上还有另一个问题: 多分支同时更新同一字段. 先构建一个分支图:",
     "blockTypes": [
       "paragraph"
     ],
@@ -25272,11 +25272,11 @@
       "end": 219
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
-    "id": "chunk_a7d73f67059b3497cfc037d1",
-    "contentHash": "sha256:2d1c727dede078e6316578576428115e54f7989ff83601db8da81750402608e8"
+    "id": "chunk_acdd8644da2e5162edcb9aeb",
+    "contentHash": "sha256:af65ca4c56984bf685b50ce80bad5d63abb5b5af421dd1651720c90e796c6b87"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25314,11 +25314,11 @@
       "end": 255
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e1ec11dce503536bec21afc0",
-    "contentHash": "sha256:a505232e3ad9de1b22a5d04d9c3d2e8aa1bd078daae53938c96f563fa0073cfc"
+    "contentHash": "sha256:d8c359771a12664570e9a3268ea8a14888d3917715d140760266c27c2b8155d6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25356,11 +25356,11 @@
       "end": 267
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_d60ae1fa24323b9f699f78e7",
-    "contentHash": "sha256:3075fcf8a27c8b6a42f8577dd8ce5479b1f1ecf452f9b6128d521f934d09f3c6"
+    "contentHash": "sha256:d547647cb6d55243521273cd609a650ea28ec45388e495276e8dee46b7a1bf41"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25398,11 +25398,11 @@
       "end": 269
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_9197e296cea08d39772d3884",
-    "contentHash": "sha256:75e7ad404318658123e21bfcdced2df2ca2d52cb76b13f6fcbc1f72fbe05fba1"
+    "contentHash": "sha256:b39e6da3f10d5c96500dd2e04bd2b0de66242189a2298252996a6a9c477181f2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25441,11 +25441,11 @@
       "end": 273
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_3d288ddd6fa92807517b500e",
-    "contentHash": "sha256:ed1a4d1763797bf004e417279610d4a6cb490c00dd12669352a1e0c20ebc421f"
+    "contentHash": "sha256:449998ba005eabded426cc3d39a91fc72b5ba2886709703bf64a891e8daa7cf9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25485,11 +25485,11 @@
       "end": 283
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_28dd0b8b7ee2c0b61775a2a7",
-    "contentHash": "sha256:0dcf2e40005a19693efdecac1491cb940c8c4aa23d4720e9a2e69dc3e7ffe80e"
+    "contentHash": "sha256:29c5b7d2f579792295c3f6e9cec1377f6c6e46bfd4350fa3fb70eb9e442339e1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25529,11 +25529,11 @@
       "end": 285
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_a16a174942ca1090faba5721",
-    "contentHash": "sha256:bcb15963685497634c9dd1bb1fcd8e9dcc82e31421063f15e124687c4c8fd143"
+    "contentHash": "sha256:f10b9c6a0e6617a21db04705b890214d4c1f9d3f4f7741e7d162001f996a2a8a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25573,11 +25573,11 @@
       "end": 289
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_550eaed1d9f95a536f4c6b21",
-    "contentHash": "sha256:d1b67211f8adb01cafe18f5d9dec2fa753eb9db29e489145bd2ac2e8a224f0ce"
+    "contentHash": "sha256:42902f608c779c8021e13fa04e52127d50ffa78a2b69e0e32cb79330a1c1dc3a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25617,11 +25617,11 @@
       "end": 303
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_f4f0e4c6b5ff0a494d32d62a",
-    "contentHash": "sha256:3fa8711b381b6471780fbd3105bda84d65a783787bee6b7f7530bfb6e2249808"
+    "contentHash": "sha256:4e23af240e9219b6f5765e12f03e68ad24df3930ae51a68222f1f600ab106354"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25661,11 +25661,11 @@
       "end": 311
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_b493c5dbefba9193a8dd3a05",
-    "contentHash": "sha256:eeedb0058dbca609027ace3e5f7be228c0bc5fc5c8e0c22c015a71528751e5ed"
+    "contentHash": "sha256:d8c992c9c9cf4c62d5349d03ea9ec087139ba8f2402a2819824c0de5fb7e535b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25704,11 +25704,11 @@
       "end": 319
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e69cfa4a69615d71679a3903",
-    "contentHash": "sha256:9ca0b864437ce6be651e1211c0a7df1e3e59210238a9511bc53102c6145aeb99"
+    "contentHash": "sha256:2189765e44eea2e856faf9f9963bcff6d41575284f11f4a3a673af46b6004f3a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25747,11 +25747,11 @@
       "end": 323
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_eb1cbc3e9e5f9c884a7e8f94",
-    "contentHash": "sha256:ad7843283ed54fcc23efe34c1d32fd478795d4b1cd9c6c3a76bc3682a7c605b6"
+    "contentHash": "sha256:d6d27749f71a6dca187b99acdaa622ea71b43b001a56debcbe73194b22714ccd"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25790,11 +25790,11 @@
       "end": 347
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_85703435da2ec8ae8bf82d1c",
-    "contentHash": "sha256:b31bfe7d9808e6d43666b4bb91804bf9f62f7e2c1eec3ea5c23c76429dedcc76"
+    "contentHash": "sha256:1a852185439fd27c60d9e141dfbd0ca20e4943842364986416b7f4760176fee3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25833,11 +25833,11 @@
       "end": 349
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_0c45f811672f6d64231bdc51",
-    "contentHash": "sha256:fbaf7d5166b1dde80c15d9242b15d8b4e200a035b19b6db7db821e563b5df52a"
+    "contentHash": "sha256:07f50fc16fdd6938a6e12c4514aa9e31313842f65e8043a9f99f1fb4cbf628ee"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25876,11 +25876,11 @@
       "end": 353
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_16018d72b6f0126145644652",
-    "contentHash": "sha256:268024fa7ba3edcf3649294eaff5275c484c3a8983fac4697d9aefe5f1029b46"
+    "contentHash": "sha256:e52d67562ad5a9380a84f6800d4b5f7a2d88a87e147e322bace8e2874e421ce1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25919,11 +25919,11 @@
       "end": 376
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_08129ef542512a471e84134e",
-    "contentHash": "sha256:9873e15632e0b41a8998fa71100b852480a6dd2f02d6d4382f7c3a195926e51e"
+    "contentHash": "sha256:892f2c26fb452bb01daca268827ef72594a26fe19231b4c425da59366b64ed1c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -25962,11 +25962,11 @@
       "end": 364
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_4fd50acf99a56187ae15d5d7",
-    "contentHash": "sha256:1feecdc27bfa6b74f98e5b7a4229f83b2d56699f9e2361806fb9c2a884f2e6b6"
+    "contentHash": "sha256:f81fea0e77698871682e80c3256d2724fa47e9e060ccb646d0716b400466901f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26005,11 +26005,11 @@
       "end": 373
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_567ae1ea89b31d0a2516abe0",
-    "contentHash": "sha256:0ee89a1f252397caddf5137db35f9bb66d5184edc2eb003043f3106f38ce871a"
+    "contentHash": "sha256:1346ae1c1a982f6541e52e73807684760de23f939cde393c862ad84e910f1e8b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26049,11 +26049,11 @@
       "end": 379
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_943279b0941047d579a6a325",
-    "contentHash": "sha256:b38bf2996e7bb6ea37dbdf4292075bd067da677a7f5bcea73cd35f8a71a5e2b4"
+    "contentHash": "sha256:20d55141d70afa64b92b080f59347562839a7291e9fbd5df0b35feaee2d20ac1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26093,11 +26093,11 @@
       "end": 446
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c3105b92d331a34faee5bdce",
-    "contentHash": "sha256:7c5ccee45683101b5ae2aee69cdb4cf1990ce55cd8f4e115f3ebedb827c88b50"
+    "contentHash": "sha256:1512049f268cf0ef9f36f4d7341ae0d8b2aa7ee13f2b3d9b34fbea358d305799"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26137,11 +26137,11 @@
       "end": 389
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_1e59fdae7b7e21c9dd5a6f48",
-    "contentHash": "sha256:bd3d3346f61ed121ba89e3b35fdba989ac8ba0619e244004df2915a323afeca2"
+    "contentHash": "sha256:b2ec460fd02d88cbcfd338a18a59760499c1cc96c992e292e178c3a37a99ba0f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26181,11 +26181,11 @@
       "end": 394
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_217258719a8e20ca10b51c56",
-    "contentHash": "sha256:502bb49da8bcaa755d8e16a93f94414414607367a2c6ddc0ceb1f1b81fa97999"
+    "contentHash": "sha256:50ca9f9fb3def2f2b52899f5624d3b35a0cb42076be5fb872deceae5d4e357ba"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26225,11 +26225,11 @@
       "end": 409
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_5214282ee35fd4b2a71cc0c9",
-    "contentHash": "sha256:246d8c20d9eb0d138204e646e250cf78b71e57b6eb8132eceeb0fdda9ac173ee"
+    "contentHash": "sha256:843d2e340ff48ed303bc6977238835f5bc66fdb6b677620899e687734ac605ce"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26269,11 +26269,11 @@
       "end": 415
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_dac1f3e079a951fe9132c380",
-    "contentHash": "sha256:bc1a1ef1891caddaf0d55a984fe33b783d5506303833e19ae1e914ff90a9f572"
+    "contentHash": "sha256:c36e1fe912fb1b46de0e6dead449e0c202e1086264d683b779f8e2fccad99c16"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26313,11 +26313,11 @@
       "end": 422
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_95cc67f9b0f2bc4c55e67082",
-    "contentHash": "sha256:0015c43532fbb76be78a60cca46edd22fbda9686d556367a5639ad34519c9ae1"
+    "contentHash": "sha256:53c20125f391bf3c082c9042cfd83496bddaad57cbd9f294944cca3137a2c732"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26357,11 +26357,11 @@
       "end": 432
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_3842a027a59ae45c43386dac",
-    "contentHash": "sha256:0a5bf12d8fb8716a1ec4c4fb5ebff1079e7f8459bebd4b2924be6d2669c289bf"
+    "contentHash": "sha256:40f7d4c35d295bb56545ef1469e828a899c8cbd4efa25afc349b73b3a1555bf4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26401,11 +26401,11 @@
       "end": 437
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e4eeb6d962c6a8ac434c381e",
-    "contentHash": "sha256:d8011dfbc42bf2d4f59622c61ef9fcb4ea46c92d2b6f7a86472e7208c857c7e4"
+    "contentHash": "sha256:82f36944424b2904066b619126c46e9c378423e77f1a282aa4f1783790c02ff2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26445,11 +26445,11 @@
       "end": 443
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c7ff3c51c77f5834cb6badc0",
-    "contentHash": "sha256:a7f14d2fc3a3294d4a283635253747acc0ce68f557ff8f08273cd8da47f32d2e"
+    "contentHash": "sha256:abb8b8459c422da627b80bf50931b7f636faa78f6dcb7b190d22a635b8a1b3da"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26487,11 +26487,11 @@
       "end": 451
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_1d00df0f4ddb3882470f3651",
-    "contentHash": "sha256:dfbae0ce047c5d0950bfda68990d7a8b50c40aabdfc07957db44481c9a576974"
+    "contentHash": "sha256:b4cb40c55d4e085755051c9810346a5fec32ff160e024738bc065d9d6caf6408"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26530,11 +26530,11 @@
       "end": 455
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_4585933bf471b8472c30c2b0",
-    "contentHash": "sha256:9c47b48c5cabbbb8b601da3295c0f85cbe7ef2e181cdd12331ea37bba5d06304"
+    "contentHash": "sha256:8aae816d988b0b76a89c3a751c8401ac750854b82b2f42eaeccdd4d80d646493"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26573,11 +26573,11 @@
       "end": 463
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_6796996eff5462016c432f63",
-    "contentHash": "sha256:3c82591e17a8fa31015523a36643e904485ced8acdad5929dff9af8c0633f82f"
+    "contentHash": "sha256:bf9bb54c306fbe676dc672bb09fb5b4927b55529e7e218a06e6f0ee379ca4c84"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26616,11 +26616,11 @@
       "end": 467
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_d762b1a587b08acde7fca7cb",
-    "contentHash": "sha256:e80198576227be5989db8f85ba9a0773f617863df9ce3e95b7dbdb9be4515bb8"
+    "contentHash": "sha256:f6ea3142864c67d956628a8044582f0d1256d924bf2696431496fa0ab78745b3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26659,11 +26659,11 @@
       "end": 476
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c5ced0b1d9c396a16bfa2e4b",
-    "contentHash": "sha256:8425082da95751d261ea2a6143da6ec84265025d0e8f54fc4925f27056708221"
+    "contentHash": "sha256:a0c25a148ccb25a0c2e9f84c508e5b184a7e3e97cbf718a83f98b2a19db9ceb0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26702,11 +26702,11 @@
       "end": 480
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_25a9514268d34f4a251d08a6",
-    "contentHash": "sha256:ce3d9f44e40b7e5cfdc83483d5aeea9126d41c0100bc61d13da7aa4c4591a897"
+    "contentHash": "sha256:009234db82288031018366084737b97e95148b23e3b19f08fd37b535609bb2e7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26745,11 +26745,11 @@
       "end": 489
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_0aefe705a4fea880b8b9592e",
-    "contentHash": "sha256:dcc4a65423b19996f8673a739ce393464ec18edf2953feccf57055696b036f01"
+    "contentHash": "sha256:611caa19f01d44196d2860e8aa1d565f2433b0572d711a99ccb461c4e012abb0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26788,11 +26788,11 @@
       "end": 491
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_a2a745af48719f3946d14b86",
-    "contentHash": "sha256:1c27ce13793ca819ca5206a7224b5f5ab2be7bcba7851cb24236eac7165cbe45"
+    "contentHash": "sha256:296a218cf933779e59fe9605465f907519dfe26f41eeb6df541bfb8fb7efafbc"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26831,11 +26831,11 @@
       "end": 495
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_3eb8b26bd7534e8a7968ab8b",
-    "contentHash": "sha256:7c13c1c30665ffa865ce29f531d7ecd88afcc5dcdb7c44e6527e6e862408fb6c"
+    "contentHash": "sha256:c08cce6130df5b7b8e7f68e484de9e13347d9618c2b6566c2d544a7a1159330b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26874,11 +26874,11 @@
       "end": 508
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_83f7df91038a061ea1cfeea6",
-    "contentHash": "sha256:09d5408266cfe20d3586432646482a6d42d89fbf944c7693c83d8c4ef04b3061"
+    "contentHash": "sha256:f2c51f721df5ea7ad415f3d4360e936391d87c344edbabc0ccfc64baa6e273ff"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26917,11 +26917,11 @@
       "end": 513
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_591c20b3c11ed6dd8584a958",
-    "contentHash": "sha256:a41a17e89ca59ec69fb03c016a25d9b28818b3c6888594d77dc38bd4278e79ad"
+    "contentHash": "sha256:dbd736798812de71f2982711e67bbc068e1a4cc89f8e46d15df318e996d53683"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -26960,11 +26960,11 @@
       "end": 514
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c5eabe602c64795e7e914786",
-    "contentHash": "sha256:1917e5c3bc1190dedc0693c4d8163f9fb1902c03ac249a57541d8ec1159d7177"
+    "contentHash": "sha256:0629ed794e67542c405705b645e222a09232ffe65a3aebfa1910f266fad78733"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27003,11 +27003,11 @@
       "end": 540
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e0a5e9b11e5e639895d8d7df",
-    "contentHash": "sha256:3da583e45b77bd2dc4560a6335bcca87ea595d29c92d587839254d4a9df1646e"
+    "contentHash": "sha256:7abd61c5f516fe978cbb816b9ae5514f572be568aac1840de987045b5360585a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27046,11 +27046,11 @@
       "end": 544
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c5e6ec94e6465a8f58322d29",
-    "contentHash": "sha256:3341639cdbe37a7ed161fb0e4a97bac80f004bb2124c547e40b940638b79c8ec"
+    "contentHash": "sha256:98b7b070731859924d7212acc2aec5b0908b75640d187a3499ba312f4f6b57bd"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27088,11 +27088,11 @@
       "end": 550
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_12cfda8ba871237e180e68f1",
-    "contentHash": "sha256:3fce3ba3342edadc9b9e7329ca8197094f6827479d9b4c9fe53af9df82ff10ac"
+    "contentHash": "sha256:f19ff7a55a22d2d805cf1fc7d4c04b23ae2a6d06bcc637643e493afb66e6fcc8"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27130,11 +27130,11 @@
       "end": 555
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_8dccf8a8bfbe394bdf724b27",
-    "contentHash": "sha256:89ce0ea8fdd3726534f51dae9fda2fae7f185d4e085a1eadbab81873bba6f09f"
+    "contentHash": "sha256:20c4a4b36dc28a16ccb3cd8b90da603408c8aa62220d8f48335a5464ec6a4ce8"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27173,11 +27173,11 @@
       "end": 581
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_544e6df82d9c10a22effd899",
-    "contentHash": "sha256:bc37803f035f64a4239a64b5b7fc3069e3d9134cb48944728c8f4637a6bf2392"
+    "contentHash": "sha256:0297c1a0bd4b3c172009288e6a959ba555ed6da588901141f47c4d2ab240f1c1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27216,11 +27216,11 @@
       "end": 591
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c2f301d90d18b065931e0127",
-    "contentHash": "sha256:abc2136333d42cb6aa34a43f9fab068dcc8b8b717f7ccaee6fd39d4a28d39144"
+    "contentHash": "sha256:c8d1e627aacf3233b036c0914f11b713eeacd09008d69d07b15127f4ab9ee157"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27259,11 +27259,11 @@
       "end": 593
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_b913dc0339bb2161c8e1d108",
-    "contentHash": "sha256:624be99d1b8b03b78a61668e12288fcc4aa97629f771a357694c421a583275aa"
+    "contentHash": "sha256:66c61dcb188cddd1d14c18074ccffdb3b02e6f55a995ba6a8582e4325f45ae5e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27302,11 +27302,11 @@
       "end": 611
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_15bbf607d9e5a61350ac3b6f",
-    "contentHash": "sha256:98ddc276f4bb8c75bae6354cd3a661327708332b136759ccb617d641f5774905"
+    "contentHash": "sha256:df6dde2922967e1b807b76efc78050af39cf249d041fe94c087e569e96bc4ca3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27345,11 +27345,11 @@
       "end": 615
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_54095138f88ac5db41041f8f",
-    "contentHash": "sha256:8c0227aae85faa982068aec91d65de8c9f02ff2a0d79287d4c476c7383ab298c"
+    "contentHash": "sha256:0e66e71eee600e7effe35c4f48ea1eabc3d1a06b913ac762f222fdc9db68c043"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27388,11 +27388,11 @@
       "end": 642
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_7c1b560a9588842a5de951f7",
-    "contentHash": "sha256:a06687a4b9c6866fd3af379de119d0e0c9b245137fcfe21dd4d6d4ed84f3e62c"
+    "contentHash": "sha256:d4ff86d5e2ed38e15f277e337139dc3101750d28c8b53ededf524f2a8d2c8c17"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27431,11 +27431,11 @@
       "end": 644
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_8880ffdae5cc50f6f72e0fed",
-    "contentHash": "sha256:1483e2a1f38ba3e191bf7c014b90d6476f4b84aa4661305665fde77830b7a6b9"
+    "contentHash": "sha256:19499c909920ce97130972fbbb507ce03843a195d0cd9089f7b9c0a30a3a07b5"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27474,11 +27474,11 @@
       "end": 654
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_cfe49c4dc4eb41b59ba0870a",
-    "contentHash": "sha256:82e97dade7977d02904908fa0c7a83474a674e8bb9508f30a1e89cef1b085d6c"
+    "contentHash": "sha256:e3bd853c9c039e5acfa47778f9ab9f89b48964acf78fa3e110e173afa2b31ca2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27518,11 +27518,11 @@
       "end": 658
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_986d3e2c0702eb4e4e25e84e",
-    "contentHash": "sha256:80a9c0e72a70e19e5af33109a5b12605d239894869128b1658b4654f31a39d8e"
+    "contentHash": "sha256:c73206a8723b469a2a5e3bc21081d1563b972491834961d708c2d572076aa152"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27561,11 +27561,11 @@
       "end": 666
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_61a50a562d98ce76dc7e5dd0",
-    "contentHash": "sha256:d71f3022c4006a262a139a3fab6309e900e407dd31672fa856d7bc5e90b062dc"
+    "contentHash": "sha256:7534ee08d36d7713f4d310f873365ec1ee0cd24fd772cc9b3df89209a7eb2b9a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27603,11 +27603,11 @@
       "end": 670
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_ce69037af23f0633490a4a53",
-    "contentHash": "sha256:e41c05bfcfc7f0c371567637be8c725a3a2b215610e10d4fd734c5f88df5db30"
+    "contentHash": "sha256:ca61e4043c2a9c9ec81a64644ef73451fd6b693f248fc9a30632b6344dc28c65"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27645,11 +27645,11 @@
       "end": 675
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_4e56cf80430bf010bee16d2c",
-    "contentHash": "sha256:9d88cf6fc7420b80cf54609e4745e02fba49db5ce4abab1eaf3e791fa30ee4e1"
+    "contentHash": "sha256:9578f6a9ff8d197e279295f56aa5dd90c8c99aa7bbf039a7c4a3fc16bf250531"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27687,11 +27687,11 @@
       "end": 676
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_b597b472ff3ba9e4feb008da",
-    "contentHash": "sha256:47661af6e3db6db5b695f629127f654ad1c0cb4fb5619ea1f914709d549ef940"
+    "contentHash": "sha256:6a298a919e9495c5307fb56ef2b228cc4f45e90c4ec57ddf449ab932947417c7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27730,11 +27730,11 @@
       "end": 680
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_b9f806d9973e8c7dd6820f28",
-    "contentHash": "sha256:8122b507f24f12adc50a7826b974213b11fc05d55bf38b71138f3ac29bbd0936"
+    "contentHash": "sha256:cf6c03b0e69dc5158ff25b59e510da400209ee5dc4625fc7b3c7ff82a125f74a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27773,11 +27773,11 @@
       "end": 687
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e1618dbc56943ca2a0441f56",
-    "contentHash": "sha256:cd60a992935a35c3b1d3e99bd337463b3ca02bf7a091c3ba8f6c409893a027b0"
+    "contentHash": "sha256:d1711c36d334e6ee30c1b6bc627d208005e34195bbdd18913ff4e02bc32a880e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27816,11 +27816,11 @@
       "end": 691
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_f66a3467be5608d41c5f6265",
-    "contentHash": "sha256:d722ee02273f717c9ebc6f958ec6e5011d768916608b3368aa1a38f13d82b11d"
+    "contentHash": "sha256:1e3747900feb59e083ba9472e82508049af4ca2f5097e9f1b65b45f758ec2470"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27859,11 +27859,11 @@
       "end": 716
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_07d13d6e4444842d5fbca138",
-    "contentHash": "sha256:2cd995bba751860e3e530a063d249ad0e9489a019f6961ec7cefbd67a9164748"
+    "contentHash": "sha256:34baa090fc9cf09b561b246735d8112218478acc67ef1496b0aa66f5f39d20c4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27902,11 +27902,11 @@
       "end": 718
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_664936a551b54877291a4516",
-    "contentHash": "sha256:c314aa5c4103340e277f4276a67b5c6b6aa005c2a30d4a98871b1c8f70915bf1"
+    "contentHash": "sha256:762ba05e139c41a22b69aea4e7b3fb26b9c239f0406ca05f92b0cfaf86094fe3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27945,11 +27945,11 @@
       "end": 726
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_5594d5c18f180c26b90f4278",
-    "contentHash": "sha256:d62a1080c5b4d2c3a7e5431303d72380236f27f0a0d7bae8d7d7ac859ec8d9c9"
+    "contentHash": "sha256:40d995b3c6bbd290b129e4c5f5242c7c8fb48160fd289200d724f5125a4c9905"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -27988,11 +27988,11 @@
       "end": 727
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_8cd7b3f60a231d25407473a0",
-    "contentHash": "sha256:b5b728c57d4b0815ccbb4ef13962857c769b518106e3c34a1c41c3171e186657"
+    "contentHash": "sha256:e5b6267369b5073de696419e891c0cc250cd5a3f57735d3b93224e814ded466a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28031,11 +28031,11 @@
       "end": 754
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_326f3640c900bf0ce8ce7af3",
-    "contentHash": "sha256:4bdf2ed699e9cc06897abbf7c1af25b7e6ff0397930b6691b8d959bd0160c2e0"
+    "contentHash": "sha256:f384fb9a828647bc5072e0b861460872242f8a469ff2604d22c06354a9df4aa8"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28074,11 +28074,11 @@
       "end": 756
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_49ff762da329289de43a01ed",
-    "contentHash": "sha256:1c83a459ebe19bf7f94438f97436710351b9dc61ffd92a0f663263b82c9bd1c1"
+    "contentHash": "sha256:1b876b8f349db7751a22f3d78db377c2fe135245faa6372eb50334fac6b874a6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28117,11 +28117,11 @@
       "end": 771
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_03aa75f7ff4f83608e6e952c",
-    "contentHash": "sha256:70d7c6207fb34de0903077c2728b95d83c7e0c5be026e5fc8f01a8880c2b04b9"
+    "contentHash": "sha256:93d3727fcacac3908f29af840ec6e894d9ff4b666b1323a2116ba13f77267fd0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28160,11 +28160,11 @@
       "end": 768
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_d9807408177a973c6dc1719f",
-    "contentHash": "sha256:4196ae10eb916a337b72401adecfb753097f885b7204e026d351a58b423a3593"
+    "contentHash": "sha256:09d5c4e20b2a6809bc0144360c8e4dc658cbf63a111de046e9da7b90fefb2614"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28203,11 +28203,11 @@
       "end": 772
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_6fcc06deb415b3810c06b1f4",
-    "contentHash": "sha256:25acde8e29c6b42ad7e38a928759bcf6ec0915e4c3a351acd75025d0e543cc75"
+    "contentHash": "sha256:8af0b59f06aa13a203daae2e9903522b67c1526aa1867d6a23b358b99d1b334c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28246,11 +28246,11 @@
       "end": 790
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c423c404821ac02512638b28",
-    "contentHash": "sha256:31b4f2282b317a53adee5f4e79be62545a66e6d62512a883baf1123c44b76f38"
+    "contentHash": "sha256:7dab9338332b7e35186e47120035adc8eb8cd12cd9b24f81aa9ee5d545ee7eb2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28289,11 +28289,11 @@
       "end": 792
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_67537ab43fbe43f1415f8511",
-    "contentHash": "sha256:114805e9613cba000c43e61e17873c59ccc36b04693b7a21080c30a878015ec0"
+    "contentHash": "sha256:df73842c48eb0cbbd2c0fa580ea4d1613a0d21e3b47a39114d25b6922adce2c1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28332,11 +28332,11 @@
       "end": 797
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_66ec1e9ab2d3d6da53437772",
-    "contentHash": "sha256:5103b5d4802614d6c30a68ec17f9878383aba23f3702fa1568bff250ae215470"
+    "contentHash": "sha256:e0298d645f455ce67c944627b76bccfc10d25325eab600b22abfddc2f086dde1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28375,11 +28375,11 @@
       "end": 798
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_1fddf6792ec5c93db6a6f820",
-    "contentHash": "sha256:4db09ab196790a25e7c7ad147d31be8e2cf659b17b97886bf8c60c9ae04e28e2"
+    "contentHash": "sha256:23ab25353828f9993251868866e166af216b38731dc7ef955a2285fb4d318b03"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28418,11 +28418,11 @@
       "end": 808
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_f2d4bee8ca63d7c906a262d6",
-    "contentHash": "sha256:f3faf1c7ab8b19a026b9f3d29aab7f22872da2a1e0415253ea94e3e74aea2c90"
+    "contentHash": "sha256:6f846aacf39723645ef3aa7e761d6e1c99bca38da185fe87d14f1ce04483d30a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28461,11 +28461,11 @@
       "end": 810
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_aebb9d870cf690f0a6840b0a",
-    "contentHash": "sha256:3b8e105cf377b712b5a8f0ea5a640e1132a1d997564d93fe0e997c763a188c60"
+    "contentHash": "sha256:e28509bba2e4b352826e41383fd06d6de01342415922c94f45ebe248e79c370a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28504,11 +28504,11 @@
       "end": 822
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_44a880b00c527351a6c91502",
-    "contentHash": "sha256:67896d7121cb4fb30aeeda7abe38442530e15e6e0bc1e4b74c6b75ae7734ad59"
+    "contentHash": "sha256:825442b45c7c2966c18c09339a4100a68fb635219e9fa396152ec8e5d72519fa"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28547,11 +28547,11 @@
       "end": 831
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_b0ab6c10fbde1e81f4b0b641",
-    "contentHash": "sha256:87445647a303577e91368dd4e8d975ea4e55ae5f8d440694eff3a17953a2a295"
+    "contentHash": "sha256:ca85fdf7f99fc09d69ca04594d35d2224d3d1edba1b40e943d6f0de07543b674"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28590,11 +28590,11 @@
       "end": 835
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_a8be1bff7ed7f692f842ae4a",
-    "contentHash": "sha256:27abd98bc5c124ddc45ef9c6f41436a1d54a10d09648bc00470479fcee2e43f0"
+    "contentHash": "sha256:60873580ed48836ffae5693a277379d79a51753b040fe8e00f43b95af8543045"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28633,11 +28633,11 @@
       "end": 839
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_be11e252de04f61550b2d230",
-    "contentHash": "sha256:5324f03f44e80d5730cbdbc95b3521d62684d44a2913379469b0057469a42f22"
+    "contentHash": "sha256:49c4f2946284b3ce7538ec82e52d7000e27ea8fa5541853861308881ffe6c1c0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28676,11 +28676,11 @@
       "end": 840
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_3c0731d18175ed09f9c515aa",
-    "contentHash": "sha256:c929dde7d8eeaa122b81b4be5cdfbb84bc9ecd3914ea4066d4a0750f13349102"
+    "contentHash": "sha256:fdab09ce4bdb2734e505bf32d94596e948920b8f31f191dd6c44b1cd868ad417"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28719,11 +28719,11 @@
       "end": 844
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_f7831b7fdc76eb77e3c6bc83",
-    "contentHash": "sha256:e63e4440a4b28bea53ac92aeb70caffc5379808ecb49ed9fe8d74214085df7fb"
+    "contentHash": "sha256:731e6a049487b1682e45975138a77e13cd54fbe97be978adc3472b704dcbda01"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28762,11 +28762,11 @@
       "end": 848
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_12f0a3ddc73c088bf1c249f1",
-    "contentHash": "sha256:954d187a9dc44ba6e6de558e451262d0ff6699e07290c5c3d91a0cad8f29871a"
+    "contentHash": "sha256:4272bea11a77e70f5420063d1d27a76e59a8b0729fd2c1b36cfe1f842e343364"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28804,11 +28804,11 @@
       "end": 852
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e41ed66687233f99a4913649",
-    "contentHash": "sha256:4f7ce700d34419867d652ce4ede3163265032736c27da9472112d6b7f53eb2ad"
+    "contentHash": "sha256:ad9b6db0475a13146bb84ba03aec6f42d5d23de15b10339ebd8fd31b9ea8eaf6"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28847,11 +28847,11 @@
       "end": 856
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_c689a18deca392a609b70416",
-    "contentHash": "sha256:73c379ce5ea40ac1171689e479502091172a5b1d9c222687b729ac3f35e2fe26"
+    "contentHash": "sha256:d6187907f5c643a32dc3ca62622d71070cd91195d02a1cdde48bb5004f0a905e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28891,11 +28891,11 @@
       "end": 860
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_57f2efd1a554f6f49037af66",
-    "contentHash": "sha256:404a80e4dc4be0bc06a97ec8d9fe23092a19fc1fff1015f23ed9278e932e7960"
+    "contentHash": "sha256:ded5d2472830ee2dc582a270a872e4728320a691dca95ffabc6f169892c648c3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28935,11 +28935,11 @@
       "end": 865
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_4e7e1b39538a46635b8ff7a8",
-    "contentHash": "sha256:f5f7041074ee785428ec6b6a2adce4c860905bbaec1a020e213c7c2acb4afbc4"
+    "contentHash": "sha256:8e85964f981882d33a246b4089f16591a5bb96a38a3aa121be174645daddfc94"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -28979,11 +28979,11 @@
       "end": 868
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_e940563bbb5c87eb67b51642",
-    "contentHash": "sha256:70c077830b9119cf4bbb4f1c95c97e419fd6c67f7713c6d4a467885ac94b0bb5"
+    "contentHash": "sha256:aaee13e0050953e74ba390d0aeb3ddbf6bf0117405d4f82f68ad7fa92c4e4111"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29023,11 +29023,11 @@
       "end": 872
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_f32e1223af8735656211a054",
-    "contentHash": "sha256:87c8825e0aef5664661635dadcdb800a467256f1b50b7d262a92c73811e59a72"
+    "contentHash": "sha256:ddbfd8f76d6cea17a2859512dcbeab69007a0cf30f8b34e26c976af69a288e4e"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29067,11 +29067,11 @@
       "end": 873
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_a620a6be86b82d51f36c6fff",
-    "contentHash": "sha256:623ebcd8cb67992fe501669cee9d44943f5ddebbfc986a06432d060e34da263e"
+    "contentHash": "sha256:fac46d9d8570e1f0ef6b26ee36ba5b0b2884b518e6effeb3b051240ec9a96e44"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29111,11 +29111,11 @@
       "end": 881
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_44c9c3528d9db229e93e90c7",
-    "contentHash": "sha256:6c9a8d23a4fd4eb65b20004066cc3c34e2c74085b83e7e6978622de05342f7c9"
+    "contentHash": "sha256:4388a34ce166b1280afce909dda1b6a4e0ca4c3a3b3ffe967732dd68da0fc082"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29155,11 +29155,11 @@
       "end": 882
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_01fc42377adb936e56496601",
-    "contentHash": "sha256:bdda1efc38f0f44e95e3221b4cbfc66df117bb5f3e34bd9b7a7a87a738c55083"
+    "contentHash": "sha256:47697041d8ec8e88a46669eb797dcf00756bfd5f32b650474e84d8cf69cf54fa"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29198,11 +29198,11 @@
       "end": 886
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_98518c4d2206265f5f29b53d",
-    "contentHash": "sha256:64756c4687d7dc3d21ec2af953b15170d656bb77cfe0860553ac7ede52087b92"
+    "contentHash": "sha256:c1ab744671f24d3dbcc32f8fa61401654a8b502d3fa8854fe4a404c2f74110ab"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29241,11 +29241,11 @@
       "end": 944
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_d77af3bd26e0f037b5e896c5",
-    "contentHash": "sha256:07af932a2e6968322759e8f2423964e102b72cc886bb6c5634cbc3afb4281cc2"
+    "contentHash": "sha256:3e065356036b6e55a639929a0a738aaecd9169ff34fae1294c740433157bab49"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29284,11 +29284,11 @@
       "end": 964
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_eedb9a31e3665b3b09d6b5ed",
-    "contentHash": "sha256:6caa3c6729a9a7c7909807dfadb01baa23924df7323ce4710881373420f2ff74"
+    "contentHash": "sha256:6d6a0921f9df05bb39a9993fe9f1aa3d85e914e47984d1e7cf270bbe4966ecdf"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29327,11 +29327,11 @@
       "end": 968
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_ee88e645bf37a7b90bede5e9",
-    "contentHash": "sha256:885775d2770648008fc19b9aa5730c0414ab9e3baa66e0fc8d7777967e20f344"
+    "contentHash": "sha256:2c059ddfa8b523f62162e7c073c53b9ec8791ce9056775e502c2351a16f868d7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29370,11 +29370,11 @@
       "end": 986
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_ef5a21ab6757cf5668fc51eb",
-    "contentHash": "sha256:d127366aaff3155aab6f4e00e5efd323e3555425ff084bd183c52e919adc5383"
+    "contentHash": "sha256:97e5351d92f7383c5582298fd3a69a0a6c7215c9db92a100c5a3d3f751faa45c"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/07/14/state-and-short-term-memory/",
@@ -29413,11 +29413,11 @@
       "end": 987
     },
     "resourceLinks": [
-      "langgraph-foundations.md"
+      "/2026/07/03/langgraph-foundations/"
     ],
     "metadataOnly": false,
     "id": "chunk_6ff41765c23f69495e8300c0",
-    "contentHash": "sha256:34e9772963f4121a32a6abb83de299b39866a1ad7044f60d359893e85f4aab66"
+    "contentHash": "sha256:1a2334aa1cd2062b6ffbc836cc70a46f6509f8d5cb8b3225cf80a87b465c6a65"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2026/05/17/agent-2/",
@@ -45630,11 +45630,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_39cd014867d27666c70353e5",
-    "contentHash": "sha256:e01ca2fba129cddf66f5f8b3d6fc365be9e1f66841687cf97a3afbf24415e238"
+    "contentHash": "sha256:20c37a6e262e6100c0c4292eec6bc30e0a0db0a65b8cf5ef33c8487e591a56d2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45676,11 +45676,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_aca5661d1dac0f47c4904509",
-    "contentHash": "sha256:dd89fdbf6962925e21d2876c2dc457d328cbfabd8d98613766f928905c430361"
+    "contentHash": "sha256:079fc90fc075b115f12d446e6a820e9c0dd7f0bdaa1b6c3a24bfc284c1a6c670"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45722,11 +45722,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_0ee422c308e7567e1b4256db",
-    "contentHash": "sha256:90c4061ad0bda1469fc40683a052b1f43bf311e46d94c8efc983fabe82b7c6ae"
+    "contentHash": "sha256:6313724d229d72d6385403f9594a0d73c6b6ac28f67c8e4e2c95ff4bf87bc468"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45768,11 +45768,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_2645a0dd55d1c5860f1d4b9e",
-    "contentHash": "sha256:bae7c09c4a74a8ef5baa06f9c8915633b64ef06d976de630755712a6b38a9f27"
+    "contentHash": "sha256:4f3932dc494d06e046f15869e44a28c48bc82334a7c80ad063215359b14aef74"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45814,11 +45814,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_0f758b48e7e755a6f32658f0",
-    "contentHash": "sha256:89d44d74778eb7b61f44276b43a2821f2627a2357d9c4923403d0c114aef4665"
+    "contentHash": "sha256:6c43ad534978438e7a07606f36a5041a5fd4740433a0d8789d0ac362dc3cc28a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45860,11 +45860,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_5f0197c372c19fbd87f7d594",
-    "contentHash": "sha256:f493b7fd5bb8f6050fe0a5ea56d5cea801628bf67fa6ac8ba12f6d89790ddfd6"
+    "contentHash": "sha256:9cf985d9a0ef3d3933da760530be75f63059e98cfadcb54ce4f52d34829e969a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45906,11 +45906,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a269e221ee3cd3387acb1ff7",
-    "contentHash": "sha256:d618c3e10cbcd990cb2d4e94fd9dc3bb6dc20b2bdfc013249683066bec2d6c59"
+    "contentHash": "sha256:6395b13efbeae750b25ba3b8ec9b71d00df6221925d434c6032ebb3bbe1312a9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45952,11 +45952,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a3d33220546a2fe1daadf064",
-    "contentHash": "sha256:c470a55c2e538041038c3d449635f41c882d2d4bbecb2469fa39e8fc464ca8fb"
+    "contentHash": "sha256:e9ce0848bdfe65e48bc5d3a4823f192e8cb0ed0fecd14de5bdce6d5370d3b5c0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -45998,11 +45998,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_18befd5ef6cacf1b2acaab9c",
-    "contentHash": "sha256:02a55d936a9a479c54de11f8f8ba139a455411a7b9701bc47b4dc15380c3c7e4"
+    "contentHash": "sha256:bc7b5b675b26878b2e1d6a8111378bcddb810752e622cfa9c914be3f3a99c9c8"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46045,11 +46045,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_b25d1e4da5cf1e985e84781b",
-    "contentHash": "sha256:6da436bb571b7b7904a9b7c954bbb21dcea04a76f4ddcf4b1f2d170c10619bd8"
+    "contentHash": "sha256:8cb1ce0e2304c923e09c41c9e16338efe82161d0b9d1b02441771005ed1c7f1f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46092,11 +46092,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_9e3ec46dc3bf2dcb0f1f6588",
-    "contentHash": "sha256:7921d1e3b9d9dc8f9209c56e0b5764ef6a10711be9cce9f55dcd1c77eca0598c"
+    "contentHash": "sha256:82243103daec77b8711ce1e812bbe44c0008a5f1e55c314cc21af6ab4a0fb1a2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46139,11 +46139,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3bcc574a45e1b9de8d746932",
-    "contentHash": "sha256:c88fac05d119b6af169bf5fd55ecd40ecafdaf594f9b8df6506cb9ab188f2cf3"
+    "contentHash": "sha256:8ae73350ef958ee03b8682a679e287d57be6087553d836abd1ce2c16fbae9e8f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46186,11 +46186,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_50d7401e259e10be8eef26fb",
-    "contentHash": "sha256:896805742f68cfeae8b71b657b85ea9f8f94a2a00faf5d92d95902efaecab1f8"
+    "contentHash": "sha256:35f7c980a71dd3b0f95b27bc05e44967568c87dd3716a336e2e8f90c368dd250"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46233,11 +46233,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_759ed810d99af8bad0c8adaa",
-    "contentHash": "sha256:9fe35b11efe3ed1f10672b31cf927620d4176f7dc117cc135e5dbe26c164d10d"
+    "contentHash": "sha256:d2ecf776c237b0c3ff3c927be0b140a72e283f1e18ae0934e45afa8f423255c7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46280,11 +46280,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_1e02b3a3c093799d26c6ee3b",
-    "contentHash": "sha256:7b528fb2c276fea2f57ad90ce75558c11a67513f9a8a90c0fe07b08048041987"
+    "contentHash": "sha256:bc95d5a2060bcf227467ab20384f9ab4642db4719aba46c9bdf70019e82f4afe"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46327,11 +46327,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_c1de79e21438abb3eee1f8e5",
-    "contentHash": "sha256:1431657770dd999bc7edee4ea4b13a962bd3051a0fd154e6d91b8e068141d398"
+    "contentHash": "sha256:0d37c9c121d37b90ab4871cb0442c646751ced74df00c5d7d5265912551400e4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46374,11 +46374,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_eb68671f0114783ad6fb503e",
-    "contentHash": "sha256:fd6e987c669a30b3c5823bcdc769e66caaf44415cc43dc92d5bcb332ad420a5d"
+    "contentHash": "sha256:9d4444d537b6904d0dd35b6e2ed55b91d1ef77d20f536726a553e52b5c5164a3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46421,11 +46421,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_5fce92cd38bf4b712a820ad3",
-    "contentHash": "sha256:97287271cfffea8fd37ad1479f1c4f28f650e32fade304b55768ca1872f69945"
+    "contentHash": "sha256:c3e325e53db6fa5649dfe290fd6ce50e8bc6de782c24bbabec001ae870a49e5d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46468,11 +46468,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_68d11732fb5ea919d3f71e93",
-    "contentHash": "sha256:5f1db744b2bd66a56074d44d982ac1a32fd189843ec280cd3e6c829f335f28db"
+    "contentHash": "sha256:fbdc060ab1d791f787cfc6402b63d5278756c450a48f5be7aaa34180b8f9a2fc"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46515,11 +46515,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_f7b3d4ed92f2598364439dd0",
-    "contentHash": "sha256:6c757b7df8d030b10a0245af42763c27b16e0711189cfe60e56aa1bf69933dd9"
+    "contentHash": "sha256:576b2e94cb7b170ee43dd6d2633fe4ece347913e3ffd85080f2c1ddfaa468e9a"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46562,11 +46562,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_dd6f5b2705e6510708936657",
-    "contentHash": "sha256:300be293cd4e9962499e13df3aecbe55a60550d3af33ac0414699bec32dac1c3"
+    "contentHash": "sha256:e3a115fd812164e778d5169f17798be3df66f6a7b819d3124443995fa3a87cce"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46609,11 +46609,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_c03dc7e6a1bb6db8c611fbfc",
-    "contentHash": "sha256:00af213a1e6f26b7b8be17f05f1efcfa836b0519e9d26b6e3c704ac248a3f867"
+    "contentHash": "sha256:b078324533483cb2f108343bf5805292db34a508dca775cf9c1b404a1a31688d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46656,11 +46656,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_617ed0257f8d3883fa12f06e",
-    "contentHash": "sha256:961ed8c3fe08183f31b018342671d761e5b85d60a0c4f8a238f566a6ec4aa48e"
+    "contentHash": "sha256:eeb9a9665c14236d401323039b4ee3decb460a8ae13a1fafb612545baeb10b24"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46703,11 +46703,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_99afd966bf4c4486131a64af",
-    "contentHash": "sha256:e1b814aa9185d83ef9c48ea71de8c0a76a557ddd361c1c93784a9b8684f7190c"
+    "contentHash": "sha256:766e7aacd50bf357492a8af5daa3f51f5458895efda35ea038f3877b90b0cbac"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46749,11 +46749,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_61324b6223d1f48bca529357",
-    "contentHash": "sha256:fd4e6c95b1fd852e8cc3be8430ca1a9004afad7514a242477b957912280d64b8"
+    "contentHash": "sha256:8c82c8122d0ca42cfb87f6b205a3e606ffcc161c3b37dc88c01c9131322f0da3"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46795,11 +46795,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_e2c141d92e471202d4b04657",
-    "contentHash": "sha256:677fe08ed65a6c5b86c8311505b315e35af66fc052371f756ec5dc824f18876b"
+    "contentHash": "sha256:9ce4c09b50e8e945b6f68fcc9d8c22689c02660c8fd4fc27fefbebbcaca2e88d"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46841,11 +46841,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_65242635e777f4e66db8d801",
-    "contentHash": "sha256:f03707863e80a1019c6cbfbe24bcc2812debfa71ffef004730f4e9b5bd1b6bba"
+    "contentHash": "sha256:774964f64b39e0debbcb52b09a12a70f16c8788d11d1bd42ca866638a0bc8c00"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46887,11 +46887,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_45de69bdfedf3c81c0195175",
-    "contentHash": "sha256:d8f9b0ad1bff1458c98a41fe68574eaad30d452b92f45bee9e92fca05ab31a87"
+    "contentHash": "sha256:5893683375dcb9d15381609d8b891aeb71cd7a89aa05aae27a4ae0057f20e2c7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46933,11 +46933,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_b096f08c94b72704f8235c36",
-    "contentHash": "sha256:ffb338ed5d10180d36b923d08c834a3209e29940af3e01f67c9bc2c6463f591d"
+    "contentHash": "sha256:29f982f094dc5547f7e052e20e8868ddef9980d9ab60efe4bf4e97d1a6a52fa9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -46980,11 +46980,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_f79ae3c475f1289f4376bece",
-    "contentHash": "sha256:ad4c617df7afdff32b60cf154f8108bd469cb56d761ebea2b327c0dd15000fff"
+    "contentHash": "sha256:2f255a7b078b927929c57fd406d330f1bfe9ce725bcba48b791c8d335e606f52"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47027,11 +47027,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3b13989c8d38cf891a45e0be",
-    "contentHash": "sha256:b018e933e46d5af90baa25ecc4cbdeda73c7789d633b79dabfaf236ee5a1091e"
+    "contentHash": "sha256:6c3531b6601eaf38584f543e88dfe523af8bf7f7705c391c5dd0077dcc691257"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47073,11 +47073,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a08af549e2695400a08a7176",
-    "contentHash": "sha256:529f3e8863241169c6cdfce63969b9d688f1b1973dd396c3e89ff693d3eec421"
+    "contentHash": "sha256:a884f9509488bd46678251918d2faf73cb820505148862ab32ea9903c4908ea9"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47120,11 +47120,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_4de547acd48e63941f2ee382",
-    "contentHash": "sha256:45074b458ed4cda8e4ac8ef4b1af4dc686ef78956e4e6b20b3c40263db455aa6"
+    "contentHash": "sha256:209d9425412c969b4482c428490b83ec6b6818ce414bd15fc2c267c584063fdc"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47167,11 +47167,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_2fdc2a4e3d454507c7247ea4",
-    "contentHash": "sha256:30c3d47a72f999fe34a0e050ada5b8f0cd4a956d015194341dc06403dd9ba87c"
+    "contentHash": "sha256:e9f2053cf1d5e42efa4020361d8eef1b0bf3c90797935281ec50a2fc8c1ca1e4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47214,11 +47214,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6f523f0e7e63fbc5a46f0ccc",
-    "contentHash": "sha256:f35f4b8308db94c31cee48596474ecacd179c45515045906b70a10876653a705"
+    "contentHash": "sha256:c35c415bd5e6a9b8614f89a51d1bf161fbd0c27ad4aada43123794942a71ba48"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47261,11 +47261,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_d105c29046d061be8bfee8a8",
-    "contentHash": "sha256:f1c4d10fdfd7fdbd82d3444cf4e788d5635498de292ba0e88b0b9ee7243a22dc"
+    "contentHash": "sha256:da56db0a314dcb58de37cd25f1dbc6450d97dba450be73a0d67f456cf2e281c2"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47308,11 +47308,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_9f363ba5360a9aa78178b9d7",
-    "contentHash": "sha256:7212f3b5b17d4de2e0edb142c592d3fae8adfc04af4b38ba44c8f96a057eba9e"
+    "contentHash": "sha256:d793c33fff0917b39c2c1b592b07295c748e44c4245ef432ad64c3b89d5639cf"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47355,11 +47355,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_658cc6f01835231599f8e9ca",
-    "contentHash": "sha256:1f1dc6662936c15901cda0ca32721961771f2b2e73c3f0aeb0b66ba06df8f237"
+    "contentHash": "sha256:94f2a4310c657e2833cf30651a54a612dd376779ce5c6749ea314b51e28b6012"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47402,11 +47402,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_3d3a004e1fef772a217627a1",
-    "contentHash": "sha256:c4c77837ecfce1c4744bbfc61133fc59581d58d0a62e371a8506acf4d7ca518e"
+    "contentHash": "sha256:e94a3cf5f96d32291b9d5489c4a490ec3d06b6c5a7ccae667bb7410d22d2b7e7"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47448,11 +47448,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_7e768ef194c87b6d919d2e92",
-    "contentHash": "sha256:f14d1da7cca064ca0aaddf77b62b157a2d5939d1c39c9e9ec51cbafc98b6d9c5"
+    "contentHash": "sha256:45b0c945e8aa25ae9bfc36eaae6d9d7f308fb7494e7a2a3fbfa319102304cd66"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47480,11 +47480,11 @@
     "childOrdinal": 8,
     "sectionOccurrence": 0,
     "chunkType": "formula-context",
-    "tokenCount": 232,
+    "tokenCount": 245,
     "tokenizerVersion": "dashscope-compatible-estimate-v1",
     "overflowReason": null,
-    "content": "\\begin{aligned}\n\\int_a^bu(x)v^{(n+1)}(x)\\mathrm{~d}x=&[u(x)v^{(n)}(x)-u'(x)v^{(n-1)}(x)+\\cdots+\\\\\\\\\n(-1)^nu^{(n)}(x)v(x)]_a^b&+(-1)^{n+1}\\int_a^bu^{(n+1)}(x)v(x)\\mathrm{~d}x\\quad (n=1,2,\\cdots).\n\\end{aligned}\n\n[华四9.5.11] 设 $y=f(x)$ 为 $[a,b]$ 上严格增的连续函数. 试证存在 $\\xi\\in(a,b)$, 使得下图中阴影部分面积相等\n图片：alt text",
-    "retrievalText": "一元积分学\n数学分析\n数学 数学分析 习题集\ngeneric-article\n一元积分学 > 定积分的性质和应用\nformula-context\nformula paragraph\n\\begin{aligned}\n\\int_a^bu(x)v^{(n+1)}(x)\\mathrm{~d}x=&[u(x)v^{(n)}(x)-u'(x)v^{(n-1)}(x)+\\cdots+\\\\\\\\\n(-1)^nu^{(n)}(x)v(x)]_a^b&+(-1)^{n+1}\\int_a^bu^{(n+1)}(x)v(x)\\mathrm{~d}x\\quad (n=1,2,\\cdots).\n\\end{aligned}\n\n[华四9.5.11] 设 $y=f(x)$ 为 $[a,b]$ 上严格增的连续函数. 试证存在 $\\xi\\in(a,b)$, 使得下图中阴影部分面积相等\n图片：alt text",
+    "content": "\\begin{aligned}\n\\int_a^bu(x)v^{(n+1)}(x)\\mathrm{~d}x=&[u(x)v^{(n)}(x)-u'(x)v^{(n-1)}(x)+\\cdots+\\\\\\\\\n(-1)^nu^{(n)}(x)v(x)]_a^b&+(-1)^{n+1}\\int_a^bu^{(n+1)}(x)v(x)\\mathrm{~d}x\\quad (n=1,2,\\cdots).\n\\end{aligned}\n\n[华四9.5.11] 设 $y=f(x)$ 为 $[a,b]$ 上严格增的连续函数. 试证存在 $\\xi\\in(a,b)$, 使得下图中阴影部分面积相等\n图片：积分题中需要比较面积的两块阴影",
+    "retrievalText": "一元积分学\n数学分析\n数学 数学分析 习题集\ngeneric-article\n一元积分学 > 定积分的性质和应用\nformula-context\nformula paragraph\n\\begin{aligned}\n\\int_a^bu(x)v^{(n+1)}(x)\\mathrm{~d}x=&[u(x)v^{(n)}(x)-u'(x)v^{(n-1)}(x)+\\cdots+\\\\\\\\\n(-1)^nu^{(n)}(x)v(x)]_a^b&+(-1)^{n+1}\\int_a^bu^{(n+1)}(x)v(x)\\mathrm{~d}x\\quad (n=1,2,\\cdots).\n\\end{aligned}\n\n[华四9.5.11] 设 $y=f(x)$ 为 $[a,b]$ 上严格增的连续函数. 试证存在 $\\xi\\in(a,b)$, 使得下图中阴影部分面积相等\n图片：积分题中需要比较面积的两块阴影",
     "blockTypes": [
       "formula",
       "paragraph"
@@ -47495,11 +47495,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
-    "id": "chunk_830e0aeb427b31b635d90c0d",
-    "contentHash": "sha256:453e2cf0bdd47ecaee05f6c914610721e56995bd5e66bb39567200c7976f0a44"
+    "id": "chunk_684469fea9f8008e604eeefd",
+    "contentHash": "sha256:3a40ace5ffdeccce905ea061b9ec88ba57041b75f7f6f5dfef2762051065dc5b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47541,11 +47541,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_d627fff72e3e79e87b6f0a6c",
-    "contentHash": "sha256:b8e517488258119c6622d01f8635b562c37e37f12c56dc07e07da595633a6313"
+    "contentHash": "sha256:7d30821ef4bd7c4e9d1464b8a643d02ed24bcfa99158d3e6b33b78378559bbeb"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47588,11 +47588,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_af8928985949c1a33fb508b4",
-    "contentHash": "sha256:b30ee31226678700c41a3381197f04ad7eb72abc995c2f93f7267d77f0f73b5d"
+    "contentHash": "sha256:59b1280f505f840781739153b96a94a882e106fa4e31ca98137698a65e4a51e4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47635,11 +47635,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6f4edee58d81b7f54f6ea36b",
-    "contentHash": "sha256:9e0ba35565a9d7759bda620f8d2abd135bf1186978e40ca47a9bd15360f6cc03"
+    "contentHash": "sha256:cd760f87cecf350bc983fb4a6add7ced6098382a88c04370d9136a707f4700bd"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47682,11 +47682,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_fcb9caa8c87f063537b0c5aa",
-    "contentHash": "sha256:30e41235cc4400e8591a470ecd3e6ab66720dfc8194d45d87d5d30b8732eca63"
+    "contentHash": "sha256:b9bc057db40830403b2e68d81359ab82c92069919bdc73f585818666e0c3a384"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47729,11 +47729,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_4912eec78d6a2e291545cc8b",
-    "contentHash": "sha256:6a0b95f0146063415556e13cb65c0f8a96ba4f0137ee9b06d0cfa6464e6826db"
+    "contentHash": "sha256:90a5cd73995dbb4448d7fa575a176e53b685bce90e617d0ee38f827789d92cc8"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47776,11 +47776,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_0ad1f46a94ef05f558a27d95",
-    "contentHash": "sha256:450cb3889eb95a3fc28af6f5b43191b1e6984218b64c38eecb8605d3def847ce"
+    "contentHash": "sha256:a9f7947dac74f8a8b6ae62e4f8fe377367c96617ef72831a74ee919c2cc766a1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47823,11 +47823,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_5ed944b3e0ac44b06dd665f2",
-    "contentHash": "sha256:44d2250203bd12fcc465404b24bd7e27873f62559d5de7aaafb3e01e98a95c1f"
+    "contentHash": "sha256:720175a791419207dce56c9511cbe1214093afc00ebfa4ac8dd45c92c165fbf1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47870,11 +47870,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_297863dafd6a16c9fe088831",
-    "contentHash": "sha256:7116422f5effc1651e8581e0795dc6696188b405f508a4e20ad67130f55a2925"
+    "contentHash": "sha256:6c9daaa655183e693d2b2b848504221ef89cc32cb546286319c80ebc97774b5b"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47916,11 +47916,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_da1a69b39025e7ae1323b34c",
-    "contentHash": "sha256:23b3819ef11f90097f9a5afe20f5fb38bbd68e6dc77caed8d5fc37d49905ef16"
+    "contentHash": "sha256:dce8071adfbe538780148a9d3fc3e3fb6b8f4737ba9e4281ef766efac91911cf"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -47963,11 +47963,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_1a15a0f34ad017b63018738e",
-    "contentHash": "sha256:db3f723381cb44bc82638cc1bb7f81cc62144b7ab369767cc13aa678484247cd"
+    "contentHash": "sha256:1d65b83242531f4bcc10f889d01b8cfbc5d4cd0a98ec22969676249a5e7167d4"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48010,11 +48010,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_bdea0e997c8e9e636de196a2",
-    "contentHash": "sha256:ab9230bcd0774a51f4a7eebda99b2e06a6b07c018cefe2d2141dfcbfc0acde91"
+    "contentHash": "sha256:49335b88ccbb3a92c510e91034b9783331a6c2373a9fc845e9019d1ef58886b1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48057,11 +48057,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_81c9344b458eb5f29708ef48",
-    "contentHash": "sha256:3db0c9e7425742145ce5800ef1de8a9838341d9ada897c352f98303a52740733"
+    "contentHash": "sha256:c0d5e0bfc77b5e3b29d2b7178fb55e7a774a737daa211684fa809f0415edf559"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48104,11 +48104,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_b082191fa9015818fa353f1c",
-    "contentHash": "sha256:7b1d507d6a28793518c5d941a5f57c4be58b972c9db566b7419978c0508fb234"
+    "contentHash": "sha256:26617c85923808a96d40f7d0a0d84b04b565a569ced69892ad5944a735bf66d5"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48151,11 +48151,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_4d6be9822819656d7975db66",
-    "contentHash": "sha256:a699500cd0ea399904c4c35c3da74d67009444dba824946c3fa056d134d75e55"
+    "contentHash": "sha256:e086c2d55c363fbca8434150199f616dc973ad8ad7abd32a96d7234a161bb077"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48198,11 +48198,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_57aa059916cbd75e2ca947a7",
-    "contentHash": "sha256:c0c07c119baae509afbe53cd0373d8d2704d8171b405e42a8dc8b72bc8cca6fd"
+    "contentHash": "sha256:5f9ee1bf19bd049601a491d1dc607580bb39c97e8d326e4488f139fb5be300a1"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48245,11 +48245,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_8f01cdd16eb27ffe83976981",
-    "contentHash": "sha256:ae8f6376069aa9019846b9101437d65afaddfd302a5e2089fd35bf06e1974554"
+    "contentHash": "sha256:bb7a55d1cd9790d65a1c69f7f546dbd1eacf22f388d290b95ecf6a53081e9d8f"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48292,11 +48292,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_ffc2bb50b4a05f1d5286783e",
-    "contentHash": "sha256:e2813b660d8f8612677e642cbf163adf0d95b7665f31bf26cac67ea01b624f22"
+    "contentHash": "sha256:44740859a53422652a75d7d3522ebddcdfd88632941f7d0fe4f6493673310065"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48339,11 +48339,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_a530d425da50e8e4cdb03439",
-    "contentHash": "sha256:8b5de9229c6d81833e92b160ed8b5dcd743909ed0c2f153338cb97587eedb572"
+    "contentHash": "sha256:ab51a1f0a1324e815bddb70e2b54cd73bfc8186588f017f3bb073373d44ec755"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48386,11 +48386,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_e3553b04bd308321886f6f69",
-    "contentHash": "sha256:bf6be4c0b1f39172e67092346ed35774bce7637a42bd187470897cf2be15fc0e"
+    "contentHash": "sha256:cd72f14621a296dabcf0ac9c09d13980f886cbfb9cc835302f56793f91e03c97"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48433,11 +48433,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_10f9f001c75e3a88273644a7",
-    "contentHash": "sha256:9c852f062bff5f35eca3cd8ad3c6ccc62217b3f7d3d7dd3f5cde1ac0a23f0532"
+    "contentHash": "sha256:992a5177198df3b2fc398545553b0491519b85e33c96791d1424289bb0633ae0"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/5/",
@@ -48479,11 +48479,11 @@
     },
     "resourceLinks": [
       "i=$ $1,2,\\cdots,n",
-      "image.png"
+      "/images/integral-equal-areas.png"
     ],
     "metadataOnly": false,
     "id": "chunk_6438612e4e1a17169a49ca87",
-    "contentHash": "sha256:743c9d7d9af919bbf85ef89c10909e624d1515375a1ca96e9fd6bb95935935df"
+    "contentHash": "sha256:7865e43cf1cc6882492ac72b205018d0a0db1314db0d2bf66b3e2a2be581e894"
   },
   {
     "postUrl": "https://wangsenjie.github.io/2025/09/07/6/",
