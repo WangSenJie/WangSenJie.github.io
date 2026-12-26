@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+  
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#222">
@@ -10,7 +11,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
   <link rel="mask-icon" href="/images/logo.svg" color="#222">
 
-<link rel="stylesheet" href="/css/main.css?v=868ad8e5">
+<link rel="stylesheet" href="/css/main.css?v=fc72d56a">
 
 
 <link rel="stylesheet" href="/lib/font-awesome/css/all.min.css?v=0038dc97">
@@ -158,7 +159,14 @@
     <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
     <span>搜索笔记</span>
   </button>
-  <div id="blog-ai-agent-root"></div>
+  <div id="blog-ai-agent-root">
+    <button type="button" class="blog-ai-agent__toggle" aria-expanded="false" aria-label="站内向导">
+      <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" aria-hidden="true">
+        <path d="M10.5 4c1.5 6.8 2.5 7.8 9 9-6.5 1.2-7.5 2.2-9 9-1.3-6.8-2.3-7.8-9-9 6.7-1.2 7.7-2.2 9-9Z"/><path d="M19 1v7M15.5 4.5h7"/>
+      </svg>
+      <span>站内向导</span>
+    </button>
+  </div>
   <div class="site-nav-toggle">
     <button type="button" class="toggle" aria-label="切换导航栏" aria-controls="menu" aria-expanded="false">
       <span class="toggle-line toggle-line-first"></span>
@@ -449,7 +457,7 @@
       <div class="site-overview-wrap sidebar-panel">
         <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
     <img class="site-author-image" itemprop="image" alt="DMH"
-      src="/images/tx.jpg">
+      loading="lazy" decoding="async" data-avatar="/images/tx.jpg">
   <p class="site-author-name" itemprop="name">DMH</p>
   <div class="site-description" itemprop="description">专注于数学、机器学习与编程的学习笔记与整理。</div>
 </div>
@@ -530,10 +538,10 @@
 <script src="/js/utils.js?v=5b4d1de7"></script>
 
 
-<script src="/js/schemes/muse.js?v=1eb9b881"></script>
+<script src="/js/schemes/muse.js?v=0c054c6e"></script>
 
 
-<script src="/js/next-boot.js?v=c0719b2b"></script>
+<script src="/js/next-boot.js?v=c2d4b66a"></script>
 
 
 
@@ -579,59 +587,6 @@ document.querySelectorAll('.pdfobject-container').forEach(element => {
 
 
   
-      
-
-<script>
-  if (typeof MathJax === 'undefined') {
-    window.MathJax = {
-      loader: {
-        source: {
-          '[tex]/amsCd': '[tex]/amscd',
-          '[tex]/AMScd': '[tex]/amscd'
-        }
-      },
-      tex: {
-        inlineMath: {'[+]': [['$', '$']]},
-        tags: 'ams'
-      },
-      options: {
-        renderActions: {
-          findScript: [10, doc => {
-            document.querySelectorAll('script[type^="math/tex"]').forEach(node => {
-              const display = !!node.type.match(/; *mode=display/);
-              const math = new doc.options.MathItem(node.textContent, doc.inputJax[0], display);
-              const text = document.createTextNode('');
-              node.parentNode.replaceChild(text, node);
-              math.start = {node: text, delim: '', n: 0};
-              math.end = {node: text, delim: '', n: 0};
-              doc.math.push(math);
-            });
-          }, '', false],
-          insertedScript: [200, () => {
-            document.querySelectorAll('mjx-container').forEach(node => {
-              let target = node.parentNode;
-              if (target.nodeName.toLowerCase() === 'li') {
-                target.parentNode.classList.add('has-jax');
-              }
-            });
-          }, '', false]
-        }
-      }
-    };
-    (function () {
-      var script = document.createElement('script');
-      script.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js';
-      script.defer = true;
-      document.head.appendChild(script);
-    })();
-  } else {
-    MathJax.startup.document.state(0);
-    MathJax.texReset();
-    MathJax.typeset();
-  }
-</script>
-
-    
 
   
 <script>
@@ -696,9 +651,42 @@ window.__BLOG_AI_CONFIG__ = window.__BLOG_AI_CONFIG__ || {
   memoryTimeoutMs: 5000
 };
 </script>
-<script src="/js/blog-ai-retrieval.js?v=d1264fc8"></script>
-<script src="/js/blog-ai-agent.js?v=7d82b12a"></script>
-<script src="/js/category-explorer.js?v=b638929c"></script>
+<template id="guide-scripts">
+  <script src="/js/blog-ai-retrieval.js?v=d1264fc8"></script>
+  <script src="/js/blog-ai-agent.js?v=7d82b12a"></script>
+</template>
+<script>
+(() => {
+  const scripts = document.querySelector('#guide-scripts').content.querySelectorAll('script');
+  const button = document.querySelector('#blog-ai-agent-root button');
+  if (!button) return;
+  const load = src => new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = src;
+    script.onload = resolve;
+    script.onerror = reject;
+    document.head.appendChild(script);
+  });
+  button.onclick = async () => {
+    button.disabled = true;
+    button.querySelector('span').textContent = '加载中…';
+    try {
+      for (const source of scripts) {
+        if (source.dataset.loaded) continue;
+        await load(source.getAttribute('src'));
+        source.dataset.loaded = 'true';
+      }
+      const toggle = document.querySelector('#blog-ai-agent-root button');
+      if (toggle === button) throw new Error();
+      toggle.click();
+    } catch {
+      button.disabled = false;
+      button.querySelector('span').textContent = '重试向导';
+    }
+  };
+})();
+</script>
+
 
 </body>
 </html>
