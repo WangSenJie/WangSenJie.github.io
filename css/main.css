@@ -4454,9 +4454,26 @@ body {
   margin: 8px 0 32px;
   color: #566c7e;
 }
-.journal .journal-filters {
-  gap: 32px;
+.journal .journal-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   border-bottom: 1px solid #dde7eb;
+}
+.journal #journal-login {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  margin: -8px -9px 0 0;
+}
+.journal #journal-login svg {
+  transition: transform 0.18s;
+}
+.journal #journal-login:hover svg {
+  transform: translateY(-2px);
+}
+.journal .journal-filters {
+  gap: clamp(16px, 5vw, 32px);
 }
 .journal .journal-filters button {
   font-size: 16px;
@@ -4533,6 +4550,14 @@ body {
 .journal .journal-meta .journal-thought {
   color: #955624;
 }
+.journal .journal-meta .journal-private {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 400;
+  color: #566c7e;
+  font-size: 13px;
+}
 .journal dialog {
   box-sizing: border-box;
   border: none;
@@ -4593,6 +4618,7 @@ body {
   width: 620px;
 }
 .journal .journal-counter {
+  justify-content: flex-end;
   margin-top: 8px;
   color: #566c7e;
   font-size: 13px;
@@ -4634,6 +4660,46 @@ body {
 .journal #journal-editor {
   width: 680px;
   max-height: calc(100dvh - 32px);
+}
+.journal #journal-editor .journal-actions {
+  margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.journal #journal-editor .journal-audience {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+  color: #076e77;
+}
+.journal #journal-editor .journal-audience select {
+  appearance: none;
+  cursor: pointer;
+  background: transparent;
+  color: inherit;
+  border: none;
+  font: inherit;
+  font-size: 14px;
+  padding: 0 18px 0 22px;
+  height: 44px;
+  border-radius: 4px;
+}
+.journal #journal-editor .journal-audience svg {
+  position: absolute;
+  pointer-events: none;
+}
+.journal #journal-editor .journal-audience svg:last-child {
+  right: 0;
+}
+.journal #journal-editor .journal-audience #journal-globe {
+  display: none;
+}
+.journal #journal-editor .journal-audience.is-public #journal-lock {
+  display: none;
+}
+.journal #journal-editor .journal-audience.is-public #journal-globe {
+  display: inline;
 }
 .journal #journal-editor h2 {
   margin-bottom: 10px;
@@ -4818,6 +4884,14 @@ body {
   background: rgba(5,22,33,0.7);
 }
 @media (max-width: 365px) {
+  .journal #journal-editor .journal-actions,
+  .journal .journal-head .journal-actions {
+    gap: 6px;
+  }
+  .journal #journal-editor .journal-actions .journal-primary,
+  .journal .journal-head .journal-actions .journal-primary {
+    padding: 0 9px;
+  }
   .journal .journal-tools {
     column-gap: 10px;
     padding: 0 6px;
